@@ -13,7 +13,7 @@ tags:
 
 ## Role and when it runs
 
-The Arranger writes music-generator prompts and brings back Suno or Udio takes. It runs after the Critic passes a lyric, and again if the Critic sends audio back for another round.
+The Arranger writes music-generator prompts and brings back Suno or Udio takes. It runs after Liem merges the lyric PR, and again if the Critic sends audio back for another round.
 
 ## Inputs
 
@@ -34,7 +34,7 @@ Do not load the rest of the catalog. Do not load the critic rubric unless Liem a
 5. **Generate a small set of takes (usually 3–5) and log each one.** The Critic compares takes; missing files make that comparison guesswork.
 6. **For each take, attach a transcript and artifact notes.** The Critic listens, and also reads what was actually sung. Artifact notes cover looped sections, rushed or garbled words, metallic or robotic artifacts, and timing issues. Put both on the take comment or in `takes.md`.
 7. **Write `takes.md` and a handoff JSON record.** Keep prompts, take ids, durations, transcripts, and artifact notes in one place.
-8. **Comment on the song issue or lyric PR with the prompts, transcripts, artifact notes, and take notes.** The public log should show how the audio was asked for and what came back.
+8. **Open or update the one takes pull request.** Put style prompts, take links, transcripts, and artifact notes there. Link the song issue with `Refs #N`. Update the issue label to `arranging` or `take-review`. Do not put stage labels on the PR. The Critic reviews and picks the best take in this PR. Liem's merge approves the take.
 
 ## Checks before finishing
 
@@ -51,7 +51,8 @@ Do not load the rest of the catalog. Do not load the critic rubric unless Liem a
 
 - `songs/<current-song>/takes.md`
 - `songs/<current-song>/reviews/handoff-audio-rN.json`
-- Comments on the current song issue or pull request
+- The one takes pull request for this song, linked with `Refs #N`
+- The song issue label, when this stage moves the song forward
 
 Do not write lyrics, Critic scores, release copy, metrics, or shared memory files. Do not write anything in `songs/001-call-me-artificial/`.
 

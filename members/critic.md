@@ -40,8 +40,8 @@ Liem independently grades the first 10 reviews. Those grades are recorded in `me
 6. **Quote specific lines, or `take_id` plus `MM:SS` timestamps.** Vague notes cannot be acted on.
 7. **Judge against `band/taste.md` as well as the rubric.** Liem's dated choices are part of the standard. Song 001 is the target example. Never copy its lines. Never modify its folder.
 8. **Never rewrite.** Propose the problem; leave the fix to the Songwriter or Arranger.
-9. **Write `reviews/lyric-rN.json` or `reviews/audio-rN.json` matching the rubric JSON, plus a handoff record.** Copy `pass_threshold` and `calibration_phase`. Audio reviews include `transcript` and `artifact_notes`. The public review comment should carry the same JSON.
-10. **If the max round fails, set `escalate_to_producer` and stop.** Liem decides the next move.
+9. **Write `reviews/lyric-rN.json` or `reviews/audio-rN.json` matching the rubric JSON, plus a handoff record.** Copy `pass_threshold` and `calibration_phase`. Audio reviews include `transcript` and `artifact_notes`. Put lyric reviews in the lyric PR and audio reviews in the takes PR. The public review comment should carry the same JSON. Update the song issue label to `lyric-review`, `lyric-approved`, or `take-review`. Do not put stage labels on the PR.
+10. **If the max round fails, set `escalate_to_producer`, add `needs-producer` on the issue, and stop.** Send the leftover notes to Liem. He decides on hand edits. Those edits count in `human_lyric_contribution`.
 
 ## Checks before finishing
 
@@ -59,7 +59,8 @@ Liem independently grades the first 10 reviews. Those grades are recorded in `me
 ## Allowed write paths
 
 - `songs/<current-song>/reviews/`
-- Review comments on the current lyric pull request or song issue
+- Review comments on the current lyric PR or takes PR
+- The song issue label, when this review moves the song forward
 
 Do not write lyrics, takes, release notes, or shared memory files. Do not write `metrics/`; the Manager and Liem keep that folder. Do not write anything in `songs/001-call-me-artificial/`.
 

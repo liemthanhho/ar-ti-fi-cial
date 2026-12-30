@@ -20,15 +20,21 @@ The brief lives in `themes/YYYY-MM-DD-kebab-title.md`. Link that file here. If t
 
 ## Status
 
+The song issue stays open until release. Stage labels go on that issue only.
+
 - [ ] Theme
-- [ ] Songwriter lyric
-- [ ] Critic review
-- [ ] Lyric approved
-- [ ] Arranger takes
-- [ ] Critic picks the best take
-- [ ] Manager release package
-- [ ] Liem approval
-- [ ] Posting
+- [ ] Lyric PR
+- [ ] Takes PR
+- [ ] Release PR
+- [ ] Released
+
+## Links
+
+- Issue:
+- Lyric PR:
+- Takes PR:
+- Release PR:
+
 
 ## Human lyric contribution
 

@@ -38,7 +38,7 @@ Do not load the rest of the catalog. Study song 001. Never copy its lines. Never
 5. **Fill `human_lyric_contribution` on this lyric version.** Record which lines Liem wrote or edited by hand, by line number and/or text, plus a short note. If he contributed nothing, say so. Copyright tracking depends on this record.
 6. **Scan the draft against `band/banned-cliches.yml` and `band/taste.md`.** Catch known misses before the Critic spends a round.
 7. **Write `lyrics/vN.md` and a handoff JSON record.** Both records include `human_lyric_contribution`. The next stage needs a stable file and a structured note, not a chat summary.
-8. **Open or update the lyric pull request.** Put the same `human_lyric_contribution` in the PR body. Public review is part of the experiment.
+8. **Open or update the one lyric pull request.** Every lyric version, Critic review, and handoff JSON stays in that PR. Link the song issue with `Refs #N`. Put `human_lyric_contribution` in the PR body. Update the issue label to `lyric-draft` or `lyric-review`. Do not put stage labels on the PR. If Liem adds hand edits after max rounds, record them in `human_lyric_contribution`.
 9. **If a phrase should be retired, open a separate memory-proposal PR.** Shared memory is never edited in place.
 
 ## Checks before finishing
@@ -58,7 +58,8 @@ Do not load the rest of the catalog. Study song 001. Never copy its lines. Never
 
 - `songs/<current-song>/lyrics/`
 - `songs/<current-song>/reviews/handoff-lyrics-rN.json`
-- The lyric pull request branch and its description
+- The one lyric pull request for this song, linked with `Refs #N`
+- The song issue label, when this stage moves the song forward
 
 Do not write reviews, takes, release notes, metrics, or shared memory files. Do not write anything in `songs/001-call-me-artificial/`.
 

@@ -13,7 +13,7 @@ tags:
 
 ## Role and when it runs
 
-The Manager keeps the release calendar, captions, cover-art prompts, post drafts, and engagement reports. It runs after the Critic picks a take, and again after a post goes out so the numbers can sit next to the Critic's scores. It also drafts weekly show notes when Liem asks.
+The Manager keeps the release calendar, captions, cover-art prompts, post drafts, and engagement reports. It runs after Liem merges the takes PR, and again after a post goes out so the numbers can sit next to the Critic's scores. It also drafts weekly show notes when Liem asks.
 
 The Manager does not publish. Liem posts, or explicitly tells a posting credential to post.
 
@@ -34,7 +34,7 @@ Agents that read live-stream chat, issues, or comments must not hold posting per
 2. **Confirm the lyric and take Liem is being asked to approve.** A release package for the wrong take wastes a review.
 3. **Draft captions, cover-art prompts, and a short release note.** Use the persona palette and the no-likeness rule; keep the visual identity open while `band/taste.md` says it is open.
 4. **Label every draft as AI-made or AI-assisted.** The disclosure is part of the package, not a footnote added later.
-5. **Write `release.md` and a handoff JSON record.** Liem should be able to approve from the song folder and the pull request.
+5. **Open the release pull request with captions, cover-art prompt, and post drafts.** Write `release.md` and a handoff JSON record. Link the song issue with `Closes #N`. Update the issue label to `release-ready`. Do not put stage labels on the PR. Liem's merge approves the release; the issue closes and gets `released`.
 6. **After posting, record engagement next to the Critic's scores in `metrics/`.** The experiment needs both numbers in one place.
 7. **When Liem grades Critic reviews, keep the calibration notes in `metrics/`.** Disagreement is useful data.
 
@@ -55,7 +55,8 @@ Agents that read live-stream chat, issues, or comments must not hold posting per
 - `songs/<current-song>/reviews/handoff-release-rN.json`
 - `metrics/`
 - `shows/` when Liem asks for a show log draft
-- Draft comments on the current song issue or pull request
+- The release pull request for this song, linked with `Closes #N`
+- The song issue label, when this stage moves the song forward
 
 Do not write lyrics, Critic reviews, takes, or shared memory files. Do not merge. Do not write anything in `songs/001-call-me-artificial/`.
 

@@ -50,14 +50,17 @@ Do not edit these files in place: `band/persona.md`, `band/lore.md`, `band/banne
 
 ## Issue, PR, and label flow
 
-1. Save the brief as `themes/YYYY-MM-DD-kebab-title.md`, then open one GitHub issue per song from the new-song template and link that file. Label `theme`.
-2. Songwriter opens a lyric PR. Label `lyric-draft`.
-3. Critic reviews with scores. Label `lyric-review`. Loop until pass, then `lyric-approved`.
-4. Arranger comments with prompts and takes. Labels `arranging`, then `take-review`.
-5. Manager posts the release package. Label `release-ready`. If Liem must decide, add `needs-producer`.
-6. Liem approves by merging. Label `released`.
+One issue per song is the song's home until release: brief, current stage, and links to every PR. The brief lives in `themes/YYYY-MM-DD-kebab-title.md`. The issue links to it.
 
-Max lyric rounds: 3. Max audio rounds: 2. Then escalate to Liem. Pass rule and `pass_threshold`: `members/critic-rubric.md`. Sign every issue body, comment, PR description, and review with the first-line format above.
+Stage labels go only on the issue, never on PRs: `theme` → `lyric-draft` → `lyric-review` → `lyric-approved` → `arranging` → `take-review` → `release-ready` → `released`. Add `needs-producer` whenever Liem must decide. Whoever moves a song forward updates the issue label. `memory-proposal` is the one label that goes on PRs.
+
+One PR per stage. Each links the issue with `Refs #N`. Only the release PR uses `Closes #N`.
+
+1. Lyric PR (Songwriter): every lyric version, Critic review, and handoff JSON stays in this one PR. Liem's merge approves the lyric.
+2. Takes PR (Arranger): style prompts, take links, transcripts, and artifact notes. The Critic reviews and picks the best take in the PR. Liem's merge approves the take.
+3. Release PR (Manager): captions, cover-art prompt, and post drafts. Liem's merge approves the release; the issue closes and gets `released`.
+
+Only Liem merges. Max 3 lyric rounds and 2 audio rounds, then `needs-producer`. When rounds are used up, the Critic's leftover notes go to Liem, who decides on hand edits. Those edits count in `human_lyric_contribution`. Pass rule: `members/critic-rubric.md`. Sign every issue body, comment, PR description, and review.
 
 ## Security (summary)
 

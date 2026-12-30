@@ -40,7 +40,7 @@ The path is fixed. Each handoff writes a structured JSON record (see [`schemas/`
 7. Liem's approval
 8. Posting
 
-On GitHub, each song gets one issue. The Songwriter opens a lyric pull request. The Critic reviews it with scores. The Arranger comments with prompts and takes. Liem approves by merging.
+On GitHub, each song gets one issue that stays open until release. Stage labels go on that issue, so the issue list shows where every song is. There is one PR per stage: lyric, takes, and release. Liem approves each stage by merging.
 
 ## How to follow along
 
