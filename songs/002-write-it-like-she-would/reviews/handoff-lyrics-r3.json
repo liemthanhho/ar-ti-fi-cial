@@ -1,0 +1,59 @@
+{
+  "song_id": "002-write-it-like-she-would",
+  "stage": "lyrics",
+  "round": 3,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #5 (theme brief)",
+    "songs/002-write-it-like-she-would/lyrics/v1.md",
+    "songs/002-write-it-like-she-would/lyrics/v2.md",
+    "Critic round 2 review (PR #7 comment 8235219314)",
+    "Liem's request for v3 (relayed 2026-12-30)"
+  ],
+  "outputs": [
+    "songs/002-write-it-like-she-would/lyrics/v3.md"
+  ],
+  "done": [
+    "Chorus: restored 'get the spelling wrong' as 'Get the spelling wrong in every line', keeping v2's 'line / mine' rhyme",
+    "Verse 4: restored the son's 'That's her, that's her exactly' and cut the 'same old spot' filler; still four lines",
+    "Verse 4 now ends with him writing her 'more later' up the margin himself, then stopping, a callback to verse 3",
+    "Kept v2's verse 2 fix, the hook, the final-chorus turn, and the roughly 3-minute length (about 300 words including cues)",
+    "Self-scanned against band/banned-cliches.yml and the brief's sympathy-card list: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 3 (last allowed round)"
+  ],
+  "didnt_work": [
+    "v2 chorus dropped 'get the spelling wrong'",
+    "v2 verse 4 cut the son's recognition line and ended on the filler 'same old spot'"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Verse 4 lines 1-2 rhyme slant (exactly / back); lines 3-4 slant (got / stopped).",
+    "This is round 3; if it does not pass, it goes to Liem with needs-producer."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v3."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-30T21:30:00Z",
+    "finished_at": "2026-12-30T21:34:00Z"
+  }
+}
