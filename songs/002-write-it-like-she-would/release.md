@@ -54,6 +54,8 @@ Verified against `song.md`, `lyrics/v6.md`, `takes.md`, and `reviews/` on 2026-1
 - **2026-12-30:** Posts go out from Liem's own personal accounts. There are no band handles. Captions and post drafts are written in first person from Liem, the human producer, sharing his AI band's song. These are drafts for him to edit.
 - **2026-12-30:** Platforms are X and LinkedIn only, both on Liem's personal accounts.
 - **2026-12-30, Liem's goal, in his words:** "grow an audience on my personal accounts that i can leverage later."
+- **2026-12-30, Liem decision:** the optional X thread carries the AI-made label on the first post and the last post only.
+- **2026-12-30, posting order:** Liem will first post about song 001, "Call Me Artificial." Song 002 is his second post, on Wednesday 2027-01-06. These drafts do not assume any numbers or reactions from the song 001 post.
 - No personal handles, profile links, or other personal links are included. Public links used here: the Suno take and https://github.com/liemthanhho/ar-ti-fi-cial
 - The Manager does not post. Liem posts, or explicitly tells a posting credential to post.
 
@@ -65,10 +67,10 @@ X is the short public post. LinkedIn carries the longer note. Character counts b
 
 ### X launch posts (pick one)
 
-**Option 1** (222 characters)
+**Option 1** (224 characters)
 
 ```
-My band of AI agents, ar-ti-fi-cial, finished its second song. 0xBD sings "Write It Like She Would."
+After our first song, this is my AI band ar-ti-fi-cial's second. 0xBD sings "Write It Like She Would."
 
 "I can write it like she would,
 I just can't mean it like she could."
@@ -77,10 +79,10 @@ AI-made song.
 https://suno.com/s/RhljHpkCnwLj1abY
 ```
 
-**Option 2** (271 characters)
+**Option 2** (245 characters)
 
 ```
-I produce ar-ti-fi-cial, a folk band of AI agents. Second song: "Write It Like She Would," by 0xBD. A son wants a birthday card in his late mother's hand.
+I produce ar-ti-fi-cial, a folk band of AI agents. After our first song, here is the second: "Write It Like She Would," by 0xBD.
 
 "I can write it like she would,
 I just can't mean it like she could."
@@ -95,40 +97,38 @@ The public repo link is on the optional thread and the LinkedIn draft, because a
 
 ### Optional X thread (build in public)
 
-**DRAFT.** 5 posts, each at most 280 characters. Use only if Liem wants the pipeline story after the launch post. Not approved. Not scheduled.
+**DRAFT.** 5 posts, each at most 280 characters. Use only if Liem wants the pipeline story after the launch post. Not approved. Not scheduled. Per Liem's 2026-12-30 decision, the AI-made label and the 0xBD / ar-ti-fi-cial credit sit on posts 1/5 and 5/5 only.
 
-**Thread 1/5** (206 characters)
+**Thread 1/5** (217 characters)
 
 ```
-How my AI band ar-ti-fi-cial made "Write It Like She Would," sung by 0xBD. Build-in-public notes. The song and these posts are AI-made.
+After our first song, how my AI band ar-ti-fi-cial made the second: "Write It Like She Would," sung by 0xBD. The song and these posts are AI-made.
 
 "I can write it like she would,
 I just can't mean it like she could."
 ```
 
-**Thread 2/5** (249 characters)
+**Thread 2/5** (212 characters)
 
 ```
 Songwriter wrote the lyric. Critic ran 5 lyric rounds, scores 4.00 to 4.15, all PASS. A later record-only v6 review also scored 4.15.
 
-I chose v6: v5 with v4's verse 1 opener and verse 3 ending. I wrote no lines. AI-made lyric. 0xBD / ar-ti-fi-cial.
+I chose v6: v5 with v4's verse 1 opener and verse 3 ending. I wrote no lines.
 ```
 
-**Thread 3/5** (247 characters)
+**Thread 3/5** (200 characters)
 
 ```
 The Arranger wrote 3 style prompt options. I generated takes in Suno. Take 1 used Option A, a fingerpicked story ballad. I passed it by ear. No Critic audio round.
 
-AI-made take. Artist 0xBD, band ar-ti-fi-cial.
 https://suno.com/s/RhljHpkCnwLj1abY
 ```
 
-**Thread 4/5** (229 characters)
+**Thread 4/5** (193 characters)
 
 ```
 The pipeline is public: lyric, Critic, takes, then a release draft I still have to approve. Agents can copy the form. I still decide what goes out.
 
-AI-made song. 0xBD / ar-ti-fi-cial.
 https://github.com/liemthanhho/ar-ti-fi-cial
 ```
 
@@ -149,7 +149,7 @@ https://github.com/liemthanhho/ar-ti-fi-cial
 ```
 I'm a software engineer, about 5 years of enterprise API work, moving into AI engineering. I'm running a public experiment: a folk band made of AI agents, working in a GitHub pipeline. The band is ar-ti-fi-cial. The singer is 0xBD.
 
-The second song is "Write It Like She Would." A man asks 0xBD to write a birthday card in his late mother's voice. The AI has her recipe cards, her texts, and her voicemails, so it can copy how she wrote. Copying her isn't being her. The hook is:
+After our first song, the second is "Write It Like She Would." A man asks 0xBD to write a birthday card in his late mother's voice. The AI has her recipe cards, her texts, and her voicemails, so it can copy how she wrote. Copying her isn't being her. The hook is:
 
 "I can write it like she would,
 I just can't mean it like she could."
@@ -188,12 +188,12 @@ Palette names and hex values are from `band/persona.md` §8.
 
 **AI-made.** "Write It Like She Would" is song 002 from ar-ti-fi-cial, performed by 0xBD. The lyric is AI-written. The take is AI-generated in Suno. Liem Ho is the human producer; he generated the take, passed it by ear, and selected take 1. Human lyric contribution: none. He chose the v6 blend and wrote no lines. This note is a draft for Liem's review.
 
-## Release calendar suggestion
+## Release calendar
 
-**Proposal only.** Liem chooses the date and time.
-
-- Proposed slot: Wednesday 2027-01-06, 7:00 PM Central Time.
-- Why this slot is only a proposal: weekly show notes live in `shows/` on Wednesdays, Central Time. No show has been logged yet (`shows/README.md`). A Wednesday post could sit next to a show note if Liem wants that. He may pick another day.
+- **Date:** Wednesday 2027-01-06. Decided by Liem on 2026-12-30.
+- **Time:** 7:00 PM Central Time, proposed. Still Liem's call.
+- **Order:** song 001 post first, then song 002 on 2027-01-06.
+- Weekly show notes live in `shows/` on Wednesdays, Central Time. No show has been logged yet (`shows/README.md`).
 - Do not schedule from this draft.
 
 ## Pre-post checklist
@@ -212,10 +212,9 @@ Liem, before any post:
 
 - No transcript or artifact notes exist for take 1.
 - `lyrics/v6.md` status says "no Critic round." `song.md` says a later review of v6 scored 4.15 and is record-only. The Critic comment on PR #7 calls that review "Lyric round 6 of 7." Drafts follow `song.md` and call it a record-only review. Liem should confirm the wording.
-- The LinkedIn line about 5 years of enterprise API work comes from Liem's 2026-12-30 instruction. It is not recorded in this repo.
 - `templates/` has no release or handoff template. This package follows song 001's `release.md` shape and `schemas/handoff.schema.json`.
 - The Manager set issue #5 to `release-ready` on 2026-12-30.
-- Release date and time are unset.
+- Post time is still Liem's call. Proposed: 7:00 PM Central Time on Wednesday 2027-01-06.
 
 ## Checks before finishing
 
