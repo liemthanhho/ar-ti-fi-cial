@@ -1,4 +1,6 @@
 # Labels for the ar-ti-fi-cial song pipeline and memory proposals.
+# Stage labels go only on the song issue, never on PRs.
+# memory-proposal is the one label that goes on PRs.
 # Create these on the GitHub repo if they are not already present.
 
 - name: theme

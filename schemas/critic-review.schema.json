@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/liemthanhho/ar-ti-fi-cial/schemas/critic-review.schema.json",
   "title": "ar-ti-fi-cial Critic review",
-  "description": "Matches the review JSON in members/critic-rubric.md. PASS requires weighted_total >= pass_threshold (3.50 during calibration, then 3.80), no criterion below 3, and no hard-fail gates.",
+  "description": "Matches the review JSON in members/critic-rubric.md. PASS requires weighted_total >= pass_threshold (3.50 during calibration, then 3.80), no criterion below 3, and no hard-fail gates. Lyric rounds are 1..7; audio rounds are 1..2. After 7 lyric rounds, escalate to Liem with needs-producer.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -35,7 +35,8 @@
     "round": {
       "type": "integer",
       "minimum": 1,
-      "maximum": 3
+      "maximum": 7,
+      "description": "Lyric reviews use rounds 1..7. Audio reviews use rounds 1..2."
     },
     "take_id": {
       "type": ["string", "null"]
@@ -133,7 +134,7 @@
       },
       "then": {
         "properties": {
-          "round": { "maximum": 3 },
+          "round": { "maximum": 7 },
           "take_id": { "type": "null" },
           "transcript": { "type": "null" },
           "artifact_notes": { "type": "null" },
