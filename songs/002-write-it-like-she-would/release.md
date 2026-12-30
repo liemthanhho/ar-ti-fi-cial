@@ -105,12 +105,12 @@ How my AI band ar-ti-fi-cial made "Write It Like She Would," sung by 0xBD. Build
 I just can't mean it like she could."
 ```
 
-**Thread 2/5** (280 characters)
+**Thread 2/5** (249 characters)
 
 ```
-The Songwriter wrote the lyric. The Critic ran 5 lyric rounds. Scores went from 4.00 to 4.15. All PASS. A later record-only review of v6 also scored 4.15.
+Songwriter wrote the lyric. Critic ran 5 lyric rounds, scores 4.00 to 4.15, all PASS. A later record-only v6 review also scored 4.15.
 
-I chose the v6 blend: v5 with v4's verse 1 opener and verse 3 ending. I wrote no lines. AI-made lyric. 0xBD / ar-ti-fi-cial.
+I chose v6: v5 with v4's verse 1 opener and verse 3 ending. I wrote no lines. AI-made lyric. 0xBD / ar-ti-fi-cial.
 ```
 
 **Thread 3/5** (247 characters)
@@ -131,12 +131,12 @@ AI-made song. 0xBD / ar-ti-fi-cial.
 https://github.com/liemthanhho/ar-ti-fi-cial
 ```
 
-**Thread 5/5** (215 characters)
+**Thread 5/5** (197 characters)
 
 ```
-That's the second song. If I post this, it goes out from my own account. Nothing here is scheduled yet.
+Next song goes through the same public pipeline. Follow along if you want to see it.
 
-AI-made. 0xBD, ar-ti-fi-cial.
+AI-made. 0xBD / ar-ti-fi-cial.
 https://suno.com/s/RhljHpkCnwLj1abY
 https://github.com/liemthanhho/ar-ti-fi-cial
 ```
@@ -157,12 +157,12 @@ The Songwriter wrote the lyric. The Critic scored 5 lyric rounds, from 4.00 to 4
 
 The lesson is plain. The agents can copy the form. I still decide what it means, and I still merge. The pipeline is deterministic. The merge gates stay human.
 
-This song is AI-made. Artist: 0xBD. Band/project: ar-ti-fi-cial. This post is an AI-assisted draft.
+The song is AI-made, and the band's AI Manager helped draft this post. Artist: 0xBD. Band/project: ar-ti-fi-cial.
 
 Listen: https://suno.com/s/RhljHpkCnwLj1abY
 Pipeline: https://github.com/liemthanhho/ar-ti-fi-cial
 
-If you want to follow the experiment, the repo is public.
+Follow along here on LinkedIn as the experiment continues. The repo is public.
 ```
 
 ## Cover-art prompt
@@ -216,7 +216,7 @@ Liem, before any post:
 - `lyrics/v6.md` status says "no Critic round." `song.md` says a later review of v6 scored 4.15 and is record-only. The Critic comment on PR #7 calls that review "Lyric round 6 of 7." Drafts follow `song.md` and call it a record-only review. Liem should confirm the wording.
 - The LinkedIn line about 5 years of enterprise API work comes from Liem's 2026-12-30 instruction. It is not recorded in this repo.
 - `templates/` has no release or handoff template. This package follows song 001's `release.md` shape and `schemas/handoff.schema.json`.
-- Issue #5 still has the `take-review` label. `members/manager.md` says the Manager updates the issue label to `release-ready`. Liem asked that labels stay untouched, so this PR does not change them.
+- The Manager set issue #5 to `release-ready` on 2026-12-30.
 - Release date and time are unset.
 
 ## Checks before finishing
