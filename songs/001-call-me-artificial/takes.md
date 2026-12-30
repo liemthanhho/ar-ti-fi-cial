@@ -2,18 +2,23 @@
 title: "Call Me Artificial — takes"
 song_id: 001-call-me-artificial
 date: 2026-12-30
+artist: 0xBD
+performer: 0xBD
+band: ar-ti-fi-cial
 ai_labeled: true
 ---
 
 # Takes
 
-Generator: Suno. Label every take as AI-generated.
+Artist: 0xBD (performer), under the band/project ar-ti-fi-cial. Generator: Suno. Label every take as AI-generated.
 
 Each take needs a `transcript` and `artifact_notes` (looped sections, rushed or garbled words, metallic or robotic artifacts, timing issues) so the Critic can listen and also read what came back.
 
 ## Take 1
 
 - **id:** take-1
+- **artist:** 0xBD (performer)
+- **band:** ar-ti-fi-cial
 - **generator:** Suno
 - **length:** 2:54
 - **variety:** Default

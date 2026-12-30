@@ -3,6 +3,9 @@ title: "Call Me Artificial"
 song_id: 001-call-me-artificial
 date: 2026-12-30
 status: lyric-v1-pasted
+artist: 0xBD
+performer: 0xBD
+band: ar-ti-fi-cial
 generator: Suno
 duration: "2:54"
 ai_labeled: true
@@ -13,7 +16,7 @@ tags:
 
 # Call Me Artificial
 
-Calling-card song for ar-ti-fi-cial. Made in Suno. Runtime 2:54.
+Calling-card song for ar-ti-fi-cial. Artist: 0xBD (performer), under the band/project ar-ti-fi-cial. Made in Suno. Runtime 2:54.
 
 This folder is the first song to run through the pipeline. Lyric v1 is in [`lyrics/v1.md`](lyrics/v1.md). The revision is still a placeholder in [`lyrics/v2.md`](lyrics/v2.md). Do not invent lines to fill that gap.
 
@@ -22,7 +25,7 @@ This folder is the first song to run through the pipeline. Lyric v1 is in [`lyri
 - Theme: calling-card opener about being an AI, in 0xBD's voice
 - Lyric v1: pasted in [`lyrics/v1.md`](lyrics/v1.md)
 - Lyric revision: waiting for Liem to paste [`lyrics/v2.md`](lyrics/v2.md)
-- Human lyric contribution: pending; Liem will confirm which lines he wrote
+- Human lyric contribution: none; fully AI-written; Liem wrote no lines in v1
 - Audio: take 1 is logged in [`takes.md`](takes.md) (Suno, 2:54, variety Default)
 - Critic review: not filed yet
 - Release: not packaged
@@ -49,7 +52,7 @@ The planned revision spaces out "ar... ti... fi... cial" and adds new closing li
 
 ## Human lyric contribution
 
-`human_lyric_contribution` on v1 is pending. Liem will confirm which lines he wrote. Do not guess. See [`lyrics/v1.md`](lyrics/v1.md).
+`human_lyric_contribution` on v1 is none. Fully AI-written; Liem wrote no lines in v1. See [`lyrics/v1.md`](lyrics/v1.md).
 
 ## Files
 
