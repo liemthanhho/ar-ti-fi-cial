@@ -46,7 +46,8 @@ Verified against `song.md`, `lyrics/v6.md`, `takes.md`, and `reviews/` on 2026-1
 - Arranger wrote 3 style prompt options (A, B, C) in `takes.md`.
 - Take 1 used Option A, was generated on Suno, and Liem passed it by ear.
 - Critic audio round: none. Liem reviewed audio by ear under the producer-reviews-audio rule ([PR #10](https://github.com/liemthanhho/ar-ti-fi-cial/pull/10), [`decisions/2026-12-30-producer-reviews-audio.md`](../../decisions/2026-12-30-producer-reviews-audio.md)). `takes.md` records 0 of 2 Critic audio rounds used.
-- Transcript: not done. Artifact notes: not done. `takes.md` says the audio download was skipped and the clip is private, so the Arranger never heard the take. This package does not describe how take 1 sounds beyond those file facts.
+- Transcript: not done. Artifact notes: not done. The Arranger never heard the take. This package does not describe how take 1 sounds beyond those file facts.
+- Suno clip: public as of 2026-12-30. The share page loads publicly with title and lyrics. The `takes.md` line that the clip is private predates the clip being made public.
 
 ## Posting
 
@@ -200,7 +201,6 @@ Palette names and hex values are from `band/persona.md` §8.
 Liem, before any post:
 
 - [ ] Confirm this same post has not already gone out (scheduled-post check).
-- [ ] Suno clip visibility: `takes.md` says the clip is private. Make it shareable, or upload audio, before posting the link.
 - [ ] AI disclosure is present on every caption, the release note, the cover art, and every post.
 - [ ] No real artist is named.
 - [ ] Links point to take-1 (https://suno.com/s/RhljHpkCnwLj1abY) and lyric v6.
@@ -210,8 +210,7 @@ Liem, before any post:
 
 ## Open items
 
-- `song.md` is stale: it still says stage arranging and chosen take TBD. That file is outside the Manager's write paths, so this PR does not edit it.
-- The Suno clip is private.
+- The `song.md` update is being handled separately on this PR. The Manager does not edit `song.md`.
 - No transcript or artifact notes exist for take 1.
 - `lyrics/v6.md` status says "no Critic round." `song.md` says a later review of v6 scored 4.15 and is record-only. The Critic comment on PR #7 calls that review "Lyric round 6 of 7." Drafts follow `song.md` and call it a record-only review. Liem should confirm the wording.
 - The LinkedIn line about 5 years of enterprise API work comes from Liem's 2026-12-30 instruction. It is not recorded in this repo.
