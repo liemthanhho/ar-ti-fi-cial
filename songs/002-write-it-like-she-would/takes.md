@@ -117,4 +117,31 @@ Only he can sign it like she could.
 
 ## Takes
 
-_None generated yet. Liem generates in Suno. Each take gets logged here with id, option used, link, length, transcript, and artifact notes._
+### Take 1
+
+- **id:** take-1
+- **artist:** 0xBD (performer)
+- **band:** ar-ti-fi-cial
+- **label:** AI-generated (Suno)
+- **generator:** Suno, model v6.1 (as reported by Suno's clip data)
+- **style prompt:** Option A, fingerpicked story ballad, about 76 BPM (exact text above)
+- **exclude styles:** drums, bass, piano, strings, backing vocals, female vocal, autotune
+- **lyric:** generator lyric above (v6 plus section tags). Suno's clip data shows that exact text was submitted.
+- **length:** 3:29 (208.6 s, from Suno's clip data)
+- **link:** https://suno.com/s/RhljHpkCnwLj1abY
+- **generated:** 2026-12-30, by Liem
+- **selection:** Liem's pick of the 2 versions Suno made from this prompt. The other version was not shared and is not logged.
+- **status:** waiting on audio access for the transcript and artifact notes
+
+#### transcript
+
+Pending. The clip is private, so the share link's audio can't be fetched without Liem's Suno sign-in, and the Arranger has not heard it. The transcript will not be guessed.
+
+#### artifact_notes
+
+Pending, for the same reason. When the audio is available, check these flagged lines first:
+
+- Verse 1, line 1, "He came into the truck stop out of the January wet" (long, may be rushed)
+- Chorus, line 2, "Get her slant and get her spelling wrong in kind" (dense)
+- Verse 4, line 2, "I slid it back." (short, timing may drift)
+- Verse 3, "tommorow" (will probably sound like "tomorrow")
