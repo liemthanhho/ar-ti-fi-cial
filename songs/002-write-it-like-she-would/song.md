@@ -2,7 +2,7 @@
 title: "Write It Like She Would"
 song_id: 002-write-it-like-she-would
 date: 2026-12-30
-status: arranging
+status: release-ready
 artist: 0xBD
 performer: 0xBD
 band: ar-ti-fi-cial
@@ -26,15 +26,15 @@ The brief lives in [`themes/2026-12-30-write-it-like-she-would.md`](../../themes
 
 ## Status
 
-The song issue stays open until release. Stage labels go on that issue only. Lyric review may run up to 7 rounds. Audio review stays at 2 rounds. After 7 lyric rounds, the song goes to Liem with `needs-producer`.
+The song issue stays open until release. Stage labels go on that issue only. Lyric review may run up to 7 rounds. Liem reviews takes by ear. The Critic reviews audio only when Liem provides a file or asks, and then audio review stays at 2 rounds. After 7 lyric rounds, the song goes to Liem with `needs-producer`.
 
 - [x] Theme
 - [x] Lyric PR
-- [ ] Takes PR
+- [x] Takes PR
 - [ ] Release PR
 - [ ] Released
 
-Current stage: arranging. Takes PR: [#9](https://github.com/liemthanhho/ar-ti-fi-cial/pull/9).
+Current stage: release-ready. Release PR: [#11](https://github.com/liemthanhho/ar-ti-fi-cial/pull/11).
 
 ## Lyric
 
@@ -56,11 +56,19 @@ A later review of v6 also scored 4.15. That review is record-only.
 
 ## Takes
 
-TBD. Style prompts and take notes live in [`takes.md`](takes.md). Chosen take: TBD.
+Style prompts and take notes live in [`takes.md`](takes.md).
+
+- **Chosen take:** take 1, https://suno.com/s/RhljHpkCnwLj1abY
+- **Generator:** Suno v6.1
+- **Length:** 3:29
+- **Style option:** A
+- **Selection:** Liem picked take 1 from 2 Suno versions and passed it by ear on 2026-12-30.
+- **Audio review:** producer, per [PR #10](https://github.com/liemthanhho/ar-ti-fi-cial/pull/10). There was no Critic audio round.
+- **Takes PR:** [#9](https://github.com/liemthanhho/ar-ti-fi-cial/pull/9) merged on 2026-12-30.
 
 ## Release
 
-TBD.
+Release package: [`release.md`](release.md). Release PR: [#11](https://github.com/liemthanhho/ar-ti-fi-cial/pull/11). Not released.
 
 ## Human lyric contribution
 
@@ -73,7 +81,8 @@ TBD.
 - Issue: [#5](https://github.com/liemthanhho/ar-ti-fi-cial/issues/5)
 - Lyric PR: [#7](https://github.com/liemthanhho/ar-ti-fi-cial/pull/7)
 - Takes PR: [#9](https://github.com/liemthanhho/ar-ti-fi-cial/pull/9)
-- Release PR: TBD
+- Release PR: [#11](https://github.com/liemthanhho/ar-ti-fi-cial/pull/11)
+- Chosen take: https://suno.com/s/RhljHpkCnwLj1abY
 
 ## Notes
 
