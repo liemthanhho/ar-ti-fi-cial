@@ -1,0 +1,42 @@
+{
+  "song_id": "001-call-me-artificial",
+  "stage": "lyrics",
+  "round": 1,
+  "agent": "songwriter",
+  "model": "songwriter-model-name",
+  "inputs": [
+    "themes/",
+    "band/persona.md",
+    "band/taste.md",
+    "members/songwriter.md",
+    "members/critic-rubric.md"
+  ],
+  "outputs": [
+    "songs/001-call-me-artificial/lyrics/v1.md"
+  ],
+  "done": [
+    "Opened lyric placeholder for Liem to paste v1"
+  ],
+  "remaining": [
+    "Liem pastes the original lyric",
+    "Critic lyric review"
+  ],
+  "didnt_work": [],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Example handoff only. Do not invent lyric lines in this song folder."
+  ],
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Fill in when the run cost is known."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-30T19:00:00Z",
+    "finished_at": "2026-12-30T19:05:00Z"
+  }
+}

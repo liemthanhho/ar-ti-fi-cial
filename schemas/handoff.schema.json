@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/liemthanhho/ar-ti-fi-cial/schemas/handoff.schema.json",
+  "title": "ar-ti-fi-cial pipeline handoff",
+  "description": "Structured record written at every pipeline handoff. When agent is critic, critic_review must match schemas/critic-review.schema.json and members/critic-rubric.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "song_id",
+    "stage",
+    "round",
+    "agent",
+    "model",
+    "inputs",
+    "outputs",
+    "done",
+    "remaining",
+    "didnt_work",
+    "scores",
+    "verdict",
+    "notes",
+    "cost",
+    "duration",
+    "timestamps"
+  ],
+  "properties": {
+    "song_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Song folder slug, e.g. 001-call-me-artificial"
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "theme",
+        "lyrics",
+        "lyric-review",
+        "audio",
+        "take-review",
+        "release",
+        "approval",
+        "posting"
+      ]
+    },
+    "round": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "agent": {
+      "type": "string",
+      "enum": ["songwriter", "arranger", "critic", "manager", "producer"]
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Model name used for this stage. Critic must differ from Songwriter and Arranger."
+    },
+    "inputs": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "outputs": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "done": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "remaining": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "didnt_work": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "scores": {
+      "type": ["object", "null"],
+      "description": "Critic criterion scores when this handoff includes a review; otherwise null."
+    },
+    "verdict": {
+      "type": ["string", "null"],
+      "enum": ["PASS", "REVISE", "REJECT", null]
+    },
+    "notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "cost": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["currency", "amount"],
+      "properties": {
+        "currency": { "type": "string" },
+        "amount": { "type": ["number", "null"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "duration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["seconds"],
+      "properties": {
+        "seconds": { "type": ["number", "null"] }
+      }
+    },
+    "timestamps": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["started_at", "finished_at"],
+      "properties": {
+        "started_at": { "type": "string", "format": "date-time" },
+        "finished_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "critic_review": {
+      "$ref": "critic-review.schema.json",
+      "description": "Required when agent is critic. Field set matches members/critic-rubric.md."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "agent": { "const": "critic" } },
+        "required": ["agent"]
+      },
+      "then": {
+        "required": ["critic_review"],
+        "properties": {
+          "scores": { "type": "object" },
+          "verdict": { "type": "string", "enum": ["PASS", "REVISE", "REJECT"] }
+        }
+      }
+    }
+  ]
+}
