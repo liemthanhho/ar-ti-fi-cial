@@ -8,5 +8,6 @@ Planned checks, once Liem wants them:
 - Handoff and Critic JSON schema validation
 - AI-disclosure metadata
 - Lyric similarity and meter counts, as described in `members/critic-rubric.md`
+- Compare each take `transcript` to the approved lyric (`transcript_ok`)
 
 Until those workflows exist, agents still follow the same rules by hand. Do not add workflow files in a song PR.

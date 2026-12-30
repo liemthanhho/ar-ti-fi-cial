@@ -27,6 +27,10 @@
   "notes": [
     "Example handoff only. Do not invent lyric lines in this song folder."
   ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "Lyrics are not pasted yet. After Liem pastes v1, list any lines he wrote or edited by hand, by line number and/or text."
+  },
   "cost": {
     "currency": "USD",
     "amount": null,

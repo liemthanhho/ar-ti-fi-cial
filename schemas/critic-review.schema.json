@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/liemthanhho/ar-ti-fi-cial/schemas/critic-review.schema.json",
   "title": "ar-ti-fi-cial Critic review",
-  "description": "Matches the review JSON in members/critic-rubric.md.",
+  "description": "Matches the review JSON in members/critic-rubric.md. PASS requires weighted_total >= pass_threshold (3.50 during calibration, then 3.80), no criterion below 3, and no hard-fail gates.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -14,10 +14,14 @@
     "hard_fails",
     "scores",
     "weighted_total",
+    "pass_threshold",
+    "calibration_phase",
     "verdict",
     "escalate_to_producer",
     "notes",
-    "quotable_line"
+    "quotable_line",
+    "transcript",
+    "artifact_notes"
   ],
   "properties": {
     "song_id": {
@@ -45,7 +49,11 @@
         "cliches_ok": { "type": "boolean" },
         "meter_ok": { "type": "boolean" },
         "ai_labeled": { "type": "boolean" },
-        "schema_ok": { "type": "boolean" }
+        "schema_ok": { "type": "boolean" },
+        "transcript_ok": {
+          "type": "boolean",
+          "description": "True when the take transcript matches the approved lyric. Filled by a GitHub Action later."
+        }
       }
     },
     "hard_fails": {
@@ -84,6 +92,13 @@
       "minimum": 1,
       "maximum": 5
     },
+    "pass_threshold": {
+      "type": "number",
+      "description": "Current pass_threshold from members/critic-rubric.md. 3.50 during calibration; 3.80 after."
+    },
+    "calibration_phase": {
+      "type": "boolean"
+    },
     "verdict": {
       "type": "string",
       "enum": ["PASS", "REVISE", "REJECT"]
@@ -98,6 +113,16 @@
     "quotable_line": {
       "type": "string",
       "minLength": 1
+    },
+    "transcript": {
+      "type": ["string", "null"],
+      "description": "Arranger transcript of the scored take. Required string for audio; null for lyrics."
+    },
+    "artifact_notes": {
+      "oneOf": [
+        { "type": "null" },
+        { "$ref": "#/$defs/artifact_notes" }
+      ]
     }
   },
   "allOf": [
@@ -110,6 +135,8 @@
         "properties": {
           "round": { "maximum": 3 },
           "take_id": { "type": "null" },
+          "transcript": { "type": "null" },
+          "artifact_notes": { "type": "null" },
           "scores": {
             "required": [
               "says_something_pov",
@@ -132,6 +159,8 @@
         "properties": {
           "round": { "maximum": 2 },
           "take_id": { "type": "string", "minLength": 1 },
+          "transcript": { "type": "string", "minLength": 1 },
+          "artifact_notes": { "$ref": "#/$defs/artifact_notes" },
           "scores": {
             "required": [
               "vocal_delivery_artifacts",
@@ -163,6 +192,35 @@
       "type": "integer",
       "minimum": 1,
       "maximum": 5
+    },
+    "artifact_notes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "looped_sections",
+        "rushed_or_garbled_words",
+        "metallic_or_robotic_artifacts",
+        "timing_issues"
+      ],
+      "properties": {
+        "looped_sections": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "rushed_or_garbled_words": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "metallic_or_robotic_artifacts": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "timing_issues": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "note": { "type": "string" }
+      }
     }
   }
 }

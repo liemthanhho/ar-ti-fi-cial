@@ -17,9 +17,16 @@
 - **Checks:**
 - **What failed last time:** _(optional)_
 
+## Human lyric contribution
+
+Fill this on every lyric pull request. Name lines Liem wrote or edited by hand, by line number and/or text. If he contributed none, say so.
+
+- **Lines:**
+- **Note:**
+
 ## AI disclosure
 
-This work is AI-generated or AI-assisted.
+This work is AI-generated or AI-assisted. Human-written or hand-edited lines are listed above.
 
 ## Checklist
 
@@ -27,6 +34,7 @@ This work is AI-generated or AI-assisted.
 - [ ] No secrets
 - [ ] Only allowed write paths for this role
 - [ ] Handoff JSON written, if this is a pipeline stage
+- [ ] `human_lyric_contribution` filled in, if this is a lyric PR
 - [ ] Shared memory changes are in their own PR with `memory-proposal`
 
 Only Liem merges.

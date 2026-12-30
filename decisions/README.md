@@ -8,3 +8,4 @@ When Liem picks between lyric versions, takes, or artwork, also add a line to `b
 
 - Taste entries for the male vocal on "Call Me Artificial" and the retired first portrait are in `band/taste.md`.
 - Shared memory changes go through their own pull request. Only Liem merges.
+- Critic rubric v0.2: `pass_threshold`, human lyric contribution, and audio review input. See [`2026-12-30-critic-rubric-v0.2.md`](2026-12-30-critic-rubric-v0.2.md).

@@ -20,6 +20,8 @@
     "craft_of_form": 3
   },
   "weighted_total": 3.5,
+  "pass_threshold": 3.5,
+  "calibration_phase": true,
   "verdict": "REVISE",
   "escalate_to_producer": false,
   "notes": [
@@ -27,5 +29,7 @@
     "Verse 3 lines 3-4 cram 15 syllables into a 10-syllable pocket; trim two words so the vocal doesn't rush.",
     "Final verse repeats the chorus setup instead of turning the story—give the driver a closing line that stings."
   ],
-  "quotable_line": "Verse one had dirt under its fingernails, then the chorus walked straight into a gift shop."
+  "quotable_line": "Verse one had dirt under its fingernails, then the chorus walked straight into a gift shop.",
+  "transcript": null,
+  "artifact_notes": null
 }

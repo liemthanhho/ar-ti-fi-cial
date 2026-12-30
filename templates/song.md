@@ -32,5 +32,12 @@ tags:
 - [ ] Liem approval
 - [ ] Posting
 
-## Notes
+## Human lyric contribution
 
+Fill this on every lyric version. Copy the same record into the lyric file and the handoff JSON.
+
+- **Version:**
+- **Lines Liem wrote or edited (line number and/or text):**
+- **Note:**
+
+## Notes
