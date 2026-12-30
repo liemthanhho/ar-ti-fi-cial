@@ -15,7 +15,7 @@ The brief lives in `themes/YYYY-MM-DD-kebab-title.md`. Link that file here. If t
 - **Song folder:** `songs/NNN-kebab-title/`
 - **Current stage:** theme
 
-This issue stays open until release. Stage labels go on this issue only, never on PRs. Lyric review may run up to 7 rounds. Audio review stays at 2 rounds. After 7 lyric rounds, add `needs-producer` and send the song to Liem.
+This issue stays open until release. Stage labels go on this issue only, never on PRs. Lyric review may run up to 7 rounds. Liem reviews takes by ear. The Critic reviews audio only when Liem provides a file or asks, and then audio review stays at 2 rounds. After 7 lyric rounds, add `needs-producer` and send the song to Liem.
 
 ## Status
 

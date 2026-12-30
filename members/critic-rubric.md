@@ -46,12 +46,12 @@ The pipeline separates mechanical validation from taste and craft:
 
 | Layer | Responsibility |
 | --- | --- |
-| **GitHub Actions (Deterministic)** | Lyric similarity check against known song corpora; syllable/meter counts; banned-cliché scan (`persona.md` §6); required JSON handoff fields; AI-disclosure metadata presence; comparison of each take `transcript` to the approved lyric. |
+| **GitHub Actions (Deterministic)** | Lyric similarity check against known song corpora; syllable/meter counts; banned-cliché scan (`persona.md` §6); required JSON handoff fields; AI-disclosure metadata presence; comparison of each take `transcript` to the approved lyric, when a transcript exists. |
 | **Critic (Taste & Craft)** | Point of view, originality, imagery, singability/scansion feel, `0xBD` persona fit, song form, vocal/audio quality, and an ear-check for derivative phrasing or melodies. |
 
 **Rule:** Read the Actions check summary before scoring. If Actions trips a hard-fail gate, you cannot override it to `PASS`.
 
-Until those workflows exist, compare the Arranger's transcript to the approved lyric by hand and still score the take by ear.
+Until those workflows exist, and only when a transcript was written, compare the Arranger's transcript to the approved lyric by hand and still score the take by ear.
 
 ## 3. Scoring Scale (1–5)
 
@@ -78,14 +78,16 @@ Weighted total is calculated on a **1.00–5.00** scale: `sum(score * weight)`.
 
 ## 5. Rubric B — Audio Takes (Arranger Review)
 
-Evaluate all submitted takes (typically 3–5 from Suno/Udio). Score the best candidate in full (and note why other takes were cut).
+**Producer-review default (2026-12-30):** Liem reviews audio takes by ear when he generates them in Suno. His pass approves the take and picks the selected take, so the Critic does not run an audio round by default. Suno allows 20 downloads a month, and private or streamed takes cannot be heard by agents without an MP3. The Critic uses this rubric only when Liem provides an audio file or asks for a review. Then the existing pass rule and max 2 audio rounds apply.
+
+When that review is requested, evaluate all submitted takes (typically 3–5 from Suno/Udio). Score the best candidate in full (and note why other takes were cut).
 
 Judge each take in two ways:
 
 1. **Listen.** An audio-capable model hears the take: vocal, artifacts, arrangement, harmonica, guitar, and whether the words land.
-2. **Read the Arranger's notes.** The Arranger attaches a `transcript` of the take plus `artifact_notes` (looped sections, rushed or garbled words, metallic or robotic artifacts, timing issues) on the take comment or in `takes.md`.
+2. **Read the Arranger's notes, when they exist.** If Liem shared an MP3 or other audio file, the Arranger attaches a `transcript` of the take plus `artifact_notes` (looped sections, rushed or garbled words, metallic or robotic artifacts, timing issues) on the take comment or in `takes.md`. If no file was shared, those notes are absent.
 
-Comparing the transcript to the approved lyric is a deterministic check. It will run as a GitHub Action later. Until then, do that comparison by hand. A mismatch can support an intelligibility or corruption finding; it does not replace listening.
+Comparing the transcript to the approved lyric is a deterministic check, and only when a transcript exists. It will run as a GitHub Action later. Until then, do that comparison by hand. A mismatch can support an intelligibility or corruption finding; it does not replace listening.
 
 | Criterion | Weight | 1 (Poor) | 3 (Passable) | 5 (Standout) |
 | --- | --- | --- | --- | --- |
@@ -116,8 +118,8 @@ Any triggered gate blocks `PASS` regardless of numeric score:
   - `REJECT` — `weighted_total < 2.80`, unfixable similarity/impersonation gate, or dead premise. Songwriter must restart from a new angle; Arranger must rebuild prompts from scratch.
 - **Max revision rounds:**
   - **Lyrics:** Max **7 rounds** (`round: 1..7`).
-  - **Audio:** Max **2 rounds** (`round: 1..2`, 3–5 takes per round).
-- **Escalation to Liem:** If lyrics still fail to `PASS` on round 7, or audio still fails on round 2, set `escalate_to_producer: true`, add `needs-producer` on the song issue, and tag **Liem Ho**. Stop the autonomous loop. After 7 lyric rounds, the song goes to Liem. He decides whether to supply human edits, override, or shelve the song.
+  - **Audio:** The Critic does not run an audio round by default. When Liem provides a file or asks for a review, max **2 rounds** (`round: 1..2`, 3–5 takes per round).
+- **Escalation to Liem:** If lyrics still fail to `PASS` on round 7, or a requested audio review still fails on round 2, set `escalate_to_producer: true`, add `needs-producer` on the song issue, and tag **Liem Ho**. Stop the autonomous loop. After 7 lyric rounds, the song goes to Liem. He decides whether to supply human edits, override, or shelve the song.
 - **Actionable notes requirement:** Every `REVISE` or `REJECT` must include **at least 2 concrete, pinpointed notes** (line numbers/quoted lines for lyrics; `take_id` + `MM:SS` timestamps for audio). Vague feedback (*"make it punchier"*) is forbidden.
 
 ## 8. Critic Review JSON Record
@@ -140,8 +142,8 @@ Post this structured JSON block in every PR/issue review comment (validated by G
 - `escalate_to_producer` *(boolean)*: `true` only when max round is exhausted without `PASS`.
 - `notes` *(string[])*: Actionable, pinpointed revision notes (min 2 for `REVISE`/`REJECT`).
 - `quotable_line` *(string)*: One punchy in-character line suitable for X posts or the weekly live roast.
-- `transcript` *(string | null)*: Arranger transcript of the scored take. Required for audio; `null` for lyrics.
-- `artifact_notes` *(object | null)*: Arranger artifact notes for the scored take (`looped_sections`, `rushed_or_garbled_words`, `metallic_or_robotic_artifacts`, `timing_issues`). Required for audio; `null` for lyrics.
+- `transcript` *(string | null)*: Arranger transcript of the scored take. Present for an audio review when Liem shared an audio file; otherwise `null`. Always `null` for lyrics.
+- `artifact_notes` *(object | null)*: Arranger artifact notes for the scored take (`looped_sections`, `rushed_or_garbled_words`, `metallic_or_robotic_artifacts`, `timing_issues`). Present for an audio review when Liem shared an audio file; otherwise `null`. Always `null` for lyrics.
 
 ### Example (Lyrics, Round 1 — REVISE)
 
@@ -189,5 +191,6 @@ These earlier open questions are closed:
 
 - **Pass threshold:** start at `3.50` during calibration, then raise to `3.80`.
 - **Copyright tracking:** every lyric version records `human_lyric_contribution`.
-- **Audio review input:** listen with an audio-capable model, and use the Arranger's transcript plus artifact notes.
+- **Audio review input:** listen with an audio-capable model, and use the Arranger's transcript plus artifact notes when those notes exist.
+- **Producer-review default (2026-12-30):** Liem reviews takes by ear. The Critic reviews audio only when he provides a file or asks. See `decisions/2026-12-30-producer-reviews-audio.md`.
 - **Persona backstory:** Liem approved `band/persona.md` as is.

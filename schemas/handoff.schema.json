@@ -45,7 +45,7 @@
     "round": {
       "type": "integer",
       "minimum": 1,
-      "description": "Lyric stages use rounds 1..7. Audio stages use rounds 1..2. After 7 lyric rounds, escalate to Liem with needs-producer."
+      "description": "Lyric stages use rounds 1..7. Audio Critic rounds use 1..2, and only when Liem provides a file or asks for a review. After 7 lyric rounds, escalate to Liem with needs-producer."
     },
     "agent": {
       "type": "string",
@@ -54,7 +54,7 @@
     "model": {
       "type": "string",
       "minLength": 1,
-      "description": "Model name used for this stage. Critic must differ from Songwriter and Arranger. Audio Critic must be audio-capable."
+      "description": "Model name used for this stage. Critic must differ from Songwriter and Arranger. An audio Critic review must be audio-capable. Producer ear review does not use a Critic model."
     },
     "inputs": {
       "type": "array",
@@ -121,8 +121,22 @@
     },
     "takes": {
       "type": "array",
-      "description": "Required on Arranger audio handoffs. Each take carries a transcript and artifact_notes.",
+      "description": "Required on Arranger audio handoffs. Each take logs link, style option, generator/model, and duration if known. Transcript and artifact_notes are optional unless Liem shared an audio file.",
       "items": { "$ref": "#/$defs/take_record" }
+    },
+    "reviewer": {
+      "type": "string",
+      "enum": ["producer", "critic"],
+      "description": "Who reviewed the takes. producer is the default: Liem reviews by ear. critic only when Liem provides a file or asks for an audio review."
+    },
+    "selected_take_id": {
+      "type": ["string", "null"],
+      "description": "Take Liem selected. Null until he picks one."
+    },
+    "producer_verdict": {
+      "type": ["string", "null"],
+      "enum": ["pass", "revise", "reject", null],
+      "description": "Liem's ear-review verdict for the audio handoff. Null while he has not decided."
     },
     "pass_threshold": {
       "type": "number",
@@ -166,7 +180,7 @@
         "required": ["agent"]
       },
       "then": {
-        "required": ["takes"]
+        "required": ["takes", "reviewer"]
       }
     }
   ],
@@ -231,11 +245,39 @@
     "take_record": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["take_id", "transcript", "artifact_notes"],
+      "required": ["take_id", "link", "style_option", "generator", "duration"],
       "properties": {
         "take_id": { "type": "string", "minLength": 1 },
-        "transcript": { "type": "string" },
-        "artifact_notes": { "$ref": "#/$defs/artifact_notes" }
+        "link": { "type": ["string", "null"] },
+        "style_option": { "type": ["string", "null"] },
+        "generator": {
+          "type": ["string", "null"],
+          "description": "Generator and model, for example Suno."
+        },
+        "duration": {
+          "type": ["string", "null"],
+          "description": "Duration if known, for example 2:54. Null when unknown."
+        },
+        "transcript": {
+          "type": ["string", "null"],
+          "description": "Optional. Write only when Liem shares an MP3 or other audio file."
+        },
+        "artifact_notes": {
+          "description": "Optional. Write only when Liem shares an MP3 or other audio file.",
+          "oneOf": [
+            { "type": "null" },
+            { "$ref": "#/$defs/artifact_notes" }
+          ]
+        },
+        "producer_verdict": {
+          "type": ["string", "null"],
+          "enum": ["pass", "revise", "reject", null],
+          "description": "Liem's verdict for this take, when he has given one."
+        },
+        "selected": {
+          "type": "boolean",
+          "description": "True for the take Liem picked."
+        }
       }
     }
   }

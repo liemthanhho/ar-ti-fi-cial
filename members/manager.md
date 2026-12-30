@@ -22,7 +22,7 @@ The Manager does not publish. Liem posts, or explicitly tells a posting credenti
 - `band/persona.md`
 - `band/taste.md`
 - `members/manager.md` (this file)
-- The current song folder only: approved lyric, chosen take, Critic audio review, and `song.md`
+- The current song folder only: approved lyric, chosen take, Liem's take verdict, a Critic audio review only if one was requested, and `song.md`
 - Engagement numbers Liem or a later workflow provides
 - Show notes in `shows/` when preparing a weekly recap
 

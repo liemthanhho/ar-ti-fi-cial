@@ -12,3 +12,4 @@ When Liem picks between lyric versions, takes, or artwork, also add a line to `b
 - Song 001 frozen as the reference; signed GitHub posts. See [`2026-12-30-reference-song-and-signed-posts.md`](2026-12-30-reference-song-and-signed-posts.md).
 - Theme briefs live in `themes/` and are the source of truth. See [`2026-12-30-theme-briefs-in-themes.md`](2026-12-30-theme-briefs-in-themes.md).
 - One issue per song, one PR per stage. Lyric review may run up to 7 rounds; audio stays at 2. See [`2026-12-30-song-workflow.md`](2026-12-30-song-workflow.md).
+- Liem reviews audio takes by ear. The Critic reviews audio only when he provides a file or asks. See [`2026-12-30-producer-reviews-audio.md`](2026-12-30-producer-reviews-audio.md).
