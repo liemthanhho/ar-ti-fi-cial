@@ -1,0 +1,70 @@
+{
+  "song_id": "002-write-it-like-she-would",
+  "stage": "release",
+  "round": 1,
+  "agent": "manager",
+  "model": "grok-bot-manager",
+  "inputs": [
+    "AGENTS.md",
+    "SECURITY.md",
+    "band/persona.md",
+    "band/taste.md",
+    "members/manager.md",
+    "schemas/handoff.schema.json",
+    "templates/",
+    "songs/002-write-it-like-she-would/song.md",
+    "songs/002-write-it-like-she-would/takes.md",
+    "songs/002-write-it-like-she-would/lyrics/v6.md",
+    "songs/002-write-it-like-she-would/reviews/",
+    "themes/2026-12-30-write-it-like-she-would.md",
+    "songs/001-call-me-artificial/ (format reference only)",
+    "decisions/2026-12-30-producer-reviews-audio.md",
+    "Liem posting notes relayed 2026-12-30: personal accounts; X and LinkedIn only"
+  ],
+  "outputs": [
+    "songs/002-write-it-like-she-would/release.md",
+    "songs/002-write-it-like-she-would/reviews/handoff-release-r1.json"
+  ],
+  "done": [
+    "Pointed the package at lyrics/v6.md and take-1 (https://suno.com/s/RhljHpkCnwLj1abY)",
+    "Drafted X launch options, an optional X thread, and a LinkedIn post in Liem's first person",
+    "Drafted a no-face cover-art prompt from the persona palette, plus a release note and a proposed calendar slot",
+    "Recorded 2026-12-30 posting decisions: Liem's personal accounts; X and LinkedIn only",
+    "Set issue #5 label to release-ready",
+    "Recorded Liem's 2026-12-30 answers: thread labeled on first and last post; LinkedIn bio confirmed; release date Wednesday 2027-01-06; song 001 post first"
+  ],
+  "remaining": [
+    "Liem reviews the release package and merges or requests edits",
+    "Liem chooses the post time; 7:00 PM Central Time on 2027-01-06 is proposed"
+  ],
+  "didnt_work": [
+    "No transcript or artifact notes exist for take 1",
+    "templates/ has no release or handoff template"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Draft only. Not approved, not scheduled, not posted.",
+    "No Critic audio round: Liem reviewed take 1 by ear (PR #10, decisions/2026-12-30-producer-reviews-audio.md).",
+    "song.md records 5 Critic lyric rounds, all PASS, scores 4.00 to 4.15, plus a later record-only v6 review at 4.15.",
+    "lyrics/v6.md says no Critic round; the PR #7 Critic comment calls the v6 review round 6 of 7. Flagged for Liem.",
+    "Human lyric contribution: none.",
+    "Suno clip is public as of 2026-12-30. The share page loads publicly with title and lyrics.",
+    "Liem confirmed the LinkedIn line about 5 years of enterprise API work on 2026-12-30.",
+    "Release date Wednesday 2027-01-06 decided by Liem on 2026-12-30. Time still his call.",
+    "Posting order: song 001 first, then song 002 on 2027-01-06. No song 001 post numbers assumed.",
+    "AI-assisted release package."
+  ],
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "No spend in this draft. Cover art was not generated."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-30T22:33:00Z",
+    "finished_at": "2026-12-30T22:43:00Z"
+  }
+}
