@@ -22,7 +22,7 @@ Each take needs a `transcript` and `artifact_notes` (looped sections, rushed or 
 - **generator:** Suno
 - **length:** 2:54
 - **variety:** Default
-- **link:** placeholder
+- **link:** https://suno.com/s/0pQEipUtxCbhVUOo
 - **status:** reference take; not a finished release
 - **vocal:** weary, slightly nasal male vocal (kept; see `band/taste.md`, 2026-12-30)
 - **lyric:** [`lyrics/v1.md`](lyrics/v1.md)

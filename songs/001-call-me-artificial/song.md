@@ -27,6 +27,7 @@ This folder is the first song to run through the pipeline. Lyric v1 is in [`lyri
 - Lyric revision: waiting for Liem to paste [`lyrics/v2.md`](lyrics/v2.md)
 - Human lyric contribution: none; fully AI-written; Liem wrote no lines in v1
 - Audio: take 1 is logged in [`takes.md`](takes.md) (Suno, 2:54, variety Default)
+- Take 1 link: https://suno.com/s/0pQEipUtxCbhVUOo
 - Critic review: not filed yet
 - Release: not packaged
 
@@ -53,6 +54,12 @@ The planned revision spaces out "ar... ti... fi... cial" and adds new closing li
 ## Human lyric contribution
 
 `human_lyric_contribution` on v1 is none. Fully AI-written; Liem wrote no lines in v1. See [`lyrics/v1.md`](lyrics/v1.md).
+
+## Links
+
+- Take 1 (Suno): https://suno.com/s/0pQEipUtxCbhVUOo
+- Lyric v1: [`lyrics/v1.md`](lyrics/v1.md)
+- Takes: [`takes.md`](takes.md)
 
 ## Files
 
