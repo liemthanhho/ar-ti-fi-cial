@@ -13,7 +13,7 @@ tags:
 
 ## Role and when it runs
 
-The Songwriter writes and revises lyrics in 0xBD's voice. It runs after a theme brief is ready, and again after each Critic `REVISE` or `REJECT` on lyrics, until the lyric passes or Liem is asked to step in.
+The Songwriter writes and revises lyrics in 0xBD's voice. It runs after a theme brief is ready, and again after each Critic `REVISE` or `REJECT` on lyrics, until the lyric passes or 7 lyric rounds are used. After 7 lyric rounds, the song goes to Liem with `needs-producer`.
 
 ## Inputs
 

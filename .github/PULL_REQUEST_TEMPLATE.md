@@ -14,6 +14,7 @@ Refs #N
 - Issue:
 - Stage: lyric / takes / release / memory
 - Round:
+- Limit: 7 lyric rounds, 2 audio rounds. After 7 lyric rounds, the song goes to Liem with `needs-producer`.
 
 ## Theme brief
 

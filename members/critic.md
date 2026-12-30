@@ -41,7 +41,7 @@ Liem independently grades the first 10 reviews. Those grades are recorded in `me
 7. **Judge against `band/taste.md` as well as the rubric.** Liem's dated choices are part of the standard. Song 001 is the target example. Never copy its lines. Never modify its folder.
 8. **Never rewrite.** Propose the problem; leave the fix to the Songwriter or Arranger.
 9. **Write `reviews/lyric-rN.json` or `reviews/audio-rN.json` matching the rubric JSON, plus a handoff record.** Copy `pass_threshold` and `calibration_phase`. Audio reviews include `transcript` and `artifact_notes`. Put lyric reviews in the lyric PR and audio reviews in the takes PR. The public review comment should carry the same JSON. Update the song issue label to `lyric-review`, `lyric-approved`, or `take-review`. Do not put stage labels on the PR.
-10. **If the max round fails, set `escalate_to_producer`, add `needs-producer` on the issue, and stop.** Send the leftover notes to Liem. He decides on hand edits. Those edits count in `human_lyric_contribution`.
+10. **If the max round fails, set `escalate_to_producer`, add `needs-producer` on the issue, and stop.** Lyrics may run up to 7 rounds. Audio stays at 2 rounds. After 7 lyric rounds, the song goes to Liem. Send the leftover notes to him. He decides on hand edits. Those edits count in `human_lyric_contribution`.
 
 ## Checks before finishing
 

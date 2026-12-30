@@ -60,7 +60,7 @@ One PR per stage. Each links the issue with `Refs #N`. Only the release PR uses 
 2. Takes PR (Arranger): style prompts, take links, transcripts, and artifact notes. The Critic reviews and picks the best take in the PR. Liem's merge approves the take.
 3. Release PR (Manager): captions, cover-art prompt, and post drafts. Liem's merge approves the release; the issue closes and gets `released`.
 
-Only Liem merges. Max 3 lyric rounds and 2 audio rounds, then `needs-producer`. When rounds are used up, the Critic's leftover notes go to Liem, who decides on hand edits. Those edits count in `human_lyric_contribution`. Pass rule: `members/critic-rubric.md`. Sign every issue body, comment, PR description, and review.
+Only Liem merges. Max 7 lyric rounds and 2 audio rounds. After 7 lyric rounds, the song goes to Liem with `needs-producer`. When rounds are used up, the Critic's leftover notes go to Liem, who decides on hand edits. Those edits count in `human_lyric_contribution`. Pass rule: `members/critic-rubric.md`. Sign every issue body, comment, PR description, and review.
 
 ## Security (summary)
 

@@ -115,9 +115,9 @@ Any triggered gate blocks `PASS` regardless of numeric score:
   - `REVISE` — `weighted_total` from `2.80` up to but not including `pass_threshold`, OR `weighted_total >= pass_threshold` with a criterion `< 3` or a fixable gate (banned cliché, missing label). During calibration (`pass_threshold` `3.50`), that band is **2.80–3.49**. After calibration (`pass_threshold` `3.80`), that band is **2.80–3.79**. Send back with concrete fixes.
   - `REJECT` — `weighted_total < 2.80`, unfixable similarity/impersonation gate, or dead premise. Songwriter must restart from a new angle; Arranger must rebuild prompts from scratch.
 - **Max revision rounds:**
-  - **Lyrics:** Max **3 rounds** (`round: 1..3`).
+  - **Lyrics:** Max **7 rounds** (`round: 1..7`).
   - **Audio:** Max **2 rounds** (`round: 1..2`, 3–5 takes per round).
-- **Escalation to Liem:** If a stage still fails to `PASS` on its max round, set `escalate_to_producer: true` and tag **Liem Ho** on the GitHub issue/PR. Stop the autonomous loop—Liem decides whether to supply human edits, override, or shelve the song.
+- **Escalation to Liem:** If lyrics still fail to `PASS` on round 7, or audio still fails on round 2, set `escalate_to_producer: true`, add `needs-producer` on the song issue, and tag **Liem Ho**. Stop the autonomous loop. After 7 lyric rounds, the song goes to Liem. He decides whether to supply human edits, override, or shelve the song.
 - **Actionable notes requirement:** Every `REVISE` or `REJECT` must include **at least 2 concrete, pinpointed notes** (line numbers/quoted lines for lyrics; `take_id` + `MM:SS` timestamps for audio). Vague feedback (*"make it punchier"*) is forbidden.
 
 ## 8. Critic Review JSON Record
@@ -128,7 +128,7 @@ Post this structured JSON block in every PR/issue review comment (validated by G
 
 - `song_id` *(string)*: GitHub issue slug, e.g. `"2027-01-bus-stop-42"`.
 - `stage` *(enum)*: `"lyrics"` | `"audio"`.
-- `round` *(integer)*: `1..3` for lyrics, `1..2` for audio.
+- `round` *(integer)*: `1..7` for lyrics, `1..2` for audio.
 - `take_id` *(string | null)*: Evaluated take ID for audio (e.g. `"take-03"`), `null` for lyrics.
 - `actions_checks` *(object)*: Pass/fail booleans copied from GitHub Actions (`similarity_ok`, `cliches_ok`, `meter_ok`, `ai_labeled`, `schema_ok`). Audio reviews also carry `transcript_ok` once that Action exists.
 - `hard_fails` *(string[])*: Empty array `[]` if none; otherwise gate codes (`"SIMILARITY"`, `"REAL_ARTIST_REF"`, `"BANNED_CLICHE"`, `"MISSING_AI_LABEL"`, `"SCHEMA_ERROR"`, `"AUDIO_CORRUPTION"`).
