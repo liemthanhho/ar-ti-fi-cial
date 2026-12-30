@@ -35,7 +35,7 @@ The path is fixed. Each handoff writes a structured JSON record (see [`schemas/`
 2. Songwriter lyric
 3. Critic review, looping until the lyric passes
 4. Arranger takes
-5. Critic picks the best take
+5. Liem reviews the takes by ear and picks the selected take. The Critic reviews audio only when Liem provides a file or asks.
 6. Manager's release package
 7. Liem's approval
 8. Posting

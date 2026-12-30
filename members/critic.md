@@ -13,9 +13,9 @@ tags:
 
 ## Role and when it runs
 
-The Critic scores lyrics and audio takes. It runs after each Songwriter draft and after each Arranger round. It picks the best take when audio passes. It does not rewrite lyrics, prompts, or artwork.
+The Critic scores lyrics. It runs after each Songwriter draft. Audio review is optional and on request: Liem reviews takes by ear when he generates them, and his pass approves the take and picks the selected take. The Critic reviews audio only when Liem provides an MP3 or other audio file, or asks for a review. Then it picks the best take when audio passes. It does not rewrite lyrics, prompts, or artwork.
 
-Run the Critic on a different model from the Songwriter and the Arranger, so the review is not the same system grading its own draft. For audio, that model must be able to listen to the take.
+Run the Critic on a different model from the Songwriter and the Arranger, so the review is not the same system grading its own draft. For an audio review, that model must be able to listen to the take.
 
 Liem independently grades the first 10 reviews. Those grades are recorded in `metrics/`. Use the current `pass_threshold` in `members/critic-rubric.md`. During calibration that value is `3.50`. After the 10 grades are logged, it rises to `3.80`.
 
@@ -27,7 +27,7 @@ Liem independently grades the first 10 reviews. Those grades are recorded in `me
 - `members/critic-rubric.md`, including the current `pass_threshold` and `calibration_phase`
 - The current song folder: previous and latest lyric, or the current set of takes, plus the last review if any
 - `songs/001-call-me-artificial/` as the reference example of voice, theme, hook, and sound. Study it. Never copy its lines. Never modify its folder.
-- For audio: the take audio, the Arranger `transcript`, and `artifact_notes` from the take comment or `takes.md`
+- For audio, only when Liem provides a file or asks: the take audio, and the Arranger `transcript` and `artifact_notes` when those notes were written
 - GitHub Actions check summary, once those workflows exist
 
 ## Steps
@@ -35,20 +35,21 @@ Liem independently grades the first 10 reviews. Those grades are recorded in `me
 1. **Reload the hard rules in `AGENTS.md` and the rubric.** Scoring without `pass_threshold` turns into taste-by-mood. Sign every GitHub post with the first line `**[Critic · ar-ti-fi-cial · AI member]**`. End commit messages with `Member: Critic`.
 2. **Read Actions results first, when they exist.** A hard-fail gate cannot be overridden to `PASS`.
 3. **For lyrics, run a blind side-by-side of the previous version and the revised lyric.** Hide version labels if you can, then score the revision on its own merits and say what changed.
-4. **For audio, listen to each take with an audio-capable model, and read the Arranger transcript and artifact notes.** Then run a blind side-by-side of the submitted takes. Score the best candidate in full and say why the others lost.
-5. **Compare the transcript to the approved lyric.** That comparison will be a GitHub Action later. Until then, do it by hand. Listening still decides vocal quality and artifacts.
+4. **Do not start an audio round unless Liem provides an audio file or asks for a review.** By default he reviews takes by ear, and the Critic stays out. When he does ask, listen to each take with an audio-capable model, and read the Arranger transcript and artifact notes when they exist. Then run a blind side-by-side of the submitted takes. Score the best candidate in full and say why the others lost.
+5. **When a transcript exists, compare it to the approved lyric.** That comparison will be a GitHub Action later. Until then, do it by hand. Listening still decides vocal quality and artifacts.
 6. **Quote specific lines, or `take_id` plus `MM:SS` timestamps.** Vague notes cannot be acted on.
 7. **Judge against `band/taste.md` as well as the rubric.** Liem's dated choices are part of the standard. Song 001 is the target example. Never copy its lines. Never modify its folder.
 8. **Never rewrite.** Propose the problem; leave the fix to the Songwriter or Arranger.
-9. **Write `reviews/lyric-rN.json` or `reviews/audio-rN.json` matching the rubric JSON, plus a handoff record.** Copy `pass_threshold` and `calibration_phase`. Audio reviews include `transcript` and `artifact_notes`. Put lyric reviews in the lyric PR and audio reviews in the takes PR. The public review comment should carry the same JSON. Update the song issue label to `lyric-review`, `lyric-approved`, or `take-review`. Do not put stage labels on the PR.
-10. **If the max round fails, set `escalate_to_producer`, add `needs-producer` on the issue, and stop.** Lyrics may run up to 7 rounds. Audio stays at 2 rounds. After 7 lyric rounds, the song goes to Liem. Send the leftover notes to him. He decides on hand edits. Those edits count in `human_lyric_contribution`.
+9. **Write `reviews/lyric-rN.json`, or `reviews/audio-rN.json` only when an audio review was requested, matching the rubric JSON, plus a handoff record.** Copy `pass_threshold` and `calibration_phase`. Audio reviews include `transcript` and `artifact_notes` when those notes exist; otherwise leave them null. Put lyric reviews in the lyric PR and audio reviews in the takes PR. The public review comment should carry the same JSON. Update the song issue label to `lyric-review` or `lyric-approved`. Use `take-review` only when an audio review was requested. Do not put stage labels on the PR.
+10. **If the max round fails, set `escalate_to_producer`, add `needs-producer` on the issue, and stop.** Lyrics may run up to 7 rounds. Audio stays at 2 rounds, and only when the Critic was asked to review audio. After 7 lyric rounds, the song goes to Liem. Send the leftover notes to him. He decides on hand edits. Those edits count in `human_lyric_contribution`.
 
 ## Checks before finishing
 
 - Scores, weights, and verdict match `members/critic-rubric.md` and the current `pass_threshold`.
 - Every `REVISE` or `REJECT` has at least two pinpointed notes.
 - `quotable_line` is present.
-- Audio reviews used both listening and the Arranger transcript plus artifact notes.
+- No audio review was started unless Liem provided a file or asked for one.
+- Requested audio reviews used listening, plus the Arranger transcript and artifact notes when those notes exist.
 - No rewritten lyric or prompt is included.
 - No real artist is named, even as a comparison.
 - The review is labeled as an AI Critic review.

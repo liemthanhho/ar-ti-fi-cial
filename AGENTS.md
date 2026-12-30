@@ -32,7 +32,7 @@ Agents otherwise read only the current song's folder, not the whole catalog. Cod
 
 Each pipeline stage starts a fresh session, reloads the hard rules, and receives only the latest lyric plus the relevant review. Do not carry a previous stage's scratch notes forward unless they are in the song folder.
 
-Pipeline: theme → Songwriter lyric → Critic review (loop until pass) → Arranger takes → Critic picks the best take → Manager release package → Liem approval → posting. Every handoff writes a JSON record that matches `schemas/handoff.schema.json`. Critic reviews also match the JSON in `members/critic-rubric.md`. The Critic pass cutoff is the named value `pass_threshold` in that rubric: `3.50` while `calibration_phase` is true, then `3.80` after Liem grades the first 10 reviews.
+Pipeline: theme → Songwriter lyric → Critic review (loop until pass) → Arranger takes → Liem reviews takes by ear and picks the selected take → Manager release package → Liem approval → posting. The Critic does not run an audio round by default. It reviews audio only when Liem provides a file or asks; then the audio rubric and max 2 audio rounds apply. Lyrics stay on Critic review, up to 7 rounds. Every handoff writes a JSON record that matches `schemas/handoff.schema.json`. Critic reviews also match the JSON in `members/critic-rubric.md`. The Critic pass cutoff is the named value `pass_threshold` in that rubric: `3.50` while `calibration_phase` is true, then `3.80` after Liem grades the first 10 reviews.
 
 ## Shared memory
 
@@ -57,10 +57,10 @@ Stage labels go only on the issue, never on PRs: `theme` → `lyric-draft` → `
 One PR per stage. Each links the issue with `Refs #N`. Only the release PR uses `Closes #N`.
 
 1. Lyric PR (Songwriter): every lyric version, Critic review, and handoff JSON stays in this one PR. Liem's merge approves the lyric.
-2. Takes PR (Arranger): style prompts, take links, transcripts, and artifact notes. The Critic reviews and picks the best take in the PR. Liem's merge approves the take.
+2. Takes PR (Arranger): style prompts, take links, style option, generator/model, duration if known, and Liem's verdict. Transcript and artifact notes only when Liem shares an MP3 or other audio file. Liem's ear review approves the take and picks the selected take. The Critic reviews audio only when Liem provides a file or asks. Liem's merge approves the take.
 3. Release PR (Manager): captions, cover-art prompt, and post drafts. Liem's merge approves the release; the issue closes and gets `released`.
 
-Only Liem merges. Max 7 lyric rounds and 2 audio rounds. After 7 lyric rounds, the song goes to Liem with `needs-producer`. When rounds are used up, the Critic's leftover notes go to Liem, who decides on hand edits. Those edits count in `human_lyric_contribution`. Pass rule: `members/critic-rubric.md`. Sign every issue body, comment, PR description, and review.
+Only Liem merges. Max 7 lyric rounds. Audio rounds run only when the Critic is asked, and then max 2. After 7 lyric rounds, the song goes to Liem with `needs-producer`. When rounds are used up, the Critic's leftover notes go to Liem, who decides on hand edits. Those edits count in `human_lyric_contribution`. Pass rule: `members/critic-rubric.md`. Sign every issue body, comment, PR description, and review.
 
 ## Security (summary)
 
