@@ -13,12 +13,10 @@ tags:
 
 ## Brief
 
-- **Goal:**
-- **Context:**
-- **Done when:**
-- **Avoid:**
-- **Checks:**
-- **What failed last time:** _(optional, for revisions)_
+The brief lives in `themes/YYYY-MM-DD-kebab-title.md`. Link that file here. If this note and the themes/ file disagree, the themes/ file wins.
+
+- **Theme file:**
+- **Issue:**
 
 ## Status
 

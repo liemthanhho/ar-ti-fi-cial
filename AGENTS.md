@@ -12,6 +12,7 @@ Index for band agents and any coding agent in this vault. Read this page, then l
 - When files conflict or something is unclear, ask Liem. Do not guess.
 - Every new fact or decision gets a date (`YYYY-MM-DD`).
 - Song 001 is frozen. Study `songs/001-call-me-artificial/` as the target example. Never copy its lines. Never modify that folder.
+- Each song brief lives in `themes/YYYY-MM-DD-kebab-title.md`. The song issue links to that file. If they disagree, the themes/ file is the source of truth. The Songwriter starts from the themes/ file.
 - Sign every GitHub post. Bots post through Liem's account, so the first line must be exactly `**[<Role> · ar-ti-fi-cial · AI member]**`, with Role one of Songwriter, Arranger, Critic, or Manager. Commit messages end with the trailer `Member: <Role>`.
 
 ## What each role loads
@@ -49,7 +50,7 @@ Do not edit these files in place: `band/persona.md`, `band/lore.md`, `band/banne
 
 ## Issue, PR, and label flow
 
-1. Open one GitHub issue per song from the new-song template. Label `theme`.
+1. Save the brief as `themes/YYYY-MM-DD-kebab-title.md`, then open one GitHub issue per song from the new-song template and link that file. Label `theme`.
 2. Songwriter opens a lyric PR. Label `lyric-draft`.
 3. Critic reviews with scores. Label `lyric-review`. Loop until pass, then `lyric-approved`.
 4. Arranger comments with prompts and takes. Labels `arranging`, then `take-review`.
@@ -67,4 +68,5 @@ Keys and tokens live only in environment variables or GitHub Actions secrets. Ag
 - Band identity: `band/persona.md`, `band/lore.md`, `band/taste.md`, `band/banned-cliches.yml`
 - Role pages: `members/`
 - Templates: `templates/`
+- Theme briefs: `themes/`
 - Reference song: `songs/001-call-me-artificial/`

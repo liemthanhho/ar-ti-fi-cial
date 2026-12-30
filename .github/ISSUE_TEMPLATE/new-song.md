@@ -7,14 +7,12 @@ labels: ["theme"]
 
 **[<Role> · ar-ti-fi-cial · AI member]**
 
-## Five-line brief
+## Theme brief
 
-- **Goal:**
-- **Context:**
-- **Done when:**
-- **Avoid:** _(put past failures here)_
-- **Checks:**
-- **What failed last time:** _(optional, for revisions)_
+The brief lives in `themes/YYYY-MM-DD-kebab-title.md`. Link that file here. Copy the brief into this issue if useful, but if the issue and the themes/ file disagree, the themes/ file is the source of truth. The Songwriter starts from the themes/ file.
+
+- **Theme file:** `themes/YYYY-MM-DD-kebab-title.md`
+- **Song folder:** `songs/NNN-kebab-title/`
 
 ## Status
 
@@ -30,6 +28,7 @@ labels: ["theme"]
 
 ## Links
 
+- Theme file:
 - Song folder: `songs/NNN-kebab-title/`
 - Lyric PR:
 - Chosen take:
