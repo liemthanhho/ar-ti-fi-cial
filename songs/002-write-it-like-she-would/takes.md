@@ -117,7 +117,7 @@ Only he can sign it like she could.
 
 ## Takes
 
-### Take 1
+### Take 1 (selected)
 
 - **id:** take-1
 - **artist:** 0xBD (performer)
@@ -131,17 +131,18 @@ Only he can sign it like she could.
 - **link:** https://suno.com/s/RhljHpkCnwLj1abY
 - **generated:** 2026-12-30, by Liem
 - **selection:** Liem's pick of the 2 versions Suno made from this prompt. The other version was not shared and is not logged.
-- **status:** waiting on audio access for the transcript and artifact notes
+- **status:** selected take
+
+#### audio review
+
+- **reviewer:** Liem (producer), by ear, 2026-12-30 4:21 PM CT
+- **verdict:** PASS
+- **Critic audio round:** none. Liem acted as the audio reviewer for this song, so no Critic audio round was used (0 of 2).
 
 #### transcript
 
-Pending. The clip is private, so the share link's audio can't be fetched without Liem's Suno sign-in, and the Arranger has not heard it. The transcript will not be guessed.
+Not done. The audio download was skipped to save Suno's monthly download limit (Liem's call, 2026-12-30), and the clip is private, so the Arranger never heard the take.
 
 #### artifact_notes
 
-Pending, for the same reason. When the audio is available, check these flagged lines first:
-
-- Verse 1, line 1, "He came into the truck stop out of the January wet" (long, may be rushed)
-- Chorus, line 2, "Get her slant and get her spelling wrong in kind" (dense)
-- Verse 4, line 2, "I slid it back." (short, timing may drift)
-- Verse 3, "tommorow" (will probably sound like "tomorrow")
+Not done, for the same reason. Nobody checked the flagged lines in writing: verse 1 line 1 ("He came into the truck stop out of the January wet"), chorus line 2 ("Get her slant and get her spelling wrong in kind"), verse 4 line 2 ("I slid it back."), and "tommorow" in verse 3.
