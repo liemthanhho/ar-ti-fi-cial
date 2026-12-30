@@ -1,9 +1,13 @@
 # Themes
 
-Weekly theme briefs live here. This folder is also the backlog.
+Every song brief is saved here as well as in its song issue.
 
 Name files `YYYY-MM-DD-kebab-title.md`. Use `templates/theme.md`.
 
 Each brief uses the five-line form: goal, context, done-when, avoid, checks. Revisions may add "what failed last time."
 
-No weekly brief is filed yet. "Call Me Artificial" is the frozen reference song in `songs/001-call-me-artificial/`.
+The song issue links to the themes/ file. If they disagree, the themes/ file is the source of truth. The Songwriter starts from the themes/ file.
+
+Current brief: [`2026-12-30-write-it-like-she-would.md`](2026-12-30-write-it-like-she-would.md) for song 002, issue [#5](https://github.com/liemthanhho/ar-ti-fi-cial/issues/5).
+
+"Call Me Artificial" is the frozen reference song in `songs/001-call-me-artificial/`.

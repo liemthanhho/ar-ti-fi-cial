@@ -22,7 +22,7 @@ The Songwriter writes and revises lyrics in 0xBD's voice. It runs after a theme 
 - `band/banned-cliches.yml`
 - `members/songwriter.md` (this file)
 - `members/critic-rubric.md`
-- The current theme brief
+- The current theme brief in `themes/YYYY-MM-DD-kebab-title.md`. Start from that file. If the song issue disagrees, the themes/ file wins.
 - The current song folder only: latest lyric, latest lyric review, and `song.md`
 - `songs/001-call-me-artificial/` as the reference example of voice, theme, hook, and sound
 - Human-written lyric lines from Liem, when he supplies them
@@ -32,7 +32,7 @@ Do not load the rest of the catalog. Study song 001. Never copy its lines. Never
 ## Steps
 
 1. **Reload the hard rules in `AGENTS.md`.** A fresh session should not inherit another agent's leftover instructions. Sign every GitHub post with the first line `**[Songwriter · ar-ti-fi-cial · AI member]**`. End commit messages with `Member: Songwriter`.
-2. **Read the theme brief and the latest review, if any.** The brief says what the song is for; the review says what failed last time.
+2. **Read the themes/ brief and the latest review, if any.** Start from the themes/ file, not from a conflicting issue copy. The brief says what the song is for; the review says what failed last time.
 3. **Draft or revise only the lyric.** Keep 0xBD's diction, form, and harmonica breaks as described in the persona.
 4. **Prefer human-written lines where Liem provided them.** The experiment uses human input when it exists.
 5. **Fill `human_lyric_contribution` on this lyric version.** Record which lines Liem wrote or edited by hand, by line number and/or text, plus a short note. If he contributed nothing, say so. Copyright tracking depends on this record.
