@@ -53,7 +53,7 @@ Verified against `song.md`, `lyrics/v6.md`, `takes.md`, and `reviews/` on 2026-1
 
 - **2026-12-30:** Posts go out from Liem's own personal accounts. There are no band handles. Captions and post drafts are written in first person from Liem, the human producer, sharing his AI band's song. These are drafts for him to edit.
 - **2026-12-30:** Platforms are X and LinkedIn only, both on Liem's personal accounts.
-- **2026-12-30, Liem's goal, in his words:** "grow an audience on my personal accounts that i can leverage later."
+- **2026-12-30, Liem's goal, in his words:** "grow an audience on my personal accounts"
 - **2026-12-30, Liem decision:** the optional X thread carries the AI-made label on the first post and the last post only.
 - **2026-12-30, posting order:** Liem will first post about song 001, "Call Me Artificial." Song 002 is his second post, on Wednesday 2027-01-06. These drafts do not assume any numbers or reactions from the song 001 post.
 - No personal handles, profile links, or other personal links are included. Public links used here: the Suno take and https://github.com/liemthanhho/ar-ti-fi-cial
