@@ -1,0 +1,42 @@
+# Labels for the ar-ti-fi-cial song pipeline and memory proposals.
+# Create these on the GitHub repo if they are not already present.
+
+- name: theme
+  color: "3B5A7A"
+  description: Theme brief or song still at the theme stage
+
+- name: lyric-draft
+  color: "C8893A"
+  description: Songwriter lyric pull request is open
+
+- name: lyric-review
+  color: "7A5236"
+  description: Critic is reviewing or has reviewed the lyric
+
+- name: lyric-approved
+  color: "2E7D4F"
+  description: Lyric passed Critic review
+
+- name: arranging
+  color: "1C1B19"
+  description: Arranger is writing prompts or collecting takes
+
+- name: take-review
+  color: "8C8F8F"
+  description: Critic is reviewing audio takes
+
+- name: release-ready
+  color: "B8BDC2"
+  description: Manager release package is ready for Liem
+
+- name: released
+  color: "EDE3CC"
+  description: Liem approved and the song was posted
+
+- name: needs-producer
+  color: "B60205"
+  description: Waiting on Liem to decide, edit, or unblock
+
+- name: memory-proposal
+  color: "5319E7"
+  description: Proposed change to shared memory; do not edit those files in place

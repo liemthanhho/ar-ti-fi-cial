@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/liemthanhho/ar-ti-fi-cial/schemas/critic-review.schema.json",
+  "title": "ar-ti-fi-cial Critic review",
+  "description": "Matches the review JSON in members/critic-rubric.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "song_id",
+    "stage",
+    "round",
+    "take_id",
+    "actions_checks",
+    "hard_fails",
+    "scores",
+    "weighted_total",
+    "verdict",
+    "escalate_to_producer",
+    "notes",
+    "quotable_line"
+  ],
+  "properties": {
+    "song_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stage": {
+      "type": "string",
+      "enum": ["lyrics", "audio"]
+    },
+    "round": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3
+    },
+    "take_id": {
+      "type": ["string", "null"]
+    },
+    "actions_checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["similarity_ok", "cliches_ok", "meter_ok", "ai_labeled", "schema_ok"],
+      "properties": {
+        "similarity_ok": { "type": "boolean" },
+        "cliches_ok": { "type": "boolean" },
+        "meter_ok": { "type": "boolean" },
+        "ai_labeled": { "type": "boolean" },
+        "schema_ok": { "type": "boolean" }
+      }
+    },
+    "hard_fails": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "SIMILARITY",
+          "REAL_ARTIST_REF",
+          "BANNED_CLICHE",
+          "MISSING_AI_LABEL",
+          "SCHEMA_ERROR",
+          "AUDIO_CORRUPTION"
+        ]
+      }
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "says_something_pov": { "$ref": "#/$defs/score" },
+        "originality": { "$ref": "#/$defs/score" },
+        "imagery_specificity": { "$ref": "#/$defs/score" },
+        "scansion_singability": { "$ref": "#/$defs/score" },
+        "persona_fit": { "$ref": "#/$defs/score" },
+        "craft_of_form": { "$ref": "#/$defs/score" },
+        "vocal_delivery_artifacts": { "$ref": "#/$defs/score" },
+        "arrangement_fit": { "$ref": "#/$defs/score" },
+        "harmonica_guitar_feel": { "$ref": "#/$defs/score" },
+        "lyric_intelligibility": { "$ref": "#/$defs/score" }
+      }
+    },
+    "weighted_total": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "verdict": {
+      "type": "string",
+      "enum": ["PASS", "REVISE", "REJECT"]
+    },
+    "escalate_to_producer": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "quotable_line": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "stage": { "const": "lyrics" } },
+        "required": ["stage"]
+      },
+      "then": {
+        "properties": {
+          "round": { "maximum": 3 },
+          "take_id": { "type": "null" },
+          "scores": {
+            "required": [
+              "says_something_pov",
+              "originality",
+              "imagery_specificity",
+              "scansion_singability",
+              "persona_fit",
+              "craft_of_form"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "stage": { "const": "audio" } },
+        "required": ["stage"]
+      },
+      "then": {
+        "properties": {
+          "round": { "maximum": 2 },
+          "take_id": { "type": "string", "minLength": 1 },
+          "scores": {
+            "required": [
+              "vocal_delivery_artifacts",
+              "arrangement_fit",
+              "harmonica_guitar_feel",
+              "lyric_intelligibility",
+              "persona_fit"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "verdict": { "enum": ["REVISE", "REJECT"] }
+        },
+        "required": ["verdict"]
+      },
+      "then": {
+        "properties": {
+          "notes": { "minItems": 2 }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    }
+  }
+}

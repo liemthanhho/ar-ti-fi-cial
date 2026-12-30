@@ -1,0 +1,36 @@
+---
+title: "{{title}}"
+song_id: "{{song_id}}"
+date: {{date}}
+status: draft
+ai_labeled: true
+tags:
+  - ar-ti-fi-cial
+  - song
+---
+
+# {{title}}
+
+## Brief
+
+- **Goal:**
+- **Context:**
+- **Done when:**
+- **Avoid:**
+- **Checks:**
+- **What failed last time:** _(optional, for revisions)_
+
+## Status
+
+- [ ] Theme
+- [ ] Songwriter lyric
+- [ ] Critic review
+- [ ] Lyric approved
+- [ ] Arranger takes
+- [ ] Critic picks the best take
+- [ ] Manager release package
+- [ ] Liem approval
+- [ ] Posting
+
+## Notes
+
