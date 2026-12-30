@@ -37,7 +37,6 @@
     "Liem chooses the post date and time"
   ],
   "didnt_work": [
-    "song.md update is being handled separately on this PR; the Manager does not edit song.md",
     "No transcript or artifact notes exist for take 1",
     "templates/ has no release or handoff template"
   ],
@@ -49,7 +48,7 @@
     "song.md records 5 Critic lyric rounds, all PASS, scores 4.00 to 4.15, plus a later record-only v6 review at 4.15.",
     "lyrics/v6.md says no Critic round; the PR #7 Critic comment calls the v6 review round 6 of 7. Flagged for Liem.",
     "Human lyric contribution: none.",
-    "Suno clip is public as of 2026-12-30. The takes.md line that the clip is private predates that.",
+    "Suno clip is public as of 2026-12-30. The share page loads publicly with title and lyrics.",
     "AI-assisted release package."
   ],
   "cost": {
@@ -62,6 +61,6 @@
   },
   "timestamps": {
     "started_at": "2026-12-30T22:33:00Z",
-    "finished_at": "2026-12-30T22:39:00Z"
+    "finished_at": "2026-12-30T22:40:00Z"
   }
 }
