@@ -2,7 +2,8 @@
 title: "Call Me Artificial"
 song_id: 001-call-me-artificial
 date: 2026-12-30
-status: lyric-v1-pasted
+status: reference
+frozen: true
 artist: 0xBD
 performer: 0xBD
 band: ar-ti-fi-cial
@@ -12,44 +13,44 @@ ai_labeled: true
 tags:
   - ar-ti-fi-cial
   - song
+  - reference
 ---
 
 # Call Me Artificial
 
 Calling-card song for ar-ti-fi-cial. Artist: 0xBD (performer), under the band/project ar-ti-fi-cial. Made in Suno. Runtime 2:54.
 
-This folder is the first song to run through the pipeline. Lyric v1 is in [`lyrics/v1.md`](lyrics/v1.md). The revision is still a placeholder in [`lyrics/v2.md`](lyrics/v2.md). Do not invent lines to fill that gap.
+**Reference song. Frozen.** Liem chose this song as the example of what he is looking for: voice, theme, hook, and sound. The style prompt in [`takes.md`](takes.md) is part of that reference. Members study this folder. They never copy its lines, and they never modify it.
+
+Lyric v1 and take 1 stay exactly as recorded.
 
 ## Status
 
+- Status: `reference` / frozen
 - Theme: calling-card opener about being an AI, in 0xBD's voice
-- Lyric v1: pasted in [`lyrics/v1.md`](lyrics/v1.md)
-- Lyric revision: waiting for Liem to paste [`lyrics/v2.md`](lyrics/v2.md)
+- Lyric: [`lyrics/v1.md`](lyrics/v1.md) — frozen
 - Human lyric contribution: none; fully AI-written; Liem wrote no lines in v1
-- Audio: take 1 is logged in [`takes.md`](takes.md) (Suno, 2:54, variety Default)
+- Audio: take 1 in [`takes.md`](takes.md) (Suno, 2:54, variety Default) — frozen
 - Take 1 link: https://suno.com/s/0pQEipUtxCbhVUOo
-- Critic review: not filed yet
-- Release: not packaged
+- Pipeline: not running; this song is the target example, not a draft
 
-## Take 1 — what worked
+## What this reference shows
 
-- Weary, slightly nasal male vocal
-- Foot-tap percussion
-- Harmonica breaks
+- Voice: weary, slightly nasal male vocal
+- Theme: a song still learning how to sound out its own name
+- Hook: "Call me ar-ti-fi-cial" / "Say it slow and say it plain"
+- Sound: sparse acoustic guitar, harmonica, foot-tap, close-mic folk
+- Style prompt: the take 1 prompt in [`takes.md`](takes.md)
 
 Liem kept the male vocal. See [`band/taste.md`](../../band/taste.md) (2026-12-30).
 
-## Take 1 — what failed
+## Take 1 notes already on file
+
+These notes stay as historical record. They are not a request to revise the song.
 
 - Verse 3 looped
 - The word "artificial" was rushed
 - Metallic vocal artifacts
-
-In v1, verse 3 repeats the bridge lines and then the chorus lines. That repeat is a likely cause of the loop. Details are in [`takes.md`](takes.md).
-
-## Revision intent (no lyric text)
-
-The planned revision spaces out "ar... ti... fi... cial" and adds new closing lines to verse 3. Paste the actual revision into [`lyrics/v2.md`](lyrics/v2.md). Do not reconstruct it from memory in this file.
 
 ## Human lyric contribution
 
@@ -63,8 +64,7 @@ The planned revision spaces out "ar... ti... fi... cial" and adds new closing li
 
 ## Files
 
-- [`lyrics/v1.md`](lyrics/v1.md) — original lyric
-- [`lyrics/v2.md`](lyrics/v2.md) — placeholder for the revision
-- [`reviews/`](reviews/) — Critic JSON and handoff records
-- [`takes.md`](takes.md) — take 1 prompt, notes, and pending transcript
-- [`release.md`](release.md) — Manager package, still empty
+- [`lyrics/v1.md`](lyrics/v1.md) — frozen reference lyric
+- [`reviews/`](reviews/) — Critic JSON and handoff records, if any are filed later without changing the lyric or take
+- [`takes.md`](takes.md) — frozen take 1 prompt and notes
+- [`release.md`](release.md) — not a release package for a new draft; this song is the reference

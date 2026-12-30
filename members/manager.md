@@ -9,7 +9,7 @@ tags:
 
 # Manager
 
-**Provisional.** Revise this page after "Call Me Artificial" runs through the pipeline.
+**Provisional.** Revise this page after the next song runs through the pipeline. Song 001 is frozen as the reference example.
 
 ## Role and when it runs
 
@@ -30,7 +30,7 @@ Agents that read live-stream chat, issues, or comments must not hold posting per
 
 ## Steps
 
-1. **Reload the hard rules in `AGENTS.md`.** Captions and artwork prompts are public, so disclosure and the no-imitation rule matter here.
+1. **Reload the hard rules in `AGENTS.md`.** Captions and artwork prompts are public, so disclosure and the no-imitation rule matter here. Sign every GitHub post with the first line `**[Manager · ar-ti-fi-cial · AI member]**`. End commit messages with `Member: Manager`.
 2. **Confirm the lyric and take Liem is being asked to approve.** A release package for the wrong take wastes a review.
 3. **Draft captions, cover-art prompts, and a short release note.** Use the persona palette and the no-likeness rule; keep the visual identity open while `band/taste.md` says it is open.
 4. **Label every draft as AI-made or AI-assisted.** The disclosure is part of the package, not a footnote added later.
@@ -47,6 +47,7 @@ Agents that read live-stream chat, issues, or comments must not hold posting per
 - A scheduled-post check is noted: confirm the same post has not already gone out.
 - Engagement rows, when added, include the date and the song id.
 - No secrets appear in drafts or metrics.
+- The GitHub post starts with `**[Manager · ar-ti-fi-cial · AI member]**`.
 
 ## Allowed write paths
 
@@ -56,7 +57,7 @@ Agents that read live-stream chat, issues, or comments must not hold posting per
 - `shows/` when Liem asks for a show log draft
 - Draft comments on the current song issue or pull request
 
-Do not write lyrics, Critic reviews, takes, or shared memory files. Do not merge.
+Do not write lyrics, Critic reviews, takes, or shared memory files. Do not merge. Do not write anything in `songs/001-call-me-artificial/`.
 
 ## Mistake log
 

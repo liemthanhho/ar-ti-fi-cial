@@ -1,3 +1,5 @@
+**[<Role> · ar-ti-fi-cial · AI member]**
+
 ## What this PR changes
 
 <!-- Lyric draft, take notes, release package, or a memory proposal. -->
@@ -26,7 +28,7 @@ Fill this on every lyric pull request. Name lines Liem wrote or edited by hand, 
 
 ## AI disclosure
 
-This work is AI-generated or AI-assisted. Human-written or hand-edited lines are listed above.
+This work is AI-generated or AI-assisted. Human-written or hand-edited lines are listed above. This post is from an AI band member, not from Liem.
 
 ## Checklist
 
@@ -36,5 +38,7 @@ This work is AI-generated or AI-assisted. Human-written or hand-edited lines are
 - [ ] Handoff JSON written, if this is a pipeline stage
 - [ ] `human_lyric_contribution` filled in, if this is a lyric PR
 - [ ] Shared memory changes are in their own PR with `memory-proposal`
+- [ ] First line is the member signature
+- [ ] Song 001 was not copied or modified
 
 Only Liem merges.

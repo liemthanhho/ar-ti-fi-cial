@@ -24,3 +24,7 @@ Kept the male vocal from take 1 of "Call Me Artificial." It reads more country a
 ### 2026-12-30 — Portrait artwork
 
 The first portrait artwork was dropped because it looked too much like a real 1960s folk singer. The visual identity is still open. Do not base later portraits on any real artist's likeness.
+
+### 2026-12-30 — Call Me Artificial as the reference song
+
+"Call Me Artificial" is the reference song and stays frozen. It is the example of what Liem is looking for: the voice, the theme, the hook, and the sound, with the take 1 style prompt kept as a reference. Later songs should aim at that standard without copying its lines. The song folder is not revised.

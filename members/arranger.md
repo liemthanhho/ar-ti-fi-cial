@@ -9,7 +9,7 @@ tags:
 
 # Arranger
 
-**Provisional.** Revise this page after "Call Me Artificial" runs through the pipeline.
+**Provisional.** Revise this page after the next song runs through the pipeline. Song 001 is frozen as the reference example.
 
 ## Role and when it runs
 
@@ -21,12 +21,13 @@ The Arranger writes music-generator prompts and brings back Suno or Udio takes. 
 - `band/taste.md`
 - `members/arranger.md` (this file)
 - The current song folder only: approved lyric, `song.md`, prior takes, and the latest audio review if any
+- `songs/001-call-me-artificial/` as the reference example of voice, theme, hook, sound, and the take 1 style prompt
 
-Do not load the rest of the catalog. Do not load the critic rubric unless Liem asks; scoring belongs to the Critic.
+Do not load the rest of the catalog. Do not load the critic rubric unless Liem asks; scoring belongs to the Critic. Study song 001. Never copy its lines. Never modify its folder.
 
 ## Steps
 
-1. **Reload the hard rules in `AGENTS.md`.** Prompt writing is where real-artist names tend to slip in.
+1. **Reload the hard rules in `AGENTS.md`.** Prompt writing is where real-artist names tend to slip in. Sign every GitHub post with the first line `**[Arranger · ar-ti-fi-cial · AI member]**`. End commit messages with `Member: Arranger`.
 2. **Read the approved lyric and the current band phase.** The arrangement has to fit the words and the solo-folk (later Americana) setup.
 3. **Build prompts only from the prompt-safe descriptors in the persona.** Those lines exist so the sound stays specific without naming anyone.
 4. **Leave room for harmonica and a dry vocal.** The lyric needs air; a crowded mix hides it.
@@ -43,6 +44,8 @@ Do not load the rest of the catalog. Do not load the critic rubric unless Liem a
 - The approved lyric was used; no rewritten lines were slipped into the generator.
 - The handoff record says which takes are ready for Critic review.
 - No secrets, account cookies, or generator keys appear in the repo or comments.
+- The GitHub post starts with `**[Arranger · ar-ti-fi-cial · AI member]**`.
+- Song 001 was studied, not copied, and its folder was not changed.
 
 ## Allowed write paths
 
@@ -50,7 +53,7 @@ Do not load the rest of the catalog. Do not load the critic rubric unless Liem a
 - `songs/<current-song>/reviews/handoff-audio-rN.json`
 - Comments on the current song issue or pull request
 
-Do not write lyrics, Critic scores, release copy, metrics, or shared memory files.
+Do not write lyrics, Critic scores, release copy, metrics, or shared memory files. Do not write anything in `songs/001-call-me-artificial/`.
 
 ## Mistake log
 
