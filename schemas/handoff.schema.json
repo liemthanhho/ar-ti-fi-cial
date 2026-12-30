@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/liemthanhho/ar-ti-fi-cial/schemas/handoff.schema.json",
   "title": "ar-ti-fi-cial pipeline handoff",
-  "description": "Structured record written at every pipeline handoff. When agent is critic, critic_review must match schemas/critic-review.schema.json and members/critic-rubric.md.",
+  "description": "Structured record written at every pipeline handoff. When agent is critic, critic_review must match schemas/critic-review.schema.json and members/critic-rubric.md. Critic pass/fail uses pass_threshold from that rubric (3.50 during calibration, then 3.80).",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -53,7 +53,7 @@
     "model": {
       "type": "string",
       "minLength": 1,
-      "description": "Model name used for this stage. Critic must differ from Songwriter and Arranger."
+      "description": "Model name used for this stage. Critic must differ from Songwriter and Arranger. Audio Critic must be audio-capable."
     },
     "inputs": {
       "type": "array",
@@ -114,6 +114,23 @@
         "finished_at": { "type": "string", "format": "date-time" }
       }
     },
+    "human_lyric_contribution": {
+      "$ref": "#/$defs/human_lyric_contribution",
+      "description": "Required on Songwriter lyric handoffs. Records which lines Liem wrote or edited by hand."
+    },
+    "takes": {
+      "type": "array",
+      "description": "Required on Arranger audio handoffs. Each take carries a transcript and artifact_notes.",
+      "items": { "$ref": "#/$defs/take_record" }
+    },
+    "pass_threshold": {
+      "type": "number",
+      "description": "Copy of pass_threshold from members/critic-rubric.md when this handoff includes a Critic verdict."
+    },
+    "calibration_phase": {
+      "type": "boolean",
+      "description": "Copy of calibration_phase from members/critic-rubric.md when this handoff includes a Critic verdict."
+    },
     "critic_review": {
       "$ref": "critic-review.schema.json",
       "description": "Required when agent is critic. Field set matches members/critic-rubric.md."
@@ -126,12 +143,99 @@
         "required": ["agent"]
       },
       "then": {
-        "required": ["critic_review"],
+        "required": ["critic_review", "pass_threshold", "calibration_phase"],
         "properties": {
           "scores": { "type": "object" },
           "verdict": { "type": "string", "enum": ["PASS", "REVISE", "REJECT"] }
         }
       }
+    },
+    {
+      "if": {
+        "properties": { "agent": { "const": "songwriter" } },
+        "required": ["agent"]
+      },
+      "then": {
+        "required": ["human_lyric_contribution"]
+      }
+    },
+    {
+      "if": {
+        "properties": { "agent": { "const": "arranger" } },
+        "required": ["agent"]
+      },
+      "then": {
+        "required": ["takes"]
+      }
     }
-  ]
+  ],
+  "$defs": {
+    "human_lyric_contribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lines", "note"],
+      "properties": {
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind"],
+            "properties": {
+              "line_number": { "type": ["integer", "null"], "minimum": 1 },
+              "text": { "type": ["string", "null"] },
+              "kind": { "type": "string", "enum": ["wrote", "edited"] }
+            },
+            "anyOf": [
+              { "required": ["line_number"] },
+              { "required": ["text"] }
+            ]
+          }
+        },
+        "note": {
+          "type": "string",
+          "description": "Short note. If Liem contributed no lines, say so."
+        }
+      }
+    },
+    "artifact_notes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "looped_sections",
+        "rushed_or_garbled_words",
+        "metallic_or_robotic_artifacts",
+        "timing_issues"
+      ],
+      "properties": {
+        "looped_sections": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "rushed_or_garbled_words": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "metallic_or_robotic_artifacts": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "timing_issues": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "note": { "type": "string" }
+      }
+    },
+    "take_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["take_id", "transcript", "artifact_notes"],
+      "properties": {
+        "take_id": { "type": "string", "minLength": 1 },
+        "transcript": { "type": "string" },
+        "artifact_notes": { "$ref": "#/$defs/artifact_notes" }
+      }
+    }
+  }
 }

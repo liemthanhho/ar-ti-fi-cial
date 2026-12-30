@@ -34,14 +34,16 @@ Do not load the rest of the catalog.
 2. **Read the theme brief and the latest review, if any.** The brief says what the song is for; the review says what failed last time.
 3. **Draft or revise only the lyric.** Keep 0xBD's diction, form, and harmonica breaks as described in the persona.
 4. **Prefer human-written lines where Liem provided them.** The experiment uses human input when it exists.
-5. **Scan the draft against `band/banned-cliches.yml` and `band/taste.md`.** Catch known misses before the Critic spends a round.
-6. **Write `lyrics/vN.md` and a handoff JSON record.** The next stage needs a stable file and a structured note, not a chat summary.
-7. **Open or update the lyric pull request.** Public review is part of the experiment.
-8. **If a phrase should be retired, open a separate memory-proposal PR.** Shared memory is never edited in place.
+5. **Fill `human_lyric_contribution` on this lyric version.** Record which lines Liem wrote or edited by hand, by line number and/or text, plus a short note. If he contributed nothing, say so. Copyright tracking depends on this record.
+6. **Scan the draft against `band/banned-cliches.yml` and `band/taste.md`.** Catch known misses before the Critic spends a round.
+7. **Write `lyrics/vN.md` and a handoff JSON record.** Both records include `human_lyric_contribution`. The next stage needs a stable file and a structured note, not a chat summary.
+8. **Open or update the lyric pull request.** Put the same `human_lyric_contribution` in the PR body. Public review is part of the experiment.
+9. **If a phrase should be retired, open a separate memory-proposal PR.** Shared memory is never edited in place.
 
 ## Checks before finishing
 
 - The lyric is labeled AI-generated or AI-assisted.
+- `human_lyric_contribution` is filled in on the lyric file, the handoff JSON, and the lyric PR.
 - No real artist name, real song title, or imitation cue appears.
 - No banned cliché from the YAML list remains.
 - `[Harmonica Break]` or `[Instrumental]` is marked where the arrangement needs air.

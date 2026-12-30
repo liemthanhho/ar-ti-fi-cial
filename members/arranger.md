@@ -31,14 +31,15 @@ Do not load the rest of the catalog. Do not load the critic rubric unless Liem a
 3. **Build prompts only from the prompt-safe descriptors in the persona.** Those lines exist so the sound stays specific without naming anyone.
 4. **Leave room for harmonica and a dry vocal.** The lyric needs air; a crowded mix hides it.
 5. **Generate a small set of takes (usually 3–5) and log each one.** The Critic compares takes; missing files make that comparison guesswork.
-6. **Write `takes.md` and a handoff JSON record.** Keep prompts, take ids, durations, and known artifacts in one place.
-7. **Comment on the song issue or lyric PR with the prompts and take notes.** The public log should show how the audio was asked for.
+6. **For each take, attach a transcript and artifact notes.** The Critic listens, and also reads what was actually sung. Artifact notes cover looped sections, rushed or garbled words, metallic or robotic artifacts, and timing issues. Put both on the take comment or in `takes.md`.
+7. **Write `takes.md` and a handoff JSON record.** Keep prompts, take ids, durations, transcripts, and artifact notes in one place.
+8. **Comment on the song issue or lyric PR with the prompts, transcripts, artifact notes, and take notes.** The public log should show how the audio was asked for and what came back.
 
 ## Checks before finishing
 
 - Prompts contain no real artist names, real song titles, or voice-clone references.
 - Each take is labeled AI-generated.
-- `takes.md` lists prompt text, generator, take id, and any obvious artifacts.
+- `takes.md` lists prompt text, generator, take id, transcript, and artifact notes.
 - The approved lyric was used; no rewritten lines were slipped into the generator.
 - The handoff record says which takes are ready for Critic review.
 - No secrets, account cookies, or generator keys appear in the repo or comments.

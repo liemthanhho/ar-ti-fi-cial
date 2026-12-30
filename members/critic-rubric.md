@@ -1,6 +1,6 @@
 ---
 title: "ar-ti-fi-cial — Critic Rubric & Review Protocol"
-version: 0.1
+version: 0.2
 date: 2026-12-30
 status: draft
 tags:
@@ -8,9 +8,24 @@ tags:
   - critic
   - rubric
   - agent-context
+pass_threshold: 3.50
+calibration_phase: true
 ---
 
 # ar-ti-fi-cial — Critic Rubric & Review Protocol
+
+## Pass threshold
+
+The single named value is **`pass_threshold`**.
+
+| Name | Current value | Note |
+| --- | --- | --- |
+| `pass_threshold` | `3.50` | Raise to `3.80` after calibration. |
+| `calibration_phase` | `true` | `true` until Liem has independently graded the Critic's first 10 reviews in `metrics/`. |
+
+During calibration, a review passes when `weighted_total >= pass_threshold`, no criterion is below 3, and no hard-fail gate trips. After those 10 grades are logged, set `pass_threshold` to `3.80` and `calibration_phase` to `false`. Change the number in this block first; other sections refer to `pass_threshold` rather than a second copy of the cutoff.
+
+`vocal_delivery_artifacts >= 3` still applies to audio, even when the weighted total clears `pass_threshold`.
 
 ## 1. Critic Persona
 
@@ -31,10 +46,12 @@ The pipeline separates mechanical validation from taste and craft:
 
 | Layer | Responsibility |
 | --- | --- |
-| **GitHub Actions (Deterministic)** | Lyric similarity check against known song corpora; syllable/meter counts; banned-cliché scan (`persona.md` §6); required JSON handoff fields; AI-disclosure metadata presence. |
+| **GitHub Actions (Deterministic)** | Lyric similarity check against known song corpora; syllable/meter counts; banned-cliché scan (`persona.md` §6); required JSON handoff fields; AI-disclosure metadata presence; comparison of each take `transcript` to the approved lyric. |
 | **Critic (Taste & Craft)** | Point of view, originality, imagery, singability/scansion feel, `0xBD` persona fit, song form, vocal/audio quality, and an ear-check for derivative phrasing or melodies. |
 
 **Rule:** Read the Actions check summary before scoring. If Actions trips a hard-fail gate, you cannot override it to `PASS`.
+
+Until those workflows exist, compare the Arranger's transcript to the approved lyric by hand and still score the take by ear.
 
 ## 3. Scoring Scale (1–5)
 
@@ -57,11 +74,18 @@ Weighted total is calculated on a **1.00–5.00** scale: `sum(score * weight)`.
 | **Persona Fit (`0xBD`)** | 15% | Off-voice (melodramatic, preachy, sci-fi). | Mostly in character with occasional slips. | Unmistakably the weary, wry 2027 drifter. |
 | **Craft of Form** | 15% | Rambles, flat chorus, or fizzles at the end. | Workable arc, predictable chorus or closer. | Tight structure, earned turn, landing final line. |
 
-- **Pass threshold:** `weighted_total >= 3.80`, **no individual criterion `< 3`**, and **zero hard-fail gates**.
+- **Pass rule:** `weighted_total >= pass_threshold`, **no individual criterion `< 3`**, and **zero hard-fail gates**. See **Pass threshold** above.
 
 ## 5. Rubric B — Audio Takes (Arranger Review)
 
 Evaluate all submitted takes (typically 3–5 from Suno/Udio). Score the best candidate in full (and note why other takes were cut).
+
+Judge each take in two ways:
+
+1. **Listen.** An audio-capable model hears the take: vocal, artifacts, arrangement, harmonica, guitar, and whether the words land.
+2. **Read the Arranger's notes.** The Arranger attaches a `transcript` of the take plus `artifact_notes` (looped sections, rushed or garbled words, metallic or robotic artifacts, timing issues) on the take comment or in `takes.md`.
+
+Comparing the transcript to the approved lyric is a deterministic check. It will run as a GitHub Action later. Until then, do that comparison by hand. A mismatch can support an intelligibility or corruption finding; it does not replace listening.
 
 | Criterion | Weight | 1 (Poor) | 3 (Passable) | 5 (Standout) |
 | --- | --- | --- | --- | --- |
@@ -71,7 +95,7 @@ Evaluate all submitted takes (typically 3–5 from Suno/Udio). Score the best ca
 | **Lyric Intelligibility** | 15% | Swallowed words, garbled lines, or hallucinated lyrics. | Clear overall with 1–2 muddled phrases. | Every key line lands cleanly and matches the approved lyric PR. |
 | **Persona Fit** | 15% | Slick commercial vocal or overt real-artist impersonation. | Believable folk voice, slightly generic. | Unmistakably `0xBD`—weary, country-Americana edge, intimate room. |
 
-- **Pass threshold:** `weighted_total >= 3.80`, **`vocal_delivery_artifacts >= 3`**, **no individual criterion `< 3`**, and **zero hard-fail gates**.
+- **Pass rule:** `weighted_total >= pass_threshold`, **`vocal_delivery_artifacts >= 3`**, **no individual criterion `< 3`**, and **zero hard-fail gates**. See **Pass threshold** above.
 
 ## 6. Hard-Fail Gates
 
@@ -87,8 +111,8 @@ Any triggered gate blocks `PASS` regardless of numeric score:
 ## 7. Review Loop & Escalation Protocol
 
 - **Verdicts:**
-  - `PASS` — Meets threshold, no hard fails. Lyrics move to **Arranger**; Audio moves to **Liem Ho** for final release approval (PR merge).
-  - `REVISE` — `weighted_total` between `2.80` and `3.79`, OR `>= 3.80` with a criterion `< 3` or a fixable gate (banned cliché, missing label). Send back with concrete fixes.
+  - `PASS` — `weighted_total >= pass_threshold`, no criterion below 3, no hard fails. Lyrics move to **Arranger**; Audio moves to **Liem Ho** for final release approval (PR merge).
+  - `REVISE` — `weighted_total` from `2.80` up to but not including `pass_threshold`, OR `weighted_total >= pass_threshold` with a criterion `< 3` or a fixable gate (banned cliché, missing label). During calibration (`pass_threshold` `3.50`), that band is **2.80–3.49**. After calibration (`pass_threshold` `3.80`), that band is **2.80–3.79**. Send back with concrete fixes.
   - `REJECT` — `weighted_total < 2.80`, unfixable similarity/impersonation gate, or dead premise. Songwriter must restart from a new angle; Arranger must rebuild prompts from scratch.
 - **Max revision rounds:**
   - **Lyrics:** Max **3 rounds** (`round: 1..3`).
@@ -106,14 +130,18 @@ Post this structured JSON block in every PR/issue review comment (validated by G
 - `stage` *(enum)*: `"lyrics"` | `"audio"`.
 - `round` *(integer)*: `1..3` for lyrics, `1..2` for audio.
 - `take_id` *(string | null)*: Evaluated take ID for audio (e.g. `"take-03"`), `null` for lyrics.
-- `actions_checks` *(object)*: Pass/fail booleans copied from GitHub Actions (`similarity_ok`, `cliches_ok`, `meter_ok`, `ai_labeled`, `schema_ok`).
+- `actions_checks` *(object)*: Pass/fail booleans copied from GitHub Actions (`similarity_ok`, `cliches_ok`, `meter_ok`, `ai_labeled`, `schema_ok`). Audio reviews also carry `transcript_ok` once that Action exists.
 - `hard_fails` *(string[])*: Empty array `[]` if none; otherwise gate codes (`"SIMILARITY"`, `"REAL_ARTIST_REF"`, `"BANNED_CLICHE"`, `"MISSING_AI_LABEL"`, `"SCHEMA_ERROR"`, `"AUDIO_CORRUPTION"`).
 - `scores` *(object)*: Criterion keys with integer scores `1..5`.
 - `weighted_total` *(number)*: Rounded to 2 decimals (`1.00–5.00`).
+- `pass_threshold` *(number)*: Copy the current value from this file (`3.50` during calibration).
+- `calibration_phase` *(boolean)*: Copy the current value from this file.
 - `verdict` *(enum)*: `"PASS"` | `"REVISE"` | `"REJECT"`.
 - `escalate_to_producer` *(boolean)*: `true` only when max round is exhausted without `PASS`.
 - `notes` *(string[])*: Actionable, pinpointed revision notes (min 2 for `REVISE`/`REJECT`).
 - `quotable_line` *(string)*: One punchy in-character line suitable for X posts or the weekly live roast.
+- `transcript` *(string | null)*: Arranger transcript of the scored take. Required for audio; `null` for lyrics.
+- `artifact_notes` *(object | null)*: Arranger artifact notes for the scored take (`looped_sections`, `rushed_or_garbled_words`, `metallic_or_robotic_artifacts`, `timing_issues`). Required for audio; `null` for lyrics.
 
 ### Example (Lyrics, Round 1 — REVISE)
 
@@ -140,6 +168,8 @@ Post this structured JSON block in every PR/issue review comment (validated by G
     "craft_of_form": 3
   },
   "weighted_total": 3.50,
+  "pass_threshold": 3.50,
+  "calibration_phase": true,
   "verdict": "REVISE",
   "escalate_to_producer": false,
   "notes": [
@@ -147,6 +177,17 @@ Post this structured JSON block in every PR/issue review comment (validated by G
     "Verse 3 lines 3-4 cram 15 syllables into a 10-syllable pocket; trim two words so the vocal doesn't rush.",
     "Final verse repeats the chorus setup instead of turning the story—give the driver a closing line that stings."
   ],
-  "quotable_line": "Verse one had dirt under its fingernails, then the chorus walked straight into a gift shop."
+  "quotable_line": "Verse one had dirt under its fingernails, then the chorus walked straight into a gift shop.",
+  "transcript": null,
+  "artifact_notes": null
 }
 ```
+
+## Settled questions (2026-12-30)
+
+These earlier open questions are closed:
+
+- **Pass threshold:** start at `3.50` during calibration, then raise to `3.80`.
+- **Copyright tracking:** every lyric version records `human_lyric_contribution`.
+- **Audio review input:** listen with an audio-capable model, and use the Arranger's transcript plus artifact notes.
+- **Persona backstory:** Liem approved `band/persona.md` as is.

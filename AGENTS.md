@@ -29,7 +29,7 @@ Agents read only the current song's folder, not the whole catalog. Coding agents
 
 Each pipeline stage starts a fresh session, reloads the hard rules, and receives only the latest lyric plus the relevant review. Do not carry a previous stage's scratch notes forward unless they are in the song folder.
 
-Pipeline: theme → Songwriter lyric → Critic review (loop until pass) → Arranger takes → Critic picks the best take → Manager release package → Liem approval → posting. Every handoff writes a JSON record that matches `schemas/handoff.schema.json`. Critic reviews also match the JSON in `members/critic-rubric.md`.
+Pipeline: theme → Songwriter lyric → Critic review (loop until pass) → Arranger takes → Critic picks the best take → Manager release package → Liem approval → posting. Every handoff writes a JSON record that matches `schemas/handoff.schema.json`. Critic reviews also match the JSON in `members/critic-rubric.md`. The Critic pass cutoff is the named value `pass_threshold` in that rubric: `3.50` while `calibration_phase` is true, then `3.80` after Liem grades the first 10 reviews.
 
 ## Shared memory
 
@@ -54,7 +54,7 @@ Do not edit these files in place: `band/persona.md`, `band/lore.md`, `band/banne
 5. Manager posts the release package. Label `release-ready`. If Liem must decide, add `needs-producer`.
 6. Liem approves by merging. Label `released`.
 
-Max lyric rounds: 3. Max audio rounds: 2. Then escalate to Liem. Rubric details: `members/critic-rubric.md`.
+Max lyric rounds: 3. Max audio rounds: 2. Then escalate to Liem. Pass rule and `pass_threshold`: `members/critic-rubric.md`.
 
 ## Security (summary)
 

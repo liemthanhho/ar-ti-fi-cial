@@ -43,6 +43,10 @@ Liem kept the male vocal. See `band/taste.md` (2026-12-30).
 
 The revised lyric spaces out the hook as "ar... ti... fi... cial" and adds new closing lines to verse 3. Paste the actual revision into `lyrics/v2.md`. Do not reconstruct it from memory in this file.
 
+## Human lyric contribution
+
+Fill `human_lyric_contribution` on every lyric version after the lyrics are pasted. See `lyrics/v1.md` and `lyrics/v2.md`.
+
 ## Files
 
 - `lyrics/v1.md` — placeholder for the original lyric
