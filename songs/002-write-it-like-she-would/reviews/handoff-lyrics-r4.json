@@ -1,0 +1,61 @@
+{
+  "song_id": "002-write-it-like-she-would",
+  "stage": "lyrics",
+  "round": 4,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #5 (theme brief)",
+    "songs/002-write-it-like-she-would/lyrics/v3.md",
+    "Critic round 3 review (PR #7 comment 8235320334)",
+    "Liem's request for another pass (2026-12-30 3:39 PM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/002-write-it-like-she-would/lyrics/v4.md"
+  ],
+  "done": [
+    "Chorus line 2: replaced the overclaiming 'Get the spelling wrong in every line' with 'Spell \"tomorrow\" wrong the way she did each time', since she misspelled one word; kept the time / mine rhyme",
+    "Verse 4 line 2: uncrammed to 'He slid the pen to me to sign it. I slid it back.'",
+    "Verse 3: replaced the greeting-card 'I'm proud of how you grew' with her voice, 'go buy some shoes that fit', and rhymed the next line 'cause she always did'",
+    "Verse 1: added a place, 'He came into the truck stop', which also sets up the counter in verse 4",
+    "Kept the hook, the 'more later' ending, 'That's her, that's her exactly', and the 'tommorow' detail",
+    "Self-scanned against band/banned-cliches.yml and the brief's sympathy-card list: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 4 (of up to 7)"
+  ],
+  "didnt_work": [
+    "v3 chorus line 2 overclaimed",
+    "v3 verse 4 line 2 was crammed",
+    "v3 verse 3 'I'm proud of how you grew' read like a greeting card",
+    "v3 verse 1 had weather but no place"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Round-limit exception: Liem approved raising the lyric round limit from 3 to 7 on 2026-12-30 (3:38 PM CT) and asked for this pass (3:39 PM CT). AGENTS.md on main still said 3 when this was written; the change to 7 is pending in PR #8.",
+    "Verse 3 lines 3-4 now rhyme slant (fit / did)."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v4."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-30T21:39:30Z",
+    "finished_at": "2026-12-30T21:40:38Z"
+  }
+}

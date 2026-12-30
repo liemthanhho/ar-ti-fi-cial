@@ -1,0 +1,60 @@
+{
+  "song_id": "002-write-it-like-she-would",
+  "stage": "lyrics",
+  "round": 5,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #5 (theme brief)",
+    "songs/002-write-it-like-she-would/lyrics/v4.md",
+    "Critic round 4 review (PR #7 comment 8235547926)",
+    "Liem's request for round 5 on the three notes (2026-12-30 3:44 PM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/002-write-it-like-she-would/lyrics/v5.md"
+  ],
+  "done": [
+    "Chorus line 2: moved back toward v3 with 'Get her slant and get her spelling wrong in kind', so the chorus no longer names 'tomorrow' before verse 3 shows it, and 'in kind' keeps it from overclaiming",
+    "Verse 1 line 1: trimmed from about 14 syllables to 10, 'He hit the truck stop out of January wet', keeping the place and the month",
+    "Verse 3: the flat ending 'cause she always did' became 'Hardest word I ever writ.', a dry punchline that still rhymes with 'fit'",
+    "Kept all of v4's fixes, 'go buy some shoes that fit', the hook, 'That's her, that's her exactly', and the 'more later' ending",
+    "The tomorrow misspelling now appears twice (verse 2 setup, verse 3 payoff), down from four",
+    "Self-scanned against band/banned-cliches.yml and the brief's sympathy-card list: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 5 (of up to 7)"
+  ],
+  "didnt_work": [
+    "v4 chorus named the 'tomorrow' misspelling before verse 3, so verse 3's payoff repeated",
+    "v4 verse 1 line 1 was crowded",
+    "v4 verse 3 ended flat"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Round limit: Liem approved 7 lyric rounds on 2026-12-30; the rule change is pending in PR #8.",
+    "'writ' is deliberate folk dialect for the rhyme and the joke."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v5."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-30T21:44:50Z",
+    "finished_at": "2026-12-30T21:45:24Z"
+  }
+}
