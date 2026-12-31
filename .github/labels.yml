@@ -13,11 +13,11 @@
 
 - name: lyric-review
   color: "7A5236"
-  description: Critic is reviewing or has reviewed the lyric
+  description: Lyric is in Critic review rounds; Songwriter sets it when v1 goes to the Critic
 
 - name: lyric-approved
   color: "2E7D4F"
-  description: Lyric passed Critic review
+  description: Liem approved a final lyric in his own words; a Critic PASS alone does not set it
 
 - name: arranging
   color: "1C1B19"
