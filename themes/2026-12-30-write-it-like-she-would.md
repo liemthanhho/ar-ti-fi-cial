@@ -31,4 +31,4 @@ This file is the source of truth for the brief. The song issue links here. If th
 **Checks:** It scans and could be sung. It has concrete, ordinary details such as handwriting, a nickname, or a grocery list. The AI's point of view and its limits are clear. The ending is honest instead of tidy. The AI label is in the PR. `human_lyric_contribution` is filled in (none, unless Liem adds lines).
 
 ---
-Pipeline: Songwriter lyric PR (`lyric-draft`), then Critic review (`lyric-review`), looping for at most 3 rounds, then `lyric-approved` or `needs-producer`. Only Liem merges.
+Pipeline: Songwriter lyric PR (`lyric-draft`), then Critic review (`lyric-review`), looping for up to 7 rounds, then `lyric-approved` or `needs-producer`. Only Liem merges.
