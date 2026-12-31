@@ -228,7 +228,7 @@ Liem, before any post:
 - No transcript or artifact notes exist for take 1.
 - Critic lyric reviews live as PR #14 comments. `reviews/lyric-rN.json` files are not in the folder.
 - Issue #12 body still says the theme PR is coming. `themes/2026-12-31-hold-music.md` is on `main`. The themes/ file is the source of truth.
-- Issue #12 is still labeled `arranging`. The Manager tried to set `release-ready` on 2026-12-31 and GitHub returned 403.
+- The Manager set issue #12 to `release-ready` on 2026-12-31.
 - `templates/` has no release or handoff template. This package follows song 002's `release.md` shape and `schemas/handoff.schema.json`.
 
 ## Checks before finishing

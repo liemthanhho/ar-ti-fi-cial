@@ -38,17 +38,16 @@
     "Recorded Liem's 2026-12-31 verdict: Publishing is my pass; no note needed.",
     "Recorded Liem's 2026-12-31 length acceptance: Fine as is.",
     "Recorded Liem's 2026-12-31 release slot: Wednesday 2027-01-13, 7:00 PM Central Time. Not scheduled.",
-    "Takes PR #16 merged on 2026-12-31. Liem's merge approved the take."
+    "Takes PR #16 merged on 2026-12-31. Liem's merge approved the take.",
+    "The Manager set issue #12 to `release-ready` on 2026-12-31."
   ],
   "remaining": [
-    "Set issue #12 label to release-ready; GitHub returned 403 on 2026-12-31, issue still labeled arranging",
     "Liem reviews the release package and merges or requests edits",
     "Liem posts on the decided slot; this package does not schedule"
   ],
   "didnt_work": [
     "No transcript or artifact notes exist for take 1",
-    "templates/ has no release or handoff template",
-    "Could not set issue #12 to release-ready: GitHub API 403 Resource not accessible by integration"
+    "templates/ has no release or handoff template"
   ],
   "scores": null,
   "verdict": null,
