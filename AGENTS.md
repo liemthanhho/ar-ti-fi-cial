@@ -52,7 +52,7 @@ Do not edit these files in place: `band/persona.md`, `band/lore.md`, `band/banne
 
 One issue per song is the song's home until release: brief, current stage, and links to every PR. The brief lives in `themes/YYYY-MM-DD-kebab-title.md`. The issue links to it.
 
-Stage labels go only on the issue, never on PRs: `theme` → `lyric-draft` → `lyric-review` → `lyric-approved` → `arranging` → `take-review` → `release-ready` → `released`. Add `needs-producer` whenever Liem must decide. Whoever moves a song forward updates the issue label. `memory-proposal` is the one label that goes on PRs.
+Stage labels go only on the issue, never on PRs: `theme` → `lyric-draft` → `lyric-review` → `lyric-approved` → `arranging` → `take-review` → `release-ready` → `released`. Add `needs-producer` whenever Liem must decide. Whoever moves a song forward updates the issue label. Lyric labels: the Songwriter sets `lyric-draft` when it opens the lyric PR and `lyric-review` when it sends v1 to the Critic. The issue stays at `lyric-review` through every Critic round, PASS or REVISE. `lyric-approved` goes on only after Liem approves a final lyric in his own words (a message or comment naming the final version, or his merge of the lyric PR); the Songwriter sets it then. A Critic PASS never sets it. `memory-proposal` is the one label that goes on PRs.
 
 One PR per stage. Each links the issue with `Refs #N`. Only the release PR uses `Closes #N`.
 

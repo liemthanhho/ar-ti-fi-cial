@@ -13,3 +13,7 @@ When Liem picks between lyric versions, takes, or artwork, also add a line to `b
 - Theme briefs live in `themes/` and are the source of truth. See [`2026-12-30-theme-briefs-in-themes.md`](2026-12-30-theme-briefs-in-themes.md).
 - One issue per song, one PR per stage. Lyric review may run up to 7 rounds; audio stays at 2. See [`2026-12-30-song-workflow.md`](2026-12-30-song-workflow.md).
 - Liem reviews audio takes by ear. The Critic reviews audio only when he provides a file or asks. See [`2026-12-30-producer-reviews-audio.md`](2026-12-30-producer-reviews-audio.md).
+
+## 2026-12-31
+
+- `lyric-approved` goes on the song issue only after Liem approves a final lyric in his own words. The Songwriter moves the issue to `lyric-review` when v1 goes to the Critic, and it stays there through every round. See [`2026-12-31-lyric-approved-needs-liem.md`](2026-12-31-lyric-approved-needs-liem.md).
