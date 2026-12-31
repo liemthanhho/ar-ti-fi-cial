@@ -1,0 +1,58 @@
+{
+  "song_id": "003-hold-music",
+  "stage": "lyrics",
+  "round": 4,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #12 (theme brief)",
+    "songs/003-hold-music/lyrics/v3.md",
+    "Critic round 3 review (PR #14 comment 8264218152)",
+    "Liem's request for round 4 on the three nits (2026-12-31 2:05 PM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/003-hold-music/lyrics/v4.md"
+  ],
+  "done": [
+    "Verse 1 line 4: removed the second 'read' with 'The baby cried when I quoted the price.'",
+    "Verse 3 lines 1-2: put a caller in the verse and brought back the absurd touch of the same form: 'A man held his phone until it was warm, / And spelled his name twice for the same form,'; lines 3-4 keep 0xBD's 'I've never' contrast",
+    "Changed only those three lines; everything else is word for word from v3",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001/002 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 4 (of up to 7), with a blind comparison against v3 as Liem asked"
+  ],
+  "didnt_work": [
+    "v3 'read' used twice in verse 1",
+    "v3 'signed my name twice on a form' lost the absurdity of 'the same form'",
+    "v3 verse 3 had no caller in it"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Verse 3 lines 1-2 now describe a caller, so 0xBD's 'I've never' only arrives in lines 3-4; watch that the contrast still lands.",
+    "'Same form' returns with a lighter stress pattern than v2's 'printed my name twice on the same form'."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v4."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-31T20:05:59Z",
+    "finished_at": "2026-12-31T20:05:59Z"
+  }
+}

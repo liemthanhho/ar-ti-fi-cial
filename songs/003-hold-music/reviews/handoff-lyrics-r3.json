@@ -1,0 +1,62 @@
+{
+  "song_id": "003-hold-music",
+  "stage": "lyrics",
+  "round": 3,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #12 (theme brief)",
+    "songs/003-hold-music/lyrics/v2.md",
+    "Critic round 2 review (PR #14 comment 8264150034)",
+    "Liem's request for round 3 on the leftovers (2026-12-31 2:02 PM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/003-hold-music/lyrics/v3.md"
+  ],
+  "done": [
+    "Verse 1 line 2: replaced the 'two / thirty-two' echo rhyme with 'I told her she was eleventh in the queue'",
+    "Verse 1 line 4: cut the 12-syllable line to 'The baby cried when I read the price.'",
+    "Verse 3 line 2: eased the stress pile-up to 'Or signed my name twice on a form,'",
+    "Bridge line 2: replaced 'forty seconds old' with 'Eight bars, a key change, and it starts back cold,'",
+    "Bridge line 4: replaced the unchanged last line with 'I still don't know if it's meant to make you stay.', which ties the hold loop back to the hook",
+    "Changed only those five lines; kept 'He pressed zero seven times to get past me', the chorus, and verse 4 word for word",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001/002 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 3 (of up to 7), with a blind comparison against v2 as Liem asked"
+  ],
+  "didnt_work": [
+    "v2 'two / thirty-two' rhyme",
+    "v2 12-syllable 'baby cried' line",
+    "v2 verse 3 line 2 stress pile-up",
+    "v2 'forty seconds old'",
+    "v2 last bridge line"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "The bridge now ends on 'stay', so it leans on the chorus word; watch that it reads as a turn, not a repeat."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v3."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-31T20:02:20Z",
+    "finished_at": "2026-12-31T20:02:38Z"
+  }
+}

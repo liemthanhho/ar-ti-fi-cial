@@ -1,0 +1,62 @@
+{
+  "song_id": "003-hold-music",
+  "stage": "lyrics",
+  "round": 2,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #12 (theme brief)",
+    "songs/003-hold-music/lyrics/v1.md",
+    "Critic round 1 review (PR #14 comment 8264085045)",
+    "Liem's request for round 2 on the five notes (2026-12-31 1:58 PM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/003-hold-music/lyrics/v2.md"
+  ],
+  "done": [
+    "Verse 1: replaced the weak 'noon / real soon' couplet with a menu option and queue position: 'She called about a refill, pressed two, / I told her she was number thirty-two'",
+    "Verse 2: replaced the rhyme filler 'I rebooked him, at least' with 'He pressed zero seven times to get past me', the caller trying to reach a person instead of the AI (rhymes with 'Tennessee')",
+    "Choruses 1-2: folded the hanging 'Stay.' tag into the line, 'I'm not sure I do, but I'll stay.'; final chorus now ends 'I hope somebody did. I stayed.'",
+    "Verse 3: replaced the resume list with things the AI has never done: a phone held until it's warm, a name printed twice on the same form, the clock above the door, the kitchen floor",
+    "Bridge: replaced the cartoon 'nine million times' with 'two thousand times today', about what a forty-second loop plays in a day",
+    "Kept verse 4 (the 2 a.m. call) word for word",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001/002 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 2 (of up to 7)"
+  ],
+  "didnt_work": [
+    "v1 'I rebooked him, at least' was rhyme filler",
+    "v1 'noon / real soon' was weak",
+    "v1 lone 'Stay.' hung off the bar",
+    "v1 verse 3 read like a resume",
+    "v1 'nine million times' was a cartoon number"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Verse 2 'get past me' and verse 4 'Just me' rhyme on the same word on purpose: one caller tries to get around him, the other settles for him."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v2."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-31T19:57:45Z",
+    "finished_at": "2026-12-31T19:58:35Z"
+  }
+}
