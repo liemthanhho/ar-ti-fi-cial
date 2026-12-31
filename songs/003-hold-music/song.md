@@ -2,7 +2,7 @@
 title: "Hold Music"
 song_id: 003-hold-music
 date: 2026-12-31
-status: arranging
+status: release-ready
 artist: 0xBD
 performer: 0xBD
 band: ar-ti-fi-cial
@@ -30,11 +30,11 @@ The song issue stays open until release. Stage labels go on that issue only. Lyr
 
 - [x] Theme
 - [x] Lyric PR
-- [ ] Takes PR
+- [x] Takes PR
 - [ ] Release PR
 - [ ] Released
 
-Current stage: arranging. Takes PR: [#16](https://github.com/liemthanhho/ar-ti-fi-cial/pull/16).
+Current stage: release-ready. Release PR: [#17](https://github.com/liemthanhho/ar-ti-fi-cial/pull/17).
 
 ## Lyric
 
@@ -60,16 +60,16 @@ Style prompts and take notes live in [`takes.md`](takes.md).
 
 - **Chosen take:** take 1, https://suno.com/s/RTNLV7aRCfWH00T3
 - **Generator:** Suno v6.1
-- **Length:** 4:09
+- **Length:** 4:09. Liem said the 4:09 length is fine, even though it runs past the 2:30–4:00 target.
 - **Style option:** C
-- **Selection:** Liem published take 1 on 2026-12-31, recorded as a producer PASS by ear; he gave no separate written verdict.
+- **Selection:** Liem published take 1 on 2026-12-31 and confirmed in chat that publishing is his pass; no separate note needed.
 - **Audio review:** producer, per [PR #10](https://github.com/liemthanhho/ar-ti-fi-cial/pull/10). There was no Critic audio round.
 - **Exclude list:** the exclude list used in Suno left out "backing vocals" (see [`takes.md`](takes.md)).
-- **Takes PR:** [#16](https://github.com/liemthanhho/ar-ti-fi-cial/pull/16) is open, not merged.
+- **Takes PR:** [#16](https://github.com/liemthanhho/ar-ti-fi-cial/pull/16) merged on 2026-12-31.
 
 ## Release
 
-Not started. The release package will come from the Manager.
+Release package: [`release.md`](release.md). Release PR: [#17](https://github.com/liemthanhho/ar-ti-fi-cial/pull/17). Planned release Wed 2027-01-13 at 7 PM CT on Liem's personal X and LinkedIn. Not released.
 
 ## Human lyric contribution
 
@@ -82,6 +82,7 @@ Not started. The release package will come from the Manager.
 - Issue: [#12](https://github.com/liemthanhho/ar-ti-fi-cial/issues/12)
 - Lyric PR: [#14](https://github.com/liemthanhho/ar-ti-fi-cial/pull/14)
 - Takes PR: [#16](https://github.com/liemthanhho/ar-ti-fi-cial/pull/16)
+- Release PR: [#17](https://github.com/liemthanhho/ar-ti-fi-cial/pull/17)
 - Chosen take: https://suno.com/s/RTNLV7aRCfWH00T3
 
 ## Notes

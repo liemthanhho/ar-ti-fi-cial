@@ -48,7 +48,6 @@
   "didnt_work": [
     "No transcript or artifact notes exist for take 1",
     "templates/ has no release or handoff template",
-    "song.md still says takes PR #16 is open; Manager did not edit song.md",
     "Could not set issue #12 to release-ready: GitHub API 403 Resource not accessible by integration"
   ],
   "scores": null,
