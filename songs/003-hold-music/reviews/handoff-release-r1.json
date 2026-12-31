@@ -12,15 +12,17 @@
     "members/manager.md",
     "schemas/handoff.schema.json",
     "templates/",
+    "songs/003-hold-music/song.md",
+    "songs/003-hold-music/takes.md",
     "songs/003-hold-music/lyrics/v5.md",
     "songs/003-hold-music/reviews/",
     "themes/2026-12-31-hold-music.md",
     "songs/001-call-me-artificial/ (format reference only)",
     "songs/002-write-it-like-she-would/release.md (format)",
     "songs/002-write-it-like-she-would/reviews/handoff-release-r1.json (format)",
-    "PR #16 takes.md on branch cursor/song-003-takes (read only; not copied)",
     "PR #14 Critic lyric comments",
-    "Liem posting notes relayed 2026-12-31: personal accounts; X and LinkedIn only"
+    "Liem posting notes relayed 2026-12-31: personal accounts; X and LinkedIn only",
+    "Liem answers relayed 2026-12-31 2:50 PM CT: release slot, take length, verdict"
   ],
   "outputs": [
     "songs/003-hold-music/release.md",
@@ -28,36 +30,40 @@
   ],
   "done": [
     "Pointed the package at lyrics/v5.md and take-1 (https://suno.com/s/RTNLV7aRCfWH00T3)",
+    "Re-checked take facts against songs/003-hold-music/takes.md on main after takes PR #16 merged",
     "Drafted X launch options, an optional X thread, and a LinkedIn post in Liem's first person",
-    "Drafted a no-face cover-art prompt from the persona palette, plus a release note and a proposed calendar slot",
+    "Ended hook quotes in posts with a period (Liem, 2026-12-31); lyric file has a comma",
+    "Drafted a no-face cover-art prompt from the persona palette, plus a release note",
     "Recorded 2026-12-31 posting decisions: Liem's personal accounts; X and LinkedIn only",
-    "Left issue #12 labels unchanged while takes PR #16 is still open"
+    "Recorded Liem's 2026-12-31 verdict: Publishing is my pass; no note needed.",
+    "Recorded Liem's 2026-12-31 length acceptance: Fine as is.",
+    "Recorded Liem's 2026-12-31 release slot: Wednesday 2027-01-13, 7:00 PM Central Time. Not scheduled.",
+    "Takes PR #16 merged on 2026-12-31. Liem's merge approved the take."
   ],
   "remaining": [
-    "Takes PR #16 merges",
-    "Manager re-checks the take entry and sets issue #12 to release-ready after #16 merges",
+    "Set issue #12 label to release-ready; GitHub returned 403 on 2026-12-31, issue still labeled arranging",
     "Liem reviews the release package and merges or requests edits",
-    "Liem chooses the post date and time; Wednesday 2027-01-13, 7:00 PM Central Time is proposed"
+    "Liem posts on the decided slot; this package does not schedule"
   ],
   "didnt_work": [
-    "takes.md is not on main; take facts were read from open PR #16",
-    "song.md is not in songs/003-hold-music/",
     "No transcript or artifact notes exist for take 1",
-    "templates/ has no release or handoff template"
+    "templates/ has no release or handoff template",
+    "song.md still says takes PR #16 is open; Manager did not edit song.md",
+    "Could not set issue #12 to release-ready: GitHub API 403 Resource not accessible by integration"
   ],
   "scores": null,
   "verdict": null,
   "notes": [
     "Draft only. Not approved, not scheduled, not posted.",
-    "Takes PR #16 is still open. This package waits on that merge.",
-    "PR #16 takes.md records PASS from Liem publishing the take; he gave no separate written verdict.",
-    "No Critic audio round: PR #16 takes.md records 0 of 2 used.",
+    "Takes PR #16 merged on 2026-12-31. Liem's merge approved the take.",
+    "Liem, 2026-12-31: Publishing is my pass; no note needed.",
+    "Liem, 2026-12-31, on take length 4:09: Fine as is.",
+    "No Critic audio round: takes.md records 0 of 2 used.",
     "Critic lyric rounds: 5, all PASS, scores 3.65, 3.85, 4.00, 4.15, 4.15.",
     "Human lyric contribution: none.",
     "Suno clip is public as of 2026-12-31. The share page loads publicly with title and lyrics.",
-    "Relayed style wording was 'bare voice and guitar, about 74 BPM.' File wording is 'Option C, bare 2 a.m. voice and guitar, about 74 BPM.'",
-    "Take length 4:09 is past the persona target of 2:30-4:00. Flagged for Liem.",
-    "Release date Wednesday 2027-01-13 is proposed, not decided. Time still Liem's call.",
+    "Take facts on takes.md matched the package: take-1, https://suno.com/s/RTNLV7aRCfWH00T3, Suno v6.1, Option C bare 2 a.m. voice and guitar about 74 BPM, 4:09, generated and published by Liem on 2026-12-31.",
+    "Release slot Wednesday 2027-01-13, 7:00 PM Central Time, decided by Liem on 2026-12-31. Not scheduled.",
     "Posting order: song 001 first, then song 002 on 2027-01-06, then this song. No earlier post numbers assumed.",
     "AI-assisted release package."
   ],
@@ -71,6 +77,6 @@
   },
   "timestamps": {
     "started_at": "2026-12-31T20:44:00Z",
-    "finished_at": "2026-12-31T20:50:00Z"
+    "finished_at": "2026-12-31T20:55:00Z"
   }
 }

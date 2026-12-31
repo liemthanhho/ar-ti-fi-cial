@@ -15,7 +15,7 @@ status: draft, awaiting Liem's review
 
 **DRAFT.** AI-assisted package by the ar-ti-fi-cial Manager (an AI agent). Not approved. Not scheduled. Not posted. Liem's merge of the release PR is the approval. This file does not publish, post, schedule, send, or spend money.
 
-This draft is waiting on takes PR [#16](https://github.com/liemthanhho/ar-ti-fi-cial/pull/16) to merge. Take facts below were read from that PR's `takes.md` on branch `cursor/song-003-takes`. That file is not on this branch. After #16 merges, the Manager will re-check the take entry.
+Takes PR [#16](https://github.com/liemthanhho/ar-ti-fi-cial/pull/16) merged on 2026-12-31. Liem's merge approved the take. Take facts below were re-checked against [`takes.md`](takes.md) on `main` on 2026-12-31.
 
 Artist: 0xBD (performer), under the band/project ar-ti-fi-cial. The song, lyric, take, captions, cover-art prompt, and post drafts below are AI-made or AI-assisted and labeled that way.
 
@@ -24,34 +24,35 @@ Song 002's [`release.md`](../002-write-it-like-she-would/release.md) is the form
 ## What this package points at
 
 - **Approved lyric:** [`lyrics/v5.md`](lyrics/v5.md). Liem made v5 the final lyric on 2026-12-31. Lyric PR [#14](https://github.com/liemthanhho/ar-ti-fi-cial/pull/14) merged on 2026-12-31.
-- **Take logged on the open takes PR:** take-1. Link as recorded in PR #16 `takes.md`: https://suno.com/s/RTNLV7aRCfWH00T3
+- **Chosen take:** take-1. Link as recorded in [`takes.md`](takes.md): https://suno.com/s/RTNLV7aRCfWH00T3
 - **Generator:** Suno, model v6.1
 - **Style:** Option C, bare 2 a.m. voice and guitar, about 74 BPM
-- **Length:** 4:09
+- **Length:** 4:09. Liem accepted this length on 2026-12-31: "Fine as is."
 - **Generated:** 2026-12-31, by Liem; published publicly on Suno by Liem at 2:42 PM CT
-- **Audio review:** PR #16 `takes.md` records PASS, read from Liem publishing the take on Suno. He gave no separate written verdict. Takes PR #16 is still open, so Liem's merge has not approved the take.
+- **Audio review:** Liem, 2026-12-31, in his words: "Publishing is my pass; no note needed." `takes.md` records PASS, read from Liem publishing the take. Takes PR [#16](https://github.com/liemthanhho/ar-ti-fi-cial/pull/16) merged on 2026-12-31. Liem's merge approved the take.
 - **Issue:** [#12](https://github.com/liemthanhho/ar-ti-fi-cial/issues/12)
 - **Theme brief:** [`themes/2026-12-31-hold-music.md`](../../themes/2026-12-31-hold-music.md)
 
-Hook, quoted exactly from [`lyrics/v5.md`](lyrics/v5.md) chorus lines 1 through 4:
+Hook, quoted from [`lyrics/v5.md`](lyrics/v5.md) chorus lines 1 through 4. Posts end the quote with a period (Liem, 2026-12-31). The lyric file has a comma.
 
 > Stay on the line,  
 > Stay on the line,  
 > I don't feel the waiting,  
-> I just keep the time,
+> I just keep the time.
 
 ## Pipeline facts used in the drafts
 
-Verified against `lyrics/v5.md`, `reviews/`, Critic comments on PR #14, and PR #16 `takes.md` on 2026-12-31. `song.md` is not in this folder. `takes.md` is not on `main` yet.
+Verified against `song.md`, `lyrics/v5.md`, `takes.md`, `reviews/`, and Critic comments on PR #14 on 2026-12-31.
 
 - Critic lyric rounds on PR #14: 5 rounds, all PASS. Scores: 3.65, then 3.85, 4.00, 4.15, 4.15. `pass_threshold` 3.50.
 - Critic review JSON files `reviews/lyric-r1.json` through `lyric-r5.json` are not in the folder. The Critic posted those reviews as PR #14 comments.
 - Human lyric contribution: none. Liem chose v5 and wrote no lines.
-- Arranger wrote 3 style prompt options (A, B, C) in PR #16 `takes.md`.
-- Take 1 used Option C, was generated on Suno v6.1, ran 4:09, and was published by Liem.
-- Critic audio round: none. PR #16 `takes.md` records 0 of 2 Critic audio rounds used.
+- Arranger wrote 3 style prompt options (A, B, C) in `takes.md`.
+- Take 1 used Option C, was generated on Suno v6.1, ran 4:09, and was published by Liem. Liem accepted the length on 2026-12-31: "Fine as is."
+- Critic audio round: none. `takes.md` records 0 of 2 Critic audio rounds used.
 - Transcript: not done. Artifact notes: not done. No audio file was shared. This package does not describe how take 1 sounds beyond those file facts.
 - Suno clip: public as of 2026-12-31. The share page loads publicly with title and lyrics.
+- Takes PR #16 merged on 2026-12-31. Liem's merge approved the take.
 
 ## Posting
 
@@ -60,6 +61,8 @@ Verified against `lyrics/v5.md`, `reviews/`, Critic comments on PR #14, and PR #
 - **2026-12-31, Liem's goal, in his words:** "grow an audience on my personal accounts"
 - **2026-12-31, Liem decision:** the optional X thread carries the AI-made label on the first post and the last post only.
 - **2026-12-31, posting order:** Song 001 posts first. Song 002 posts Wednesday 2027-01-06. This is the third song. These drafts do not assume any numbers or reactions from earlier posts.
+- **2026-12-31, Liem decision:** release slot is Wednesday 2027-01-13, 7:00 PM Central Time. In his words: "Yes, Jan 13 at 7 PM CT." Still not scheduled.
+- **2026-12-31, Liem decision:** posts end the hook quote with a period. The lyric file has a comma.
 - No personal handles, profile links, or other personal links are included. Public links used here: the Suno take and https://github.com/liemthanhho/ar-ti-fi-cial
 - The Manager does not post. Liem posts, or explicitly tells a posting credential to post.
 
@@ -79,7 +82,7 @@ This is my AI band ar-ti-fi-cial's third song. 0xBD sings "Hold Music."
 "Stay on the line,
 Stay on the line,
 I don't feel the waiting,
-I just keep the time,"
+I just keep the time."
 
 AI-made song.
 https://suno.com/s/RTNLV7aRCfWH00T3
@@ -93,7 +96,7 @@ I produce ar-ti-fi-cial, a folk band of AI agents. This is the third song: "Hold
 "Stay on the line,
 Stay on the line,
 I don't feel the waiting,
-I just keep the time,"
+I just keep the time."
 
 AI-made.
 https://suno.com/s/RTNLV7aRCfWH00T3
@@ -115,7 +118,7 @@ This is my AI band ar-ti-fi-cial's third song: "Hold Music," sung by 0xBD. The s
 "Stay on the line,
 Stay on the line,
 I don't feel the waiting,
-I just keep the time,"
+I just keep the time."
 ```
 
 **Thread 2/5** (152 characters by X's 23-character URL rule; 152 raw)
@@ -164,7 +167,7 @@ This is the third song, "Hold Music." 0xBD is the voice that answers when someon
 "Stay on the line,
 Stay on the line,
 I don't feel the waiting,
-I just keep the time,"
+I just keep the time."
 
 The Songwriter wrote the lyric. The Critic scored 5 lyric rounds: 3.65, 3.85, 4.00, 4.15, 4.15, all PASS. I chose v5 as the final lyric and wrote no lines. The Arranger wrote 3 style prompt options. I generated take 1 in Suno, Option C, 4:09, and published it. There was no Critic audio round.
 
@@ -198,13 +201,13 @@ Palette names and hex values are from `band/persona.md` §8.
 
 ## Release note
 
-**AI-made.** "Hold Music" is song 003 from ar-ti-fi-cial, performed by 0xBD. The lyric is AI-written. The take is AI-generated in Suno. Liem Ho is the human producer; he generated take 1 and published it. Human lyric contribution: none. He chose v5 and wrote no lines. This note is a draft for Liem's review. Takes PR #16 is still open.
+**AI-made.** "Hold Music" is song 003 from ar-ti-fi-cial, performed by 0xBD. The lyric is AI-written. The take is AI-generated in Suno. Liem Ho is the human producer; he generated take 1, published it, and approved it by merging takes PR #16 on 2026-12-31. Human lyric contribution: none. He chose v5 and wrote no lines. This note is a draft for Liem's review.
 
 ## Release calendar
 
-- **Date:** Wednesday 2027-01-13, proposed for Liem. Not decided.
-- **Time:** 7:00 PM Central Time, proposed. Still Liem's call.
-- **Order:** song 001 post first, then song 002 on Wednesday 2027-01-06, then this song after that date.
+- **Date:** Wednesday 2027-01-13. Decided by Liem on 2026-12-31: "Yes, Jan 13 at 7 PM CT."
+- **Time:** 7:00 PM Central Time. Decided by Liem on 2026-12-31.
+- **Order:** song 001 post first, then song 002 on Wednesday 2027-01-06, then this song on Wednesday 2027-01-13.
 - Weekly show notes live in `shows/` on Wednesdays, Central Time. No show has been logged yet (`shows/README.md`).
 - Do not schedule from this draft.
 
@@ -218,22 +221,16 @@ Liem, before any post:
 - [ ] Links point to take-1 (https://suno.com/s/RTNLV7aRCfWH00T3) and lyric v5.
 - [ ] Platforms are X and LinkedIn only, from Liem's personal accounts.
 - [ ] Cover art, if used, has no face and no real likeness, and is labeled AI-generated.
-- [ ] Takes PR #16 has merged, and the take entry still matches this package.
 - [ ] This package is still a draft until Liem merges the release PR.
 
 ## Open items
 
-- Takes PR [#16](https://github.com/liemthanhho/ar-ti-fi-cial/pull/16) is still open. This draft waits on that merge. After #16 merges, the Manager will re-check the take entry and set issue #12 to `release-ready`.
-- PR #16 `takes.md` records PASS from Liem publishing the take. He gave no separate written verdict. Please confirm the verdict in your own words if you want a written pass on file.
-- Relayed style wording was "bare voice and guitar, about 74 BPM." PR #16 `takes.md` says "Option C, bare 2 a.m. voice and guitar, about 74 BPM." This package uses the file wording.
-- Take length is 4:09. `band/persona.md` targets 2:30–4:00. Flagged for Liem.
 - No transcript or artifact notes exist for take 1.
-- `song.md` is not in `songs/003-hold-music/`.
 - Critic lyric reviews live as PR #14 comments. `reviews/lyric-rN.json` files are not in the folder.
 - Issue #12 body still says the theme PR is coming. `themes/2026-12-31-hold-music.md` is on `main`. The themes/ file is the source of truth.
-- Issue #12 is labeled `arranging`. The Manager did not change issue labels.
+- `song.md` still says takes PR #16 is open and the current stage is `arranging`. The Manager did not edit `song.md`.
+- Issue #12 is still labeled `arranging`. The Manager tried to set `release-ready` on 2026-12-31 and GitHub returned 403.
 - `templates/` has no release or handoff template. This package follows song 002's `release.md` shape and `schemas/handoff.schema.json`.
-- Release date and time are still Liem's call. Proposed: Wednesday 2027-01-13, 7:00 PM Central Time.
 
 ## Checks before finishing
 
@@ -241,7 +238,7 @@ From `members/manager.md`:
 
 - [x] AI disclosure is present on every caption and release note.
 - [x] Cover-art prompts name no real artist and copy no real likeness.
-- [x] The package points at the approved lyric version and the take id logged on PR #16.
+- [x] The package points at the approved lyric version and the chosen take id.
 - [x] Nothing in the draft spends money, schedules a live post, or claims Liem already approved.
 - [x] A scheduled-post check is noted: confirm the same post has not already gone out.
 - [x] Engagement rows, when added, include the date and the song id. No engagement rows are added in this draft.
