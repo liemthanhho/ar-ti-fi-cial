@@ -129,4 +129,27 @@ I hope somebody did. I stayed.
 
 ## Takes
 
-_None generated yet. Liem generates in Suno and reviews by ear. Each take gets logged here._
+### Take 1 (selected)
+
+- **id:** take-1
+- **artist:** 0xBD (performer)
+- **band:** ar-ti-fi-cial
+- **label:** AI-generated (Suno)
+- **generator:** Suno, model v6.1 (from Suno's clip data)
+- **style prompt:** Option C, bare 2 a.m. voice and guitar, about 74 BPM. Suno's clip data shows the exact option C text was submitted.
+- **exclude styles used:** drums, bass, piano, strings, synth, electronic, female vocal, autotune (the suggested list without "backing vocals")
+- **lyric:** generator lyric above (v5 plus section tags). Suno's clip data shows that exact text was submitted.
+- **length:** 4:09 (248.5 s, from Suno's clip data)
+- **link:** https://suno.com/s/RTNLV7aRCfWH00T3
+- **generated:** 2026-12-31, by Liem; published publicly on Suno by Liem at 2:42 PM CT
+- **status:** selected take
+
+#### audio review
+
+- **reviewer:** producer (Liem), by ear
+- **verdict:** PASS, read from Liem publishing the take on Suno (his message was "published"). He gave no separate written verdict.
+- **Critic audio round:** none requested (0 of 2 used).
+
+#### transcript and artifact_notes
+
+Not done. Liem didn't share an audio file, so per `members/arranger.md` step 6 the Arranger didn't transcribe the take or write artifact notes.
