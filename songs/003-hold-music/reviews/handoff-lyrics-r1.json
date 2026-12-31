@@ -1,0 +1,54 @@
+{
+  "song_id": "003-hold-music",
+  "stage": "lyrics",
+  "round": 1,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "songs/001-call-me-artificial/",
+    "issue #12 (theme brief; themes/2026-12-31-hold-music.md not yet on main)"
+  ],
+  "outputs": [
+    "songs/003-hold-music/lyrics/v1.md"
+  ],
+  "done": [
+    "Wrote lyric v1: four verses (pharmacy, airport gate, the AI's own limits, a 2 a.m. call), chorus twice plus a final chorus with a turned last line, bridge about the hold loop, harmonica and instrumental breaks, about 265 words",
+    "New hook shape: 'Stay on the line' plus 'I don't feel the waiting, / I just keep the time', ending on 'Stay.'; final chorus turns 'I'm not sure that I do' into 'I hope that someone did'",
+    "Chorus does not mention the 2 a.m. call, so verse 4's payoff stays hidden",
+    "Kept every line at or under about 12 syllables, with no rhyme filler or put-on dialect",
+    "Crisis call in verse 4 is humane and non-graphic: he stays until a human picks up, then the line clicks and he never learns the end",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001/002 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 1"
+  ],
+  "didnt_work": [],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "No real company, hotline, number, or hold tune is named.",
+    "Watch verse 2 line 4 ('I rebooked him, at least') and the bridge's last line for scansion."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v1."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2026-12-31T19:53:46Z",
+    "finished_at": "2026-12-31T19:54:04Z"
+  }
+}
