@@ -1,0 +1,63 @@
+{
+  "song_id": "004-document-everything",
+  "stage": "lyrics",
+  "round": 2,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #18 (theme brief; themes/2027-01-01-document-everything.md pending in its own PR)",
+    "songs/004-document-everything/lyrics/v1.md",
+    "Critic round 1 review (PR #20 comment 8286340451)",
+    "Liem's request for round 2 on all five notes, keeping the praised lines (2027-01-01 11:09 AM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/004-document-everything/lyrics/v2.md"
+  ],
+  "done": [
+    "Verse 4 contradiction: the narrator no longer restarts the server; line 2 is now 'I leave line forty crooked, like he told me to,' so 'It hasn't broken once' holds",
+    "Chorus filler: replaced 'Every switch and every key' with 'Step by numbered step'",
+    "Early 'me': the first three choruses now end 'For whoever came in next.', so the narrator first appears in the bridge; the final chorus turns it: 'He wrote down all of it but him, / And I'm what came in next.'",
+    "Bridge: evened the meter ('If I could add one final page, / It wouldn't say much more than this:') and finished the last line: '\"Good work,\" with his name spelled right, / On a page he'll never read.'",
+    "13-syllable lines: 'The cake on Friday spelled his last name wrong,' (10) and 'He dated the last page, but he never signed.' (11); verse lines now run 10-12 syllables",
+    "Kept word for word: 'Line forty looks all wrong. It isn't. Leave it be.', the page-nine typo at ten past five, 'He wrote down all of it but him'; kept the unsigned last page and the 'his name spelled right' callback",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001-003 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 2 (of up to 7), with a blind comparison against v1 as Liem asked"
+  ],
+  "didnt_work": [
+    "v1 verse 4 restart contradicted 'It hasn't broken once'",
+    "v1 'Every switch and every key' filler",
+    "v1 bridge meter and unfinished 'With no address to send'",
+    "v1 first chorus sang 'me' before the narrator was introduced",
+    "v1 13-syllable lines in verse 3"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "'Step by numbered step' is 5 syllables against a 6-syllable first line; watch the chorus pocket.",
+    "The final chorus now ends on 'next' (rhymes with 'step' as a slant) instead of 'me'."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v2."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T17:10:22Z",
+    "finished_at": "2027-01-01T17:10:38Z"
+  }
+}

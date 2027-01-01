@@ -1,0 +1,54 @@
+{
+  "song_id": "004-document-everything",
+  "stage": "lyrics",
+  "round": 1,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #18 (theme brief; themes/2027-01-01-document-everything.md pending in its own PR)",
+    "songs/001-call-me-artificial/ (reference, studied not copied)"
+  ],
+  "outputs": [
+    "songs/004-document-everything/lyrics/v1.md"
+  ],
+  "done": [
+    "Wrote v1: four verses (the ask, the runbook, the last Friday, 0xBD running it), a four-line chorus on the hook 'Document everything', a bridge, and harmonica/instrumental breaks",
+    "New hook shape: the chorus ends 'And he wrote it down for me'; the final chorus turns to 'He wrote down all of it but him, / And he left it all to me.'",
+    "Verse payoffs are kept out of the chorus: the unsigned last page (verse 3) and 'It hasn't broken once, so no one's called at all' (verse 4)",
+    "Guarded against song 003's misses: no one-word lines, no rhyme filler, realistic numbers only (count to ten, line forty, page nine), verse lines held to 10-13 syllables, no point-of-view switch inside a verse",
+    "Manager is kind, not a villain; no company, product, or tool names; plain engineering details only",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001-003 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 1 (of up to 7)"
+  ],
+  "didnt_work": [],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Verse 3 line 1 is 13 syllables, the longest line; watch it for rushing.",
+    "The bridge carries the 'didn't earn' honesty; verse 4 stays a scene."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v1."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T17:05:31Z",
+    "finished_at": "2027-01-01T17:05:42Z"
+  }
+}

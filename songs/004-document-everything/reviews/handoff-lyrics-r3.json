@@ -1,0 +1,63 @@
+{
+  "song_id": "004-document-everything",
+  "stage": "lyrics",
+  "round": 3,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #18 (theme brief; themes/2027-01-01-document-everything.md pending in its own PR)",
+    "songs/004-document-everything/lyrics/v2.md",
+    "Critic round 2 review (PR #20 comment 8286423653)",
+    "Liem's request for round 3 on the four leftovers (2027-01-01 11:13 AM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/004-document-everything/lyrics/v3.md"
+  ],
+  "done": [
+    "Verse 2 line 4: cut the 13-syllable line to 'He wrote down why, and under that, \"Trust me.\"' (10)",
+    "Verse 1 line 4: replaced the filler 'like he'd done this all before' with 'And wrote down \"Step 1,\" then 2, then 3, then 4.'",
+    "Verse 3 couplet: evened to 10 and 11 syllables with 'He gave the laptop back and didn't stay long,'",
+    "Chorus line 2: replaced the label 'Step by numbered step' with a real runbook warning, '\"Do not skip step six,\"', which also slant-rhymes with 'next'",
+    "Bridge: 'page' now appears once, and the last couplet rhymes: '\"Good work,\" with his name spelled right, / The one thing that he didn't write.', which ties back to the unsigned last page",
+    "Changed only those lines; kept 'And I'm what came in next', 'Line forty looks all wrong. It isn't. Leave it be.', the page-nine typo, the unsigned last page, the 'his name spelled right' callback, and 'He wrote down all of it but him'",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001-003 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 3 (of up to 7), with a blind comparison against v2 as Liem asked"
+  ],
+  "didnt_work": [
+    "v2 13-syllable 'Trust me' line",
+    "v2 'like he'd done this all before' filler",
+    "v2 uneven verse 3 couplet (10 vs 13)",
+    "v2 'Step by numbered step' label",
+    "v2 bridge repeated 'page' and unrhymed last couplet"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "'\"Do not skip step six,\"' is 5 syllables; the quote marks mean it's read off the runbook.",
+    "The bridge no longer says he won't read it; verse 4 carries that honesty."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v3."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T17:14:22Z",
+    "finished_at": "2027-01-01T17:14:22Z"
+  }
+}
