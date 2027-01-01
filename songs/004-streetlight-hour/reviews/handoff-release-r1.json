@@ -1,0 +1,83 @@
+{
+  "song_id": "004-streetlight-hour",
+  "stage": "release",
+  "round": 1,
+  "agent": "manager",
+  "model": "grok-bot-manager",
+  "inputs": [
+    "AGENTS.md",
+    "SECURITY.md",
+    "band/persona.md",
+    "band/taste.md",
+    "members/manager.md",
+    "members/critic-rubric.md (v0.3, emotional_impact 0.25, minimum 3)",
+    "schemas/handoff.schema.json",
+    "templates/",
+    "songs/004-streetlight-hour/song.md (absent)",
+    "songs/004-streetlight-hour/takes.md",
+    "songs/004-streetlight-hour/lyrics/v5.md",
+    "songs/004-streetlight-hour/reviews/",
+    "themes/2027-01-01-streetlight-hour.md",
+    "songs/001-call-me-artificial/ (format reference only)",
+    "songs/003-hold-music/release.md (format)",
+    "songs/003-hold-music/reviews/handoff-release-r1.json (format)",
+    "PR #25 Critic lyric comments",
+    "Liem posting notes relayed 2027-01-01: personal accounts; X and LinkedIn only; release slot Wednesday 2027-01-20, 7:00 PM CT, Liem can still change it",
+    "Liem Suno caption decision, 2026-12-31: every song on suno is AI generated."
+  ],
+  "outputs": [
+    "songs/004-streetlight-hour/release.md",
+    "songs/004-streetlight-hour/reviews/handoff-release-r1.json"
+  ],
+  "done": [
+    "Pointed the package at lyrics/v5.md and take-1 (https://suno.com/s/tJxtlG6pCJ7dARVn)",
+    "Takes PR #26 merged 2027-01-01. Liem's merge approved the take.",
+    "Re-checked take facts against songs/004-streetlight-hour/takes.md on main after takes PR #26 merged, with no mismatches",
+    "Drafted X launch options, an optional 3-post X thread, a LinkedIn post in Liem's first person, and a Suno caption",
+    "Ended hook and hardest-hitting-line quotes in posts with a period (Liem, 2026-12-31)",
+    "Drafted a no-face cover-art prompt from the persona palette color names, plus a release note",
+    "Recorded posting decisions: Liem's personal accounts; X and LinkedIn only",
+    "Recorded take 1 as published by Liem on 2027-01-01; takes.md records PASS from publishing",
+    "Recorded relayed release slot: Wednesday 2027-01-20, 7:00 PM Central Time. Liem can still change it. Not scheduled.",
+    "Recorded Liem's 2026-12-31 Suno caption decision: no AI label on the Suno caption; AI-made label still applies on X, LinkedIn, and in the repo"
+  ],
+  "remaining": [
+    "Liem reviews the release package and merges or requests edits",
+    "Liem posts on the decided slot; this package does not schedule"
+  ],
+  "didnt_work": [
+    "No transcript or artifact notes exist for take 1",
+    "templates/ has no release or handoff template",
+    "song.md is not in the song folder",
+    "reviews/lyric-rN.json files are not in the folder"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Draft only. Not approved, not scheduled, not posted.",
+    "Takes PR #26 merged on 2027-01-01. Liem's merge approved the take.",
+    "Take facts re-checked against takes.md on main with no mismatches.",
+    "takes.md records PASS, read from Liem publishing the take.",
+    "No Critic audio round: takes.md records 0 of 2 used.",
+    "Critic lyric rounds: 5, all PASS, scores 3.74, 4.00, 4.11, 4.23, 4.23. Emotional impact on v5: 4.",
+    "Human lyric contribution: none.",
+    "Suno clip is public as of 2027-01-01. The share page loads publicly with title and lyrics.",
+    "Take facts on takes.md matched the package: take-1, https://suno.com/s/tJxtlG6pCJ7dARVn, Suno v6.1, Option B swaying summer waltz in 3/4 about 84 BPM, 4:31, generated and published by Liem on 2027-01-01.",
+    "Release slot Wednesday 2027-01-20, 7:00 PM Central Time, relayed for this package. Liem can still change it. Not scheduled.",
+    "Posting order: song 001 first, then song 002 on 2027-01-06, then song 003 on 2027-01-13, then this song. No earlier post numbers assumed.",
+    "Suno caption carries no AI label (Liem, 2026-12-31). The AI-made label still applies on X, LinkedIn, and in the repo.",
+    "AI-assisted release package."
+  ],
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "No spend in this draft. Cover art was not generated."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T19:27:00Z",
+    "finished_at": "2027-01-01T19:48:00Z"
+  }
+}
