@@ -1,0 +1,65 @@
+{
+  "song_id": "004-streetlight-hour",
+  "stage": "audio",
+  "round": 1,
+  "agent": "arranger",
+  "model": "grok-bot-arranger",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "members/arranger.md",
+    "songs/004-streetlight-hour/lyrics/v5.md",
+    "themes/2027-01-01-streetlight-hour.md",
+    "songs/001-call-me-artificial/ (reference, take 1 style prompt)",
+    "Liem's published take link (2027-01-01 1:26 PM CT, relayed by Grok Bot)",
+    "Suno clip data for the take (model, duration, submitted style and lyric)"
+  ],
+  "outputs": [
+    "songs/004-streetlight-hour/takes.md",
+    "songs/004-streetlight-hour/reviews/handoff-audio-r1.json"
+  ],
+  "done": [
+    "Wrote three emotion-first style prompt options (A dusk ballad, B 3/4 summer waltz, C bare and fragile), an exclude list, and the v5 lyric with Suno section tags and dynamic cues",
+    "Logged take 1: Suno v6.1, style option B, 4:31, published by Liem",
+    "Confirmed from Suno's clip data that the submitted style text, exclude list, and lyric match option B and the tagged v5 sheet exactly"
+  ],
+  "remaining": [
+    "Liem merges PR #26 to approve the take",
+    "Manager release package"
+  ],
+  "didnt_work": [],
+  "scores": null,
+  "verdict": "PASS",
+  "notes": [
+    "Reviewer: producer (Liem), by ear. Publishing the take on Suno counts as his pass.",
+    "No Critic audio round was requested (0 of 2 used).",
+    "No transcript or artifact notes: no audio file was shared (members/arranger.md step 6).",
+    "AI-generated take."
+  ],
+  "takes": [
+    {
+      "take_id": "take-1",
+      "transcript": "",
+      "artifact_notes": {
+        "looped_sections": [],
+        "rushed_or_garbled_words": [],
+        "metallic_or_robotic_artifacts": [],
+        "timing_issues": [],
+        "note": "Not done; no audio file was shared."
+      }
+    }
+  ],
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Suno credits spent by Liem; not tracked here."
+  },
+  "duration": {
+    "seconds": 271.12
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T19:11:00Z",
+    "finished_at": "2027-01-01T19:30:00Z"
+  }
+}
