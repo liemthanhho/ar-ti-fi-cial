@@ -1,0 +1,61 @@
+{
+  "song_id": "004-document-everything",
+  "stage": "lyrics",
+  "round": 4,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #18 (theme brief; themes/2027-01-01-document-everything.md pending in its own PR)",
+    "songs/004-document-everything/lyrics/v3.md",
+    "Critic round 3 review (PR #20 comment 8286492222)",
+    "Liem's request for round 4 on the bridge plus the three polish notes (2027-01-01 11:18 AM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/004-document-everything/lyrics/v4.md"
+  ],
+  "done": [
+    "Bridge ending: brought back v2's 'he'll never read' idea with a rhyme: '\"Good work,\" with his name spelled right, / He'll never read it. Still, I'd write.', so the final chorus keeps the 'all of it but him' reveal",
+    "Chorus line 2: replaced the crowded '\"Do not skip step six,\"' with '\"Step eight: rerun the test,\"', which keeps a step number, names the flaky test from the brief, and rhymes with 'next'",
+    "'wrote down / write down': cut from 7 to 2 ('Could you write down how it runs' and the payoff 'He wrote down all of it but him'); the chorus now says 'He laid out how the whole thing runs' and verse 1 says 'And started with \"Step 1,\"'",
+    "'Trust me' stress: replaced with 'The margin says, \"It's holding things up. See page three.\"', which lands a stressed 'three' on the rhyme with 'be' and keeps the brief's note in the margin",
+    "Kept 'Line forty looks all wrong. It isn't. Leave it be.' and everything else word for word from v3",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001-003 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 4 (of up to 7), with a blind comparison against v3 as Liem asked"
+  ],
+  "didnt_work": [
+    "v3 bridge ending 'The one thing that he didn't write' gave away the final chorus reveal",
+    "v3 'skip step six' crowded s-sounds",
+    "v3 'wrote down / write down' used 7 times",
+    "v3 'Trust me' stressed the wrong syllable for its rhyme with 'be'"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Verse 2 line 4 is 12 syllables; watch it against the 10-syllable line above it.",
+    "'I'd write' in the bridge is the only other 'write'; it's the narrator's, not the engineer's."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v4."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T17:19:11Z",
+    "finished_at": "2027-01-01T17:19:28Z"
+  }
+}
