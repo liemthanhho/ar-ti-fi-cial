@@ -126,4 +126,27 @@ I'll never read this one.
 
 ## Takes
 
-_None generated yet. Liem generates in Suno and reviews by ear. Each take gets logged here._
+### Take 1 (selected)
+
+- **id:** take-1
+- **artist:** 0xBD (performer)
+- **band:** ar-ti-fi-cial
+- **label:** AI-generated (Suno)
+- **generator:** Suno, model v6.1 (from Suno's clip data)
+- **style prompt:** Option B, swaying summer waltz in 3/4, about 84 BPM. Suno's clip data shows the exact option B text was submitted.
+- **exclude styles used:** the full suggested list above
+- **lyric:** generator lyric above (v5 plus section tags). Suno's clip data shows that exact text was submitted.
+- **length:** 4:31 (271.1 s, from Suno's clip data; Liem didn't give it)
+- **link:** https://suno.com/s/tJxtlG6pCJ7dARVn
+- **generated:** 2027-01-01, by Liem; published publicly on Suno by Liem at 1:26 PM CT
+- **status:** selected take
+
+#### audio review
+
+- **reviewer:** producer (Liem), by ear
+- **verdict:** PASS. Liem published the take on Suno, which counts as his pass.
+- **Critic audio round:** none requested (0 of 2 used).
+
+#### transcript and artifact_notes
+
+Not done. No audio file was shared, so per `members/arranger.md` step 6 the Arranger didn't transcribe the take or write artifact notes.
