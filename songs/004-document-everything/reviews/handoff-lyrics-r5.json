@@ -1,0 +1,54 @@
+{
+  "song_id": "004-document-everything",
+  "stage": "lyrics",
+  "round": 5,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md",
+    "issue #18 (theme brief; themes/2027-01-01-document-everything.md pending in its own PR)",
+    "songs/004-document-everything/lyrics/v4.md",
+    "Critic round 4 review (PR #20 comment 8286588405)",
+    "Liem's request for round 5 on only the verse 2 margin line (2027-01-01 11:24 AM CT, relayed by Grok Bot)"
+  ],
+  "outputs": [
+    "songs/004-document-everything/lyrics/v5.md"
+  ],
+  "done": [
+    "Verse 2 line 4: replaced 'The margin says, \"It's holding things up. See page three.\"' (12 syllables) with 'The reason's in the margin, on page three.' (10 syllables); it lands a stressed 'three' on the rhyme with 'be' and drops the 'holding things up' misreading",
+    "Changed only that line; every other line is word for word from v4",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and song 001-003 lines and hook shapes: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 5 (of up to 7), with a blind comparison against v4 as Liem asked"
+  ],
+  "didnt_work": [
+    "v4 verse 2 line 4 ran 12 syllables and could sound like the code causes delays"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Left as is per Liem's scope: the bridge's right/write rhyme, 'Step eight' not recurring, and 'laid out'."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v5."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": null
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T17:25:11Z",
+    "finished_at": "2027-01-01T17:25:11Z"
+  }
+}
