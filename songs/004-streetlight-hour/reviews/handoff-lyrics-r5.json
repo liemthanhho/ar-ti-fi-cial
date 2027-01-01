@@ -1,0 +1,58 @@
+{
+  "song_id": "004-streetlight-hour",
+  "stage": "lyrics",
+  "round": 5,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md (v0.3, emotional_impact 0.25, minimum 3)",
+    "issue #23 (theme brief; themes/2027-01-01-streetlight-hour.md pending in its own PR)",
+    "songs/001-call-me-artificial/ (reference, studied not copied)",
+    "Critic round 1 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8287882581 (PASS 3.74)",
+    "Critic round 2 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8287953032 (PASS 4.00)",
+    "Critic round 3 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8288010401 (PASS 4.11)",
+    "Liem's 2027-01-01 12:58 PM CT choice: round 4 on the two regressed lines plus the two smoothing notes; keep everything else",
+    "Critic round 4 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8288554343 (PASS 4.23)",
+    "Liem's 2027-01-01 choice (relayed 1:04 PM CT): round 5 changes only the verse 4 'face down' line"
+  ],
+  "outputs": [
+    "songs/004-streetlight-hour/lyrics/v5.md"
+  ],
+  "done": [
+    "Verse 4 line 2: 'Face down on the counter, I'd done something right,' is now 'She left her phone face down. I'd done something right,' so the phone is what lies face down, and 0xBD is the thing she set aside",
+    "Every other line is word for word from v4",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and the hooks from songs 001-003: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 5 (of up to 7)"
+  ],
+  "didnt_work": [
+    "v1-v4 'Face down on the counter' read as the narrator lying there, not the phone"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "New line is 11 syllables by hand count, same as the line it replaces."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem chose which line to revise but wrote or edited no lines in v5."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": 0
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T19:04:23Z",
+    "finished_at": "2027-01-01T19:04:23Z"
+  }
+}
