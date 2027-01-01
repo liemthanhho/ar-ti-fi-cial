@@ -1,0 +1,58 @@
+{
+  "song_id": "004-streetlight-hour",
+  "stage": "lyrics",
+  "round": 2,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md (v0.3, emotional_impact 0.25, minimum 3)",
+    "issue #23 (theme brief; themes/2027-01-01-streetlight-hour.md pending in its own PR)",
+    "songs/001-call-me-artificial/ (reference, studied not copied)",
+    "Critic round 1 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8287882581 (PASS 3.74)"
+  ],
+  "outputs": [
+    "songs/004-streetlight-hour/lyrics/v2.md"
+  ],
+  "done": [
+    "The kid has a name and a life: Sam, kicking at the wall in verse 1, his birthday bike in verse 2, and Sam with gravel in his knee in verse 4",
+    "Verse 3 is now one moment from what people wrote: a jar of lightning bugs by a bed, nail holes he punched in the lid himself, ending 'I know the word, but not the light itself.'",
+    "Verse 2 trimmed to 10 syllables a line (hand count): 'She wrote, \"He's nine. He's never gone alone.\"' / 'Then, \"Okay, he's out.\" She put down the phone.' / 'I can't see the yard. I know how it goes:' / 'His birthday bike, the screen door swinging closed.'",
+    "'Round six' is now 'By six, I'd guess, the first streetlight buzzed on,' so it reads as a clock time, with the buzz from the brief",
+    "POV leak fixed: 0xBD only knows what she typed ('I just walked in'), not what she's wearing",
+    "Kept the chorus, the bridge, and the last verse's blood ('He'll keep that scar for life. He won't keep me.'); verse 4 line 3 now names Sam and keeps it a guess ('I'd bet')",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and the hooks from songs 001-003: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 2 (at least 3 rounds before Liem, up to 7)"
+  ],
+  "didnt_work": [
+    "v1 verse 3 summarized childhood instead of showing it; v1 verse 2 ran about 12 syllables a line; the v1 handoff's 10-11 syllable claim was wrong for verse 2"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Hand syllable count: verse lines 10-11, with 11 on verse 1 line 4 and verse 4 lines 1-2; chorus lines 5-9.",
+    "Originality: the lightning-bug jar and the birthday bike are the new specific details."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v2."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": 26
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T18:27:14Z",
+    "finished_at": "2027-01-01T18:27:40Z"
+  }
+}
