@@ -18,6 +18,7 @@ tags:
 
 This file is the source of truth for the brief. The song issue links here. If the issue and this file ever disagree, use this file. The Songwriter starts from this file.
 
+- **The feeling:** _(required, 2027-01-01. One sentence: what the listener should feel.)_
 - **Goal:**
 - **Context:**
 - **Done when:**

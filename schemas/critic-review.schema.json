@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/liemthanhho/ar-ti-fi-cial/schemas/critic-review.schema.json",
   "title": "ar-ti-fi-cial Critic review",
-  "description": "Matches the review JSON in members/critic-rubric.md. PASS requires weighted_total >= pass_threshold (3.50 during calibration, then 3.80), no criterion below 3, and no hard-fail gates. Lyric rounds are 1..7. Audio Critic rounds are 1..2 and run only when Liem provides a file or asks for a review. After 7 lyric rounds, escalate to Liem with needs-producer.",
+  "description": "Matches the review JSON in members/critic-rubric.md. PASS requires weighted_total >= pass_threshold (3.50 during calibration, then 3.80), no criterion below 3, emotional_impact >= 3, and no hard-fail gates. Every review includes hardest_hitting_line. Lyric rounds are 1..7. Audio Critic rounds are 1..2 and run only when Liem provides a file or asks for a review. After 7 lyric rounds, escalate to Liem with needs-producer.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -20,6 +20,7 @@
     "escalate_to_producer",
     "notes",
     "quotable_line",
+    "hardest_hitting_line",
     "transcript",
     "artifact_notes"
   ],
@@ -76,6 +77,7 @@
       "additionalProperties": false,
       "minProperties": 1,
       "properties": {
+        "emotional_impact": { "$ref": "#/$defs/score" },
         "says_something_pov": { "$ref": "#/$defs/score" },
         "originality": { "$ref": "#/$defs/score" },
         "imagery_specificity": { "$ref": "#/$defs/score" },
@@ -115,6 +117,13 @@
       "type": "string",
       "minLength": 1
     },
+    "hardest_hitting_line": {
+      "description": "The single line that lands hardest, quoted exactly, or null when no line lands. When null, notes must say that no line lands.",
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        { "type": "null" }
+      ]
+    },
     "transcript": {
       "type": ["string", "null"],
       "description": "Arranger transcript of the scored take. Optional for audio; null when no audio file was shared. Null for lyrics."
@@ -140,6 +149,7 @@
           "artifact_notes": { "type": "null" },
           "scores": {
             "required": [
+              "emotional_impact",
               "says_something_pov",
               "originality",
               "imagery_specificity",
@@ -169,6 +179,7 @@
           },
           "scores": {
             "required": [
+              "emotional_impact",
               "vocal_delivery_artifacts",
               "arrangement_fit",
               "harmonica_guitar_feel",
@@ -189,6 +200,36 @@
       "then": {
         "properties": {
           "notes": { "minItems": 2 }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "verdict": { "const": "PASS" }
+        },
+        "required": ["verdict"]
+      },
+      "then": {
+        "properties": {
+          "scores": {
+            "properties": {
+              "emotional_impact": { "minimum": 3 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "hardest_hitting_line": { "type": "null" }
+        },
+        "required": ["hardest_hitting_line"]
+      },
+      "then": {
+        "properties": {
+          "notes": { "minItems": 1 }
         }
       }
     }

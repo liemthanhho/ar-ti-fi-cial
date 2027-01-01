@@ -4,7 +4,7 @@ Every song brief is saved here as well as in its song issue.
 
 Name files `YYYY-MM-DD-kebab-title.md`. Use `templates/theme.md`.
 
-Each brief uses the five-line form: goal, context, done-when, avoid, checks. Revisions may add "what failed last time."
+Each brief starts with **The feeling:** a required one-sentence statement of what the listener should feel (2027-01-01). Then it uses the five-line form: goal, context, done-when, avoid, checks. Revisions may add "what failed last time." The Critic scores `emotional_impact` against **The feeling:** when the brief has that line.
 
 The song issue links to the themes/ file. If they disagree, the themes/ file is the source of truth. The Songwriter starts from the themes/ file.
 

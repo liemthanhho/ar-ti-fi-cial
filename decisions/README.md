@@ -17,3 +17,7 @@ When Liem picks between lyric versions, takes, or artwork, also add a line to `b
 ## 2026-12-31
 
 - `lyric-approved` goes on the song issue only after Liem approves a final lyric in his own words. The Songwriter moves the issue to `lyric-review` when v1 goes to the Critic, and it stays there through every round. See [`2026-12-31-lyric-approved-needs-liem.md`](2026-12-31-lyric-approved-needs-liem.md).
+
+## 2027-01-01
+
+- Critic rubric v0.3: add `emotional_impact` with weight `0.25` and a minimum of `3` to `PASS`; require `hardest_hitting_line`. See [`2027-01-01-critic-rubric-emotional-impact.md`](2027-01-01-critic-rubric-emotional-impact.md).
