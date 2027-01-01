@@ -15,7 +15,7 @@ status: draft, awaiting Liem's review
 
 **DRAFT.** AI-assisted package by the ar-ti-fi-cial Manager (an AI agent). Not approved. Not scheduled. Not posted. Liem's merge of the release PR is the approval. This file does not publish, post, schedule, send, or spend money.
 
-Takes PR [#26](https://github.com/liemthanhho/ar-ti-fi-cial/pull/26) is still open. Take facts below were read from [`takes.md`](https://github.com/liemthanhho/ar-ti-fi-cial/blob/cursor/song-004-streetlight-takes/songs/004-streetlight-hour/takes.md) on branch `cursor/song-004-streetlight-takes` on 2027-01-01. That file is not on `main` yet and is not copied into this branch. After PR #26 merges, the Manager will re-check the take against `takes.md` on `main`.
+Takes PR [#26](https://github.com/liemthanhho/ar-ti-fi-cial/pull/26) merged on 2027-01-01. Liem's merge approved the take. Take facts below were re-checked against [`takes.md`](takes.md) on `main` on 2027-01-01, with no mismatches.
 
 Artist: 0xBD (performer), under the band/project ar-ti-fi-cial. The song, lyric, take, captions, cover-art prompt, and post drafts below are AI-made or AI-assisted and labeled that way, except the Suno caption, which carries no AI label per Liem's 2026-12-31 decision.
 
@@ -24,12 +24,12 @@ Song 003's [`release.md`](../003-hold-music/release.md) is the format this packa
 ## What this package points at
 
 - **Approved lyric:** [`lyrics/v5.md`](lyrics/v5.md). Liem made v5 the final lyric on 2027-01-01 at 1:07 PM CT: "Make v5 final." Lyric PR [#25](https://github.com/liemthanhho/ar-ti-fi-cial/pull/25) merged on 2027-01-01.
-- **Chosen take:** take-1. Link as recorded in `takes.md` on the takes branch: https://suno.com/s/tJxtlG6pCJ7dARVn
+- **Chosen take:** take-1. Link as recorded in [`takes.md`](takes.md): https://suno.com/s/tJxtlG6pCJ7dARVn
 - **Generator:** Suno, model v6.1
 - **Style:** Option B, swaying summer waltz in 3/4, about 84 BPM
 - **Length:** 4:31 (271.1 s, from Suno's clip data as logged in `takes.md`; Liem didn't give the length)
 - **Generated:** 2027-01-01, by Liem; published publicly on Suno by Liem at 1:26 PM CT
-- **Audio review:** Liem, by ear. `takes.md` records PASS, read from Liem publishing the take. Takes PR [#26](https://github.com/liemthanhho/ar-ti-fi-cial/pull/26) is still open. Liem's merge of that PR is still the take approval.
+- **Audio review:** Liem, by ear. `takes.md` records PASS, read from Liem publishing the take. Takes PR [#26](https://github.com/liemthanhho/ar-ti-fi-cial/pull/26) merged on 2027-01-01. Liem's merge approved the take.
 - **Issue:** [#23](https://github.com/liemthanhho/ar-ti-fi-cial/issues/23)
 - **Theme brief:** [`themes/2027-01-01-streetlight-hour.md`](../../themes/2027-01-01-streetlight-hour.md)
 
@@ -46,19 +46,19 @@ Chorus hook, quoted from [`lyrics/v5.md`](lyrics/v5.md) chorus lines 1 through 4
 
 ## Pipeline facts used in the drafts
 
-Verified against `lyrics/v5.md`, `reviews/`, Critic comments on PR #25, `themes/2027-01-01-streetlight-hour.md`, and `takes.md` on the takes branch, on 2027-01-01. `song.md` is not in the folder.
+Verified against `lyrics/v5.md`, `reviews/`, Critic comments on PR #25, `themes/2027-01-01-streetlight-hour.md`, and `takes.md` on `main`, on 2027-01-01. `song.md` is not in the folder.
 
 - Critic lyric rounds on PR #25: 5 rounds, all PASS, under rubric v0.3. Scores: 3.74, then 4.00, 4.11, 4.23, 4.23. `pass_threshold` 3.50. `calibration_phase` true.
 - Emotional impact (added 2027-01-01; weight 0.25; minimum 3 to PASS): 4 on every round, including v5. v5 weighted total 4.23.
 - Hardest-hitting line on every round: "He'll keep that scar for life. He won't keep me."
 - Critic review JSON files `reviews/lyric-r1.json` through `lyric-r5.json` are not in the folder. The Critic posted those reviews as PR #25 comments.
 - Human lyric contribution: none. Liem chose v5 and wrote no lines.
-- Arranger wrote 3 style prompt options (A, B, C) in `takes.md` on the takes branch.
+- Arranger wrote 3 style prompt options (A, B, C) in `takes.md`.
 - Take 1 used Option B, was generated on Suno v6.1, ran 4:31, and was published by Liem.
 - Critic audio round: none. `takes.md` records 0 of 2 Critic audio rounds used.
 - Transcript: not done. Artifact notes: not done. No audio file was shared. This package does not describe how take 1 sounds beyond those file facts.
 - Suno clip: public as of 2027-01-01. The share page loads publicly with title and lyrics.
-- Takes PR #26 is still open. This package does not treat the take as merged.
+- Takes PR #26 merged on 2027-01-01. Liem's merge approved the take. Take facts were re-checked against `takes.md` on `main`, with no mismatches.
 
 ## Posting
 
@@ -191,7 +191,7 @@ Palette names are from `band/persona.md` §8.
 
 ## Release note
 
-**AI-made.** "Streetlight Hour" is song 004 from ar-ti-fi-cial, performed by 0xBD. The lyric is AI-written. The take is AI-generated in Suno. Liem Ho is the human producer; he generated take 1 and published it. Takes PR #26 is still open. Human lyric contribution: none. He chose v5 and wrote no lines. This note is a draft for Liem's review.
+**AI-made.** "Streetlight Hour" is song 004 from ar-ti-fi-cial, performed by 0xBD. The lyric is AI-written. The take is AI-generated in Suno. Liem Ho is the human producer; he generated take 1, published it, and approved it by merging takes PR #26 on 2027-01-01. Human lyric contribution: none. He chose v5 and wrote no lines. This note is a draft for Liem's review.
 
 ## Release calendar
 
@@ -211,12 +211,11 @@ Liem, before any post:
 - [ ] Links point to take-1 (https://suno.com/s/tJxtlG6pCJ7dARVn) and lyric v5.
 - [ ] Platforms are X and LinkedIn only, from Liem's personal accounts.
 - [ ] Cover art, if used, has no face and no real likeness, and is labeled AI-generated.
-- [ ] Takes PR #26 has merged, and the Manager has re-checked the take against `takes.md` on `main`.
+- [x] Takes PR #26 merged on 2027-01-01, and the Manager re-checked the take against `takes.md` on `main`, with no mismatches.
 - [ ] This package is still a draft until Liem merges the release PR.
 
 ## Open items
 
-- Takes PR #26 is still open. After it merges, the Manager will re-check take-1 against `takes.md` on `main`.
 - No transcript or artifact notes exist for take 1.
 - Critic lyric reviews live as PR #25 comments. `reviews/lyric-rN.json` files are not in the folder.
 - `song.md` is not in the song folder.
