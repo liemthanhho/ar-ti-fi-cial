@@ -12,6 +12,7 @@
   },
   "hard_fails": ["BANNED_CLICHE"],
   "scores": {
+    "emotional_impact": 3,
     "says_something_pov": 4,
     "originality": 3,
     "imagery_specificity": 4,
@@ -19,7 +20,7 @@
     "persona_fit": 4,
     "craft_of_form": 3
   },
-  "weighted_total": 3.5,
+  "weighted_total": 3.38,
   "pass_threshold": 3.5,
   "calibration_phase": true,
   "verdict": "REVISE",
@@ -27,9 +28,11 @@
   "notes": [
     "Chorus line 2 uses 'neon dreams' (hard-fail banned cliché). Replace with a concrete detail from the bus terminal.",
     "Verse 3 lines 3-4 cram 15 syllables into a 10-syllable pocket; trim two words so the vocal doesn't rush.",
-    "Final verse repeats the chorus setup instead of turning the story—give the driver a closing line that stings."
+    "Final verse repeats the chorus setup instead of turning the story—give the driver a closing line that stings.",
+    "No line lands; hardest_hitting_line is null."
   ],
   "quotable_line": "Verse one had dirt under its fingernails, then the chorus walked straight into a gift shop.",
+  "hardest_hitting_line": null,
   "transcript": null,
   "artifact_notes": null
 }
