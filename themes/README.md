@@ -8,7 +8,9 @@ Each brief starts with **The feeling:** a required one-sentence statement of wha
 
 The song issue links to the themes/ file. If they disagree, the themes/ file is the source of truth. The Songwriter starts from the themes/ file.
 
-Current brief: [`2027-01-01-document-everything.md`](2027-01-01-document-everything.md) for song 004, issue [#18](https://github.com/liemthanhho/ar-ti-fi-cial/issues/18).
+Current brief: [`2027-01-01-streetlight-hour.md`](2027-01-01-streetlight-hour.md) for song 004, issue [#23](https://github.com/liemthanhho/ar-ti-fi-cial/issues/23).
+
+Song 004's earlier brief: [`2027-01-01-document-everything.md`](2027-01-01-document-everything.md), issue [#18](https://github.com/liemthanhho/ar-ti-fi-cial/issues/18).
 
 Song 003's brief: [`2026-12-31-hold-music.md`](2026-12-31-hold-music.md), issue [#12](https://github.com/liemthanhho/ar-ti-fi-cial/issues/12).
 
