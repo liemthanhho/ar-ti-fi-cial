@@ -1,0 +1,60 @@
+{
+  "song_id": "004-streetlight-hour",
+  "stage": "lyrics",
+  "round": 4,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md (v0.3, emotional_impact 0.25, minimum 3)",
+    "issue #23 (theme brief; themes/2027-01-01-streetlight-hour.md pending in its own PR)",
+    "songs/001-call-me-artificial/ (reference, studied not copied)",
+    "Critic round 1 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8287882581 (PASS 3.74)",
+    "Critic round 2 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8287953032 (PASS 4.00)",
+    "Critic round 3 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8288010401 (PASS 4.11)",
+    "Liem's 2027-01-01 12:58 PM CT choice: round 4 on the two regressed lines plus the two smoothing notes; keep everything else"
+  ],
+  "outputs": [
+    "songs/004-streetlight-hour/lyrics/v4.md"
+  ],
+  "done": [
+    "Chorus line 2 (both choruses): 'A name called, and it was done,' is now 'Their names came down the block. They'd run,' so it shows the kids running home again instead of summing it up",
+    "Verse 2 line 3: 'I can't see the yard. I have to guess. Suppose:' is now 'I can't see the yard. I've read a lot of those:'",
+    "Final chorus line 3: 'He'll keep it and not write it down,' is now 'He'll keep it, never write it down,' (even iambic stresses)",
+    "Bridge closer: 'On a street that's long since gone.' is now 'From a house that's since been sold.'",
+    "Every other line is word for word from v3, including the chorus shape, 'He'll keep that scar for life. He won't keep me.', and 'I'll never read this one.'",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and the hooks from songs 001-003: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 4 (of up to 7)"
+  ],
+  "didnt_work": [
+    "v3 'A name called, and it was done,' summarized; v3 'I have to guess. Suppose:' sang worse than the line it replaced"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Verse 2 line 3 is 11 syllables by hand count.",
+    "The bridge now rhymes on / home / own / sold as a slant close."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem chose which lines to revise but wrote or edited no lines in v4."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": 20
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T18:58:44Z",
+    "finished_at": "2027-01-01T18:59:04Z"
+  }
+}
