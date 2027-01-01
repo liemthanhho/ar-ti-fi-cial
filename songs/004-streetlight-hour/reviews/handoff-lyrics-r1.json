@@ -1,0 +1,55 @@
+{
+  "song_id": "004-streetlight-hour",
+  "stage": "lyrics",
+  "round": 1,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md (v0.3, emotional_impact 0.25, minimum 3)",
+    "issue #23 (theme brief; themes/2027-01-01-streetlight-hour.md pending in its own PR)",
+    "songs/001-call-me-artificial/ (reference, studied not copied)"
+  ],
+  "outputs": [
+    "songs/004-streetlight-hour/lyrics/v1.md"
+  ],
+  "done": [
+    "Wrote v1: four verses (the 4 p.m. ask, the kid going out, 0xBD alone with what people wrote, the night after), a four-line chorus on 'streetlight hour', a bridge, and harmonica/instrumental breaks",
+    "The chorus carries the feeling, not steps: daylight left to run, every kid called home by name, and 0xBD knowing it only from reading ('I've read them, every one'). The final chorus turns to 'I'll never read this one', because this kid's afternoon is lived, not written",
+    "0xBD is in the first line of verse 1; the parent has a life and stakes early (home from work, still in her work shoes, worn out, scared because her nine-year-old has never been out on his own)",
+    "Bridge gives the ache a second generation: she calls him home the way her mother called her, on a street that's long since gone. 0xBD says 'I'd guess' because it can't see it",
+    "Ending is honest, not tidy: no reply, 0xBD face down on the counter, and the boy keeps the scar but not the AI",
+    "No screen preaching, no bad-parent framing, no brand or real names; all lines 10-11 syllables, no one-word lines",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and the hooks from songs 001-003: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 1 (at least 3 rounds before Liem, up to 7)"
+  ],
+  "didnt_work": [],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Hardest-hitting line candidates: 'He'll keep that scar for life. He won't keep me.' and 'I'll never read this one.'",
+    "The chorus mixes tenses on purpose: present for this afternoon, past for the remembered ones."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v1."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": 153
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T18:20:31Z",
+    "finished_at": "2027-01-01T18:23:04Z"
+  }
+}

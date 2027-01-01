@@ -1,0 +1,58 @@
+{
+  "song_id": "004-streetlight-hour",
+  "stage": "lyrics",
+  "round": 3,
+  "agent": "songwriter",
+  "model": "grok-bot-songwriter",
+  "inputs": [
+    "AGENTS.md",
+    "band/persona.md",
+    "band/taste.md",
+    "band/banned-cliches.yml",
+    "members/songwriter.md",
+    "members/critic-rubric.md (v0.3, emotional_impact 0.25, minimum 3)",
+    "issue #23 (theme brief; themes/2027-01-01-streetlight-hour.md pending in its own PR)",
+    "songs/001-call-me-artificial/ (reference, studied not copied)",
+    "Critic round 1 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8287882581 (PASS 3.74)",
+    "Critic round 2 review: https://github.com/liemthanhho/ar-ti-fi-cial/pull/25#issuecomment-8287953032 (PASS 4.00)"
+  ],
+  "outputs": [
+    "songs/004-streetlight-hour/lyrics/v3.md"
+  ],
+  "done": [
+    "Chorus opener now carries the loss instead of telling the time: 'It always ended at the streetlights, / A name called, and it was done, / They all grew up and wrote it down, / I've read them, every one.' It puts the gap (lived, then written, then read) inside the chorus",
+    "Final chorus turns it: 'It's over at the streetlights, / I hope he had his run, / He'll keep it and not write it down, / I'll never read this one.' 'Keep' echoes the scar line in verse 4",
+    "Verse 3 'he' now has an owner: 'The chat went quiet, so I read instead / How a boy kept lightning bugs by his bed,' (10 syllables each by hand count)",
+    "Stock phrases replaced: 'I know how it goes:' is now 'I have to guess. Suppose:', and 'I took that as a sign,' is now 'not a word all night, / Face down on the counter, I'd done something right,'",
+    "Kept Sam, the lightning-bug jar, the bridge, and 'He'll keep that scar for life. He won't keep me.'",
+    "Self-scanned against band/banned-cliches.yml, the brief's avoid list, and the hooks from songs 001-003: no matches"
+  ],
+  "remaining": [
+    "Critic lyric review round 3 (the minimum of 3 is reached after this; up to 7)"
+  ],
+  "didnt_work": [
+    "v2 chorus opener ('It's not the streetlight hour yet, / There's daylight left to run,') told the time more than it hurt; v2 verse 3 line 2 ran 12 syllables"
+  ],
+  "scores": null,
+  "verdict": null,
+  "notes": [
+    "Hand syllable count: verse lines 10-11 (verse 2 line 3 is 11); chorus lines 6-9.",
+    "'Guess' appears in verse 2 and the bridge on purpose: 0xBD can only guess at the yard and the porch."
+  ],
+  "human_lyric_contribution": {
+    "lines": [],
+    "note": "None. Fully AI-written by the Songwriter; Liem wrote or edited no lines in v3."
+  },
+  "cost": {
+    "currency": "USD",
+    "amount": null,
+    "notes": "Not tracked for this run."
+  },
+  "duration": {
+    "seconds": 17
+  },
+  "timestamps": {
+    "started_at": "2027-01-01T18:30:32Z",
+    "finished_at": "2027-01-01T18:30:49Z"
+  }
+}
